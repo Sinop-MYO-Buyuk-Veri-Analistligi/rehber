@@ -1,0 +1,13 @@
+KARADENİZ TİCARET A.Ş. (ÖRNEK)
+Sinop Merkez / SİNOP · Vergi No: 0000000000
+SATIŞ FATURASI
+Fatura No: KT2025000417
+Fatura Tarihi: 14.11.2025
+Müşteri: M0417
+Ürün                          Adet    Tutar (TL)
+Fındık Ezmesi 350 g              2        330,00
+Organik Çay 500 g                1        210,00
+Kablosuz Kulaklık                1      1.450,00
+Ara Toplam:  1.990,00 TL
+KDV (%20):     398,00 TL
+GENEL TOPLAM: 2.388,00 TL

@@ -1,0 +1,13 @@
+gorev_id,ozet,asama,sorumlu,sure_gun,onceki_gorevler,oncelik
+G01,İş hedefini ve başarı ölçütünü belirle,1-İşi anlama,Proje yöneticisi,2,,Yüksek
+G02,Pazarlama ve finans paydaşlarıyla görüşme,1-İşi anlama,İş analisti,3,G01,Orta
+G03,Veri kaynaklarının envanterini çıkar,2-Veriyi anlama,Veri analisti,2,G01,Yüksek
+G04,Veri kalitesi raporu hazırla,2-Veriyi anlama,Veri analisti,3,G03,Yüksek
+G05,KVKK değerlendirmesi ve veri erişim onayı,2-Veriyi anlama,Veri koruma sorumlusu,4,G03,Yüksek
+G06,Özellik setini üret (RFM + davranış),3-Veriyi hazırlama,Veri analisti,5,G04;G05,Yüksek
+G07,Kayıp modelini eğit (lojistik regresyon ve ağaç),4-Modelleme,Veri bilimci,4,G06,Yüksek
+G08,Modeli değerlendir ve eşik değerini seç,5-Değerlendirme,Veri bilimci,3,G07;G02,Yüksek
+G09,Yönetim panosunu tasarla (Power BI),5-Değerlendirme,İş zekâsı uzmanı,4,G06,Orta
+G10,Kampanya pilotu için A/B testi planla,5-Değerlendirme,Pazarlama analisti,3,G08,Orta
+G11,Sonuç sunumu ve karar toplantısı,6-Yayına alma,Proje yöneticisi,1,G08;G09;G10,Yüksek
+G12,Canlıya alma ve model izleme planı,6-Yayına alma,Veri mühendisi,3,G11,Orta
