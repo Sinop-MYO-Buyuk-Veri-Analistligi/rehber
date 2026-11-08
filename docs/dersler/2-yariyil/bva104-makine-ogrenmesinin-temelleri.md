@@ -76,7 +76,7 @@ description: Denetimli öğrenme, eğitim-test ayrımı, aşırı öğrenme ve b
 ## 4. Uygulama: aynı problem, üç araç
 
 !!! question "Problem"
-    `musteri_kayip.csv`: 2025'in ikinci yarısında aktif 970 müşteri ve 2026'nın ilk çeyreğinde alışveriş yapıp yapmadıkları (kayıp = 1). Kayıp oranı %38,5.
+    `musteri_kayip.csv`: 2025'in ikinci yarısında aktif 970 müşteri ve 2026'nın ilk çeyreğinde alışveriş yapıp yapmadıkları (kayıp = 1). Kayıp oranı %38,6 (374 müşteri).
 
     1. Müşterileri **%70 eğitim / %30 test** olarak ayırın. Üç aracın aynı müşterilerle çalışması için bölümleme `ornekler/bva104/egitim_test_bolumu.csv` dosyasında sabitlendi.
     2. **Lojistik regresyon** ile kayıp olasılığını tahmin edin.
