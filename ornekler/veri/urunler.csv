@@ -1,0 +1,61 @@
+urun_id,urun_adi,kategori,liste_fiyati_2024_01,birim_maliyet_orani
+U101,Kablosuz Kulaklık,Elektronik,1450.0,0.72
+U102,Akıllı Saat,Elektronik,3900.0,0.72
+U103,Powerbank 20000 mAh,Elektronik,950.0,0.72
+U104,Bluetooth Hoparlör,Elektronik,1650.0,0.72
+U105,USB-C Şarj Adaptörü,Elektronik,420.0,0.72
+U106,Kablosuz Mouse,Elektronik,380.0,0.72
+U107,Mekanik Klavye,Elektronik,1850.0,0.72
+U108,Web Kamerası,Elektronik,1250.0,0.72
+U109,Tablet Kılıfı,Elektronik,290.0,0.72
+U110,Akıllı Priz,Elektronik,340.0,0.72
+U201,Fındık Ezmesi 350 g,Gıda,165.0,0.58
+U202,Organik Çay 500 g,Gıda,210.0,0.58
+U203,Kestane Balı 460 g,Gıda,390.0,0.58
+U204,Kuru İncir 500 g,Gıda,175.0,0.58
+U205,Karadeniz Tereyağı 500 g,Gıda,240.0,0.58
+U206,Sızma Zeytinyağı 1 L,Gıda,420.0,0.58
+U207,Antep Fıstığı 250 g,Gıda,310.0,0.58
+U208,Kahve Çekirdeği 1 kg,Gıda,560.0,0.58
+U209,Pekmez 700 g,Gıda,120.0,0.58
+U210,Mısır Unu 1 kg,Gıda,55.0,0.58
+U301,Termos 750 ml,Ev & Yaşam,520.0,0.55
+U302,Nevresim Takımı,Ev & Yaşam,1100.0,0.55
+U303,Bambu Kesme Tahtası,Ev & Yaşam,260.0,0.55
+U304,Döküm Tava 28 cm,Ev & Yaşam,980.0,0.55
+U305,Aroma Difüzörü,Ev & Yaşam,640.0,0.55
+U306,Masa Lambası,Ev & Yaşam,720.0,0.55
+U307,Pamuk Havlu Seti,Ev & Yaşam,680.0,0.55
+U308,Cam Saklama Kabı Seti,Ev & Yaşam,450.0,0.55
+U309,Kapı Paspası,Ev & Yaşam,190.0,0.55
+U310,Duvar Saati,Ev & Yaşam,410.0,0.55
+U401,Veri Bilimine Giriş Kitabı,Kitap & Kırtasiye,260.0,0.5
+U402,Python Programlama Kitabı,Kitap & Kırtasiye,320.0,0.5
+U403,İstatistik Çalışma Kitabı,Kitap & Kırtasiye,230.0,0.5
+U404,Not Defteri A5,Kitap & Kırtasiye,75.0,0.5
+U405,Kalem Seti 12'li,Kitap & Kırtasiye,95.0,0.5
+U406,Masaüstü Planlayıcı,Kitap & Kırtasiye,140.0,0.5
+U407,Roman (Karton Kapak),Kitap & Kırtasiye,150.0,0.5
+U408,Kurşun Kalem Seti,Kitap & Kırtasiye,60.0,0.5
+U409,Dosya Klasörü,Kitap & Kırtasiye,45.0,0.5
+U410,Çizim Defteri A4,Kitap & Kırtasiye,85.0,0.5
+U501,Polar Mont,Giyim,1350.0,0.48
+U502,Yağmurluk,Giyim,990.0,0.48
+U503,Pamuk Tişört,Giyim,290.0,0.48
+U504,Eşofman Altı,Giyim,480.0,0.48
+U505,Yün Atkı,Giyim,320.0,0.48
+U506,Spor Çorap 3'lü,Giyim,120.0,0.48
+U507,Kot Pantolon,Giyim,890.0,0.48
+U508,Kapüşonlu Sweatshirt,Giyim,720.0,0.48
+U509,Bere,Giyim,180.0,0.48
+U510,Deri Eldiven,Giyim,450.0,0.48
+U601,Yoga Matı,Spor & Outdoor,420.0,0.56
+U602,Kamp Sandalyesi,Spor & Outdoor,760.0,0.56
+U603,Trekking Batonu,Spor & Outdoor,650.0,0.56
+U604,Matara 1 L,Spor & Outdoor,260.0,0.56
+U605,Direnç Bandı Seti,Spor & Outdoor,230.0,0.56
+U606,Kamp Feneri,Spor & Outdoor,340.0,0.56
+U607,Sırt Çantası 30 L,Spor & Outdoor,1150.0,0.56
+U608,Uyku Tulumu,Spor & Outdoor,1480.0,0.56
+U609,Atlama İpi,Spor & Outdoor,110.0,0.56
+U610,Dambıl Seti 2x5 kg,Spor & Outdoor,980.0,0.56

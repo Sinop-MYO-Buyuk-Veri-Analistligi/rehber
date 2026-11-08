@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Bu rehberi kullanırsanız lütfen aşağıdaki gibi atıf yapın."
+title: "Büyük Veri Analistliği Rehberi"
+type: dataset
+authors:
+  - family-names: "Çiçek"
+    given-names: "Veysel"
+    affiliation: "Özverili Yapay Zeka Kulübü"
+date-released: 2026-11-09
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi"
+keywords:
+  - büyük veri
+  - veri analitiği
+  - ön lisans
+  - kariyer rehberi
+  - açık eğitim kaynağı

@@ -1,0 +1,21 @@
+# Site çıktısı
+site/
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# Büyük veri örneğinin ürettiği dosyalar (yeniden üretilebilir)
+ornekler/bva106/veri_buyuk/
+spark-warehouse/
+metastore_db/
+derby.log
+# Örnek çıktıları
+ornekler/**/cikti/
+# R
+.Rhistory
+.RData
+# İşletim sistemi
+.DS_Store
+Thumbs.db

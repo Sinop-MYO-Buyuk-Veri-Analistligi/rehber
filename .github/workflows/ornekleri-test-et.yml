@@ -1,0 +1,28 @@
+# Python, SQL (DuckDB) ve JavaScript örneklerinin hâlâ çalıştığını denetler.
+name: Örnekleri test et
+
+on:
+  push:
+    branches: [main]
+    paths: ["ornekler/**", "scripts/**", "requirements-ornekler.txt"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install -r requirements-ornekler.txt
+      - run: python scripts/ornekleri_test_et.py --hizli

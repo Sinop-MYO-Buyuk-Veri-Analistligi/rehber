@@ -1,0 +1,168 @@
+site_name: Büyük Veri Analistliği Rehberi
+site_description: >-
+  Büyük Veri Analistliği ön lisans dersleri için mezuniyet sonrası başvuru rehberi:
+  her ders için sade özet, sektörde kullanım, aynı uygulamanın en yaygın üç araçta çözümü,
+  güncel trendler, 2016–2026 kaynakları ve kariyer araçları.
+site_author: Öğr. Gör. Veysel ÇİÇEK · Özverili Yapay Zeka Kulübü
+site_url: https://KULLANICI_ADI.github.io/buyuk-veri-analistligi-rehberi/
+repo_url: https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi
+repo_name: buyuk-veri-analistligi-rehberi
+edit_uri: edit/main/docs/
+copyright: >-
+  İçerik <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>,
+  kod <a href="https://opensource.org/license/mit">MIT</a> lisanslıdır ·
+  Öğr. Gör. Veysel ÇİÇEK · Özverili Yapay Zeka Kulübü
+
+theme:
+  name: material
+  language: tr
+  icon:
+    logo: material/database-search
+    repo: fontawesome/brands/github
+  favicon: assets/favicon.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Koyu temaya geç
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Açık temaya geç
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.action.edit
+
+plugins:
+  - search:
+      lang:
+        - tr
+        - en
+
+extra_css:
+  - assets/ek-stil.css
+
+extra_javascript:
+  - assets/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi
+      name: GitHub deposu
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: Bu bölümün bağlantısı
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+  - pymdownx.tabbed:
+      alternate_style: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Ana Sayfa: index.md
+  - Başlarken:
+      - baslarken/index.md
+      - Kurulum: baslarken/kurulum.md
+      - Ortak Veri Seti: baslarken/ortak-veri-seti.md
+  - Dersler:
+      - dersler/index.md
+      - 1. Yarıyıl:
+          - BVA101 Programlama Temelleri: dersler/1-yariyil/bva101-programlama-temelleri.md
+          - BVA103 Veri Bilimi: dersler/1-yariyil/bva103-veri-bilimi.md
+          - BVA105 Veri Yapıları ve Algoritmalar: dersler/1-yariyil/bva105-veri-yapilari-ve-algoritmalar.md
+          - BVA107 İstatistik ve Olasılık: dersler/1-yariyil/bva107-istatistik-ve-olasilik.md
+          - BVA109 Matematik: dersler/1-yariyil/bva109-matematik.md
+          - BVA113 İleri Ofis Uygulamaları: dersler/1-yariyil/bva113-ileri-ofis-uygulamalari.md
+          - BVA119 Medya Okuryazarlığı: dersler/1-yariyil/bva119-medya-okuryazarligi.md
+          - BVA121 Araştırma Yöntem ve Teknikleri: dersler/1-yariyil/bva121-arastirma-yontem-ve-teknikleri.md
+      - 2. Yarıyıl:
+          - BVA102 Veri Madenciliği: dersler/2-yariyil/bva102-veri-madenciligi.md
+          - BVA104 Makine Öğrenmesinin Temelleri: dersler/2-yariyil/bva104-makine-ogrenmesinin-temelleri.md
+          - BVA106 Büyük Veri Teknolojileri: dersler/2-yariyil/bva106-buyuk-veri-teknolojileri.md
+          - BVA108 İleri Veri Analitiği: dersler/2-yariyil/bva108-ileri-veri-analitigi.md
+          - BVA110 Doğal Dil İşleme: dersler/2-yariyil/bva110-dogal-dil-isleme.md
+          - BVA112 Veritabanı Teknolojileri: dersler/2-yariyil/bva112-veritabani-teknolojileri.md
+          - BVA118 Üretken Yapay Zekâlar: dersler/2-yariyil/bva118-uretken-yapay-zekalar.md
+      - 3. Yarıyıl:
+          - BVA201 Uygulamalı Veri Analizi: dersler/3-yariyil/bva201-uygulamali-veri-analizi.md
+          - BVA203 Büyük Veri için Bulut Bilişim: dersler/3-yariyil/bva203-buyuk-veri-icin-bulut-bilisim.md
+          - BVA205 Sosyal Ağ Analizi: dersler/3-yariyil/bva205-sosyal-ag-analizi.md
+          - BVA207 Özellik Mühendisliği: dersler/3-yariyil/bva207-ozellik-muhendisligi.md
+          - BVA209 Veri Görselleştirme: dersler/3-yariyil/bva209-veri-gorsellestirme.md
+          - BVA213 Derin Öğrenmenin Temelleri: dersler/3-yariyil/bva213-derin-ogrenmenin-temelleri.md
+          - BVA219 Yapay Zekâ Teknolojileri: dersler/3-yariyil/bva219-yapay-zeka-teknolojileri.md
+          - BVA229 Proje Yönetimi ve Uygulamaları: dersler/3-yariyil/bva229-proje-yonetimi-ve-uygulamalari.md
+          - YD101 Yabancı Dil-I: dersler/3-yariyil/yd101-yabanci-dil-1.md
+  - Kariyer:
+      - kariyer/index.md
+      - Sektör Rehberi: kariyer/sektor-rehberi.md
+      - Sertifikalar: kariyer/sertifikalar.md
+      - Mülakat Hazırlığı: kariyer/mulakat.md
+      - Portfolyo ve GitHub: kariyer/portfolyo.md
+      - İşletmede Mesleki Eğitim: kariyer/ime-ve-staj.md
+  - Hukuk ve Etik:
+      - KVKK ve Veri Koruma: hukuk-ve-etik/kvkk.md
+      - Yapay Zekâ Etiği ve AB YZ Yasası: hukuk-ve-etik/yapay-zeka-yasasi-ve-etik.md
+  - Trendler 2026: trendler.md
+  - Kaynaklar:
+      - Açık Veri Setleri: kaynaklar/acik-veri-setleri.md
+      - Araç Seçimi ve Gerekçeler: kaynaklar/platform-secimi.md
+      - Kaynakça (2016–2026): kaynaklar/kaynakca.md
+      - Sözlük (TR–EN): kaynaklar/sozluk.md
+  - Hakkında: hakkinda.md
