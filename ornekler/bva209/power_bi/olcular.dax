@@ -1,0 +1,29 @@
+// BVA209 · Power BI ölçüleri (DAX) — Python panosundaki KPI'larla aynı tanımlar
+// Kullanım: Power BI Desktop > Modelleme > Yeni ölçü. Her ölçüyü ayrı ayrı ekleyin.
+// Model: siparis_kalemleri (olgu) → siparisler → musteriler; siparis_kalemleri → urunler; Tarih → siparisler
+
+// 1) Tarih tablosu (Modelleme > Yeni tablo), ardından "Tarih tablosu olarak işaretle"
+Tarih =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2024, 1, 1 ), DATE ( 2025, 12, 31 ) ),
+    "Yıl", YEAR ( [Date] ),
+    "Ay No", MONTH ( [Date] ),
+    "Ay", FORMAT ( [Date], "yyyy-MM" )
+)
+
+// 2) Ölçüler
+Ciro = SUM ( siparis_kalemleri[satir_tutari] )
+
+Sipariş Sayısı = DISTINCTCOUNT ( siparisler[siparis_id] )
+
+Ortalama Sepet = DIVIDE ( [Ciro], [Sipariş Sayısı] )
+
+İade Oranı =
+DIVIDE (
+    CALCULATE ( DISTINCTCOUNT ( siparisler[siparis_id] ), siparisler[iade] = 1 ),
+    [Sipariş Sayısı]
+)
+
+Ciro Önceki Yıl = CALCULATE ( [Ciro], SAMEPERIODLASTYEAR ( Tarih[Date] ) )
+
+Yıllık Büyüme % = DIVIDE ( [Ciro] - [Ciro Önceki Yıl], [Ciro Önceki Yıl] )

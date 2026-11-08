@@ -1,0 +1,14 @@
+BVA209 · Tableau hesaplanmış alanları (Analiz > Hesaplanmış Alan Oluştur)
+Python panosundaki KPI'larla aynı tanımlar. Veri kaynağında tablolar "ilişki" (relationship) ile bağlanır:
+siparis_kalemleri —(siparis_id)— siparisler —(musteri_id)— musteriler ; siparis_kalemleri —(urun_id)— urunler
+
+Ciro            : SUM([Satir Tutari])
+Sipariş Sayısı  : COUNTD([Siparis Id])
+Ortalama Sepet  : SUM([Satir Tutari]) / COUNTD([Siparis Id])
+İade Oranı      : COUNTD(IF [Iade] = 1 THEN [Siparis Id] END) / COUNTD([Siparis Id])
+Yıllık Büyüme % : (SUM(IF YEAR([Siparis Tarihi]) = 2025 THEN [Satir Tutari] END)
+                   - SUM(IF YEAR([Siparis Tarihi]) = 2024 THEN [Satir Tutari] END))
+                  / SUM(IF YEAR([Siparis Tarihi]) = 2024 THEN [Satir Tutari] END)
+
+Not: Tableau, CSV sütun adlarındaki alt çizgileri boşluğa çevirip ilk harfleri büyütür
+(satir_tutari -> "Satir Tutari"). Kendi alan adlarınıza göre düzenleyin.
