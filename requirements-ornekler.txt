@@ -13,3 +13,4 @@ pyspark>=3.5
 mlxtend>=0.23
 openpyxl>=3.1
 sympy>=1.12
+pyarrow>=15
