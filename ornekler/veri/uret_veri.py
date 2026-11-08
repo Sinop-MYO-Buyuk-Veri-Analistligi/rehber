@@ -261,6 +261,7 @@ KATEGORI_EK = {
 }
 
 yorum_kayitlari = []
+rng_yorum = np.random.default_rng(SEED + 1)
 orneklem = kalemler.merge(siparisler[["siparis_id", "musteri_id", "siparis_tarihi", "kargo_suresi_gun", "iade"]],
                           on="siparis_id").merge(urunler[["urun_id", "kategori"]], on="urun_id")
 orneklem = orneklem.sample(n=3000, random_state=SEED).reset_index(drop=True)
@@ -278,6 +279,11 @@ for j, r in orneklem.iterrows():
         etiket = "olumsuz"
     if rng.random() < 0.6:
         cumleler.append(str(rng.choice(KATEGORI_EK[r["kategori"]])))
+    # Gerçekçilik: yorumların bir kısmı karışık duygu içerir ("kargo hızlı ama ürün kötü").
+    # Ayrı bir rastgele üreteç kullanılır; böylece diğer tablolar değişmez.
+    if rng_yorum.random() < 0.30:
+        diger = {"olumlu": OLUMSUZ + NOTR, "nötr": OLUMLU + OLUMSUZ, "olumsuz": OLUMLU + NOTR}[etiket]
+        cumleler[1] = str(rng_yorum.choice(diger))
     metin = " ".join(cumleler)
     if rng.random() < 0.08:          # gerçekçilik için küçük harf / yazım gürültüsü
         metin = metin.lower().replace("ı", "i").replace("ş", "s")
