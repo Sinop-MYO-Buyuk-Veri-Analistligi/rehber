@@ -1,0 +1,81 @@
+ingilizce,turkce,ornek_cumle
+data,veri,We collect data from three sources.
+dataset,veri seti,This dataset has 11000 rows.
+row,satır,Each row is one order.
+column,sütun,The price column has missing values.
+missing value,eksik değer,We replaced missing values with the median.
+duplicate,kopya kayıt,We removed 20 duplicate rows.
+outlier,aykırı değer,An age of 140 is an outlier.
+data cleaning,veri temizleme,Data cleaning took two days.
+data quality,veri kalitesi,Data quality is good after cleaning.
+average (mean),ortalama,The average basket is 2550 TL.
+median,ortanca,The median is lower than the mean.
+standard deviation,standart sapma,The standard deviation is high.
+percentage,yüzde,Returns are ten percent of orders.
+rate,oran,The churn rate increased in January.
+increase,artış / artmak,Sales increased by 73 percent.
+decrease,düşüş / azalmak,Orders decreased in February.
+trend,eğilim,The trend is upward.
+seasonality,mevsimsellik,There is strong seasonality in November.
+forecast,tahmin (gelecek),Our forecast for March is 1.6 million TL.
+prediction,tahmin (model),The model makes a prediction for each customer.
+customer,müşteri,Each customer has a unique ID.
+churn,müşteri kaybı,Churn is high in the marketplace channel.
+revenue,ciro / gelir,Revenue grew in 2025.
+profit,kâr,Electronics has a low profit margin.
+margin,marj,The gross margin is 36.6 percent.
+discount,indirim,The discount was ten percent.
+return (refund),iade,Clothing has the highest return rate.
+channel,kanal,Mobile is the largest sales channel.
+category,kategori,Electronics is the top category.
+region,bölge,Sales in the Black Sea region are growing.
+table,tablo,Please see the table below.
+chart,grafik,The bar chart shows sales by category.
+dashboard,pano,The dashboard updates every morning.
+report,rapor,I will send the report on Friday.
+insight,içgörü,The key insight is about product mix.
+recommendation,öneri,Our recommendation is to reduce returns.
+assumption,varsayım,We made two assumptions.
+limitation,sınırlılık,One limitation is the small sample.
+sample,örneklem,The sample size is 300.
+survey,anket,We sent a survey to 300 customers.
+hypothesis,hipotez,We tested the hypothesis with a t-test.
+significant,anlamlı (istatistiksel),The difference is not significant.
+correlation,korelasyon,Correlation does not mean causation.
+model,model,We trained a logistic regression model.
+feature,özellik,Recency is the most important feature.
+accuracy,doğruluk,The model accuracy is 73 percent.
+training set,eğitim kümesi,We used 70 percent as the training set.
+test set,test kümesi,We evaluated the model on the test set.
+overfitting,aşırı öğrenme,The deep model shows overfitting.
+algorithm,algoritma,K-means is a clustering algorithm.
+cluster,küme,We found four customer clusters.
+query,sorgu,This SQL query returns the top five cities.
+database,veritabanı,The data is stored in a PostgreSQL database.
+join,birleştirme,We join the orders and customers tables.
+filter,filtre / süzmek,Filter the data for the year 2025.
+aggregate,toplulaştırmak,We aggregate sales by month.
+pipeline,işlem hattı,The data pipeline runs every night.
+cloud,bulut,We store the files in the cloud.
+storage,depolama,Object storage is cheap.
+privacy,gizlilik,Customer privacy is very important.
+personal data,kişisel veri,Do not share personal data.
+consent,açık rıza / onay,We need customer consent.
+deadline,son teslim tarihi,The deadline is next Monday.
+meeting,toplantı,Can we schedule a meeting?
+stakeholder,paydaş,Please inform all stakeholders.
+task,görev,I finished the first task.
+issue,sorun / kayıt,I opened an issue on GitHub.
+bug,yazılım hatası,There is a bug in the script.
+update,güncelleme / güncellemek,I will update the dashboard.
+version,sürüm,Please use the latest version.
+documentation,dokümantasyon,Read the documentation first.
+error message,hata mesajı,The error message says file not found.
+install,kurmak,Install the package with pip.
+run,çalıştırmak,Run the script from the main folder.
+output,çıktı,The output is a CSV file.
+input,girdi,The input is a list of orders.
+skill,beceri,SQL is a key skill for analysts.
+experience,deneyim,I have experience with Power BI.
+internship,staj,I did my internship at a bank.
+portfolio,portfolyo,My portfolio is on GitHub.
