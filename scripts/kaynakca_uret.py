@@ -37,6 +37,8 @@ def grup_belirle(baslik: str | None, kayit: str) -> str:
         if "sektör" in b or "resm" in b or "doküman" in b:
             return "resmi"
     k = tr_kucuk(kayit)
+    if any(s in k for s in ("manning", "o'reilly", ", inc.", "huyenchip", "little, brown", "apress", "packt")):
+        return "uygulayici"
     if any(s in k for s in ("doi.org", "arxiv", "aclanthology", "proceedings", "journal", "neurips",
                             "sigmod", "cidr", "science,", "communications of the acm", "press")):
         return "akademik"

@@ -130,7 +130,7 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 
 ## Resmî belgeler, sektörel kaynaklar ve dokümantasyon
 
-<small>146 kaynak</small>
+<small>143 kaynak</small>
 
 - 6698 sayılı Kişisel Verilerin Korunması Kanunu (Resmî Gazete, 07.04.2016). <https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5> <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
 - 7499 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun (Resmî Gazete, 12.03.2024, 32487). <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
@@ -176,7 +176,6 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - Hugging Face. *dbmdz/bert-base-turkish-cased* model kartı. <https://huggingface.co/dbmdz/bert-base-turkish-cased> <small>· [BVA110](../dersler/2-yariyil/bva110-dogal-dil-isleme.md)</small>
 - Hugging Face. *Transformers belgeleri*. <https://huggingface.co/docs/transformers> <small>· [BVA110](../dersler/2-yariyil/bva110-dogal-dil-isleme.md)</small>
 - Huo, K. ve Singh, N. (2021). *Ace the Data Science Interview*. Ace the Data Science Interview, Inc. <small>· [Mülakat Hazırlığı](../kariyer/mulakat.md)</small>
-- Huyen, C. (2021). *Introduction to Machine Learning Interviews*. Ücretsiz: <https://huyenchip.com/ml-interviews-book/> <small>· [Mülakat Hazırlığı](../kariyer/mulakat.md)</small>
 - Hyndman, R. J. ve diğ. *forecast* R paketi. <https://pkg.robjhyndman.com/forecast/> <small>· [BVA108](../dersler/2-yariyil/bva108-ileri-veri-analitigi.md)</small>
 - IBM. *SPSS Statistics belgeleri*. <https://www.ibm.com/docs/en/spss-statistics> <small>· [BVA107](../dersler/1-yariyil/bva107-istatistik-ve-olasilik.md)</small>
 - International Energy Agency (2025). *Energy and AI*. <https://www.iea.org/reports/energy-and-ai> <small>· [Trendler 2026](../trendler.md)</small>
@@ -186,7 +185,6 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - jamovi projesi. *jamovi* [Bilgisayar yazılımı]. <https://www.jamovi.org> <small>· [BVA121](../dersler/1-yariyil/bva121-arastirma-yontem-ve-teknikleri.md)</small>
 - JAX. *JAX belgeleri*. <https://docs.jax.dev/> <small>· [BVA213](../dersler/3-yariyil/bva213-derin-ogrenmenin-temelleri.md)</small>
 - Kaggle Learn. *Pandas* ve *Data Cleaning* kısa kursları (ücretsiz). <https://www.kaggle.com/learn> <small>· [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md)</small>
-- Kahneman, D., Sibony, O. ve Sunstein, C. R. (2021). *Noise: A Flaw in Human Judgment*. Little, Brown Spark. (Mülakatlarda yapılandırılmış değerlendirmenin önemi üzerine.) <small>· [Mülakat Hazırlığı](../kariyer/mulakat.md)</small>
 - Keras. *Keras 3 belgeleri*. <https://keras.io/> <small>· [BVA213](../dersler/3-yariyil/bva213-derin-ogrenmenin-temelleri.md)</small>
 - Kişisel Verileri Koruma Kurumu. *Rehberler* (anonimleştirme, veri güvenliği, aydınlatma). <https://www.kvkk.gov.tr/Icerik/2030/rehberler> <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
 - Kişisel Verilerin Yurt Dışına Aktarılmasına İlişkin Usul ve Esaslar Hakkında Yönetmelik (Resmî Gazete, 10.07.2024). <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
@@ -243,7 +241,6 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - Regulation (EU) 2016/679 (GDPR). <https://eur-lex.europa.eu/eli/reg/2016/679/oj> <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
 - Regulation (EU) 2024/1689 (Artificial Intelligence Act). <https://eur-lex.europa.eu/eli/reg/2024/1689/oj> <small>· [Yapay Zekâ Etiği ve AB Yapay Zekâ Yasası](../hukuk-ve-etik/yapay-zeka-yasasi-ve-etik.md)</small>
 - Regulation (EU) 2026/1744 (Digital Omnibus on AI). AB Resmî Gazetesi, 24.07.2026. <small>· [Yapay Zekâ Etiği ve AB Yapay Zekâ Yasası](../hukuk-ve-etik/yapay-zeka-yasasi-ve-etik.md)</small>
-- Robinson, E. ve Nolis, J. (2020). *Build a Career in Data Science*. Manning. <small>· [Portfolyo ve GitHub](../kariyer/portfolyo.md)</small>
 - Sanayi ve Teknoloji Bakanlığı. *Türkiye Yapay Zekâ Eylem Planı 2026–2030*. <https://www.sanayi.gov.tr/yapayzekaeylemplani> <small>· [Yapay Zekâ Etiği ve AB Yapay Zekâ Yasası](../hukuk-ve-etik/yapay-zeka-yasasi-ve-etik.md)</small>
 - scikit-learn. *Clustering* kullanıcı kılavuzu. <https://scikit-learn.org/stable/modules/clustering.html> <small>· [BVA102](../dersler/2-yariyil/bva102-veri-madenciligi.md)</small>
 - scikit-learn. *Preprocessing data* ve *Pipelines and composite estimators*. <https://scikit-learn.org/stable/modules/preprocessing.html> <small>· [BVA207](../dersler/3-yariyil/bva207-ozellik-muhendisligi.md)</small>
@@ -281,7 +278,7 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 
 ## Uygulayıcı deneyimi
 
-<small>43 kaynak</small>
+<small>46 kaynak</small>
 
 - Alammar, J. ve Grootendorst, M. (2024). *Hands-On Large Language Models*. O'Reilly. <small>· [BVA110](../dersler/2-yariyil/bva110-dogal-dil-isleme.md), [BVA118](../dersler/2-yariyil/bva118-uretken-yapay-zekalar.md)</small>
 - Alexander, M., Kusleika, D. ve Walkenbach, J. (2022). *Microsoft Excel 365 Bible*. Wiley. <small>· [BVA113](../dersler/1-yariyil/bva113-ileri-ofis-uygulamalari.md)</small>
@@ -299,9 +296,11 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - Gelman, A., Hill, J. ve Vehtari, A. (2020). *Regression and Other Stories*. Cambridge University Press. Örnekler ve kitabın ücretsiz sürümüne bağlantı: <https://avehtari.github.io/ROS-Examples/> <small>· [BVA107](../dersler/1-yariyil/bva107-istatistik-ve-olasilik.md)</small>
 - Grus, J. (2019). *Data Science from Scratch* (2. baskı). O'Reilly. <small>· [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md)</small>
 - Howard, J. ve Gugger, S. (2020). *Deep Learning for Coders with fastai and PyTorch*. O'Reilly. Ücretsiz: <https://course.fast.ai/> <small>· [BVA213](../dersler/3-yariyil/bva213-derin-ogrenmenin-temelleri.md)</small>
+- Huyen, C. (2021). *Introduction to Machine Learning Interviews*. Ücretsiz: <https://huyenchip.com/ml-interviews-book/> <small>· [Mülakat Hazırlığı](../kariyer/mulakat.md)</small>
 - Huyen, C. (2022). *Designing Machine Learning Systems* (5. bölüm: özellik mühendisliği). O'Reilly. <small>· [BVA207](../dersler/3-yariyil/bva207-ozellik-muhendisligi.md)</small>
 - Huyen, C. (2022). *Designing Machine Learning Systems*. O'Reilly. <small>· [BVA104](../dersler/2-yariyil/bva104-makine-ogrenmesinin-temelleri.md)</small>
 - Huyen, C. (2025). *AI Engineering: Building Applications with Foundation Models*. O'Reilly. <small>· [BVA118](../dersler/2-yariyil/bva118-uretken-yapay-zekalar.md), [BVA219](../dersler/3-yariyil/bva219-yapay-zeka-teknolojileri.md)</small>
+- Kahneman, D., Sibony, O. ve Sunstein, C. R. (2021). *Noise: A Flaw in Human Judgment*. Little, Brown Spark. (Mülakatlarda yapılandırılmış değerlendirmenin önemi üzerine.) <small>· [Mülakat Hazırlığı](../kariyer/mulakat.md)</small>
 - Kirk, A. (2019). *Data Visualisation: A Handbook for Data Driven Design* (2. baskı). SAGE. <small>· [BVA209](../dersler/3-yariyil/bva209-veri-gorsellestirme.md)</small>
 - Kleppmann, M. (2017). *Designing Data-Intensive Applications*. O'Reilly. (3. bölüm: indeksler, B-ağaçları ve LSM ağaçları) <small>· [BVA105](../dersler/1-yariyil/bva105-veri-yapilari-ve-algoritmalar.md)</small>
 - Knaflic, C. N. (2019). *Storytelling with Data: Let's Practice!* Wiley. <small>· [BVA113](../dersler/1-yariyil/bva113-ileri-ofis-uygulamalari.md), [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md), [BVA209](../dersler/3-yariyil/bva209-veri-gorsellestirme.md)</small>
@@ -313,6 +312,7 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - Raschka, S. (2024). *Build a Large Language Model (From Scratch)*. Manning. <small>· [BVA118](../dersler/2-yariyil/bva118-uretken-yapay-zekalar.md)</small>
 - Raschka, S., Liu, Y. ve Mirjalili, V. (2022). *Machine Learning with PyTorch and Scikit-Learn*. Packt. <small>· [BVA213](../dersler/3-yariyil/bva213-derin-ogrenmenin-temelleri.md)</small>
 - Reis, J. ve Housley, M. (2022). *Fundamentals of Data Engineering*. O'Reilly. <small>· [BVA106](../dersler/2-yariyil/bva106-buyuk-veri-teknolojileri.md), [BVA203](../dersler/3-yariyil/bva203-buyuk-veri-icin-bulut-bilisim.md), [Sektör Rehberi](../kariyer/sektor-rehberi.md)</small>
+- Robinson, E. ve Nolis, J. (2020). *Build a Career in Data Science*. Manning. <small>· [Portfolyo ve GitHub](../kariyer/portfolyo.md)</small>
 - Russo, M. ve Ferrari, A. (2019). *The Definitive Guide to DAX* (2. baskı). Microsoft Press. <small>· [BVA209](../dersler/3-yariyil/bva209-veri-gorsellestirme.md)</small>
 - Sanderson, G. (2016). *Essence of Linear Algebra* [Video serisi]. 3Blue1Brown. <https://www.3blue1brown.com/topics/linear-algebra> <small>· [BVA109](../dersler/1-yariyil/bva109-matematik.md)</small>
 - Scrum.org. *Blog ve kaynaklar* (sürekli güncellenir). <https://www.scrum.org/resources/blog> <small>· [BVA229](../dersler/3-yariyil/bva229-proje-yonetimi-ve-uygulamalari.md)</small>
