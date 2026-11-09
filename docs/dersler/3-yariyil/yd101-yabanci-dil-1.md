@@ -138,6 +138,14 @@ Depoda, iş hayatında en sık karşılaşılan **80 veri terimi** basit İngili
 !!! info "Araçlar yardımcıdır, sorumluluk sizindir"
     Makine çevirisinin kalitesi son yıllarda büyük ölçüde arttı. Uluslararası çeviri yarışmalarında büyük dil modelleri en başarılı sistemler arasında yer alıyor (Kocmi ve diğ., 2024). Yine de **sayıları, terimleri ve tonu kontrol etmek** göndericinin sorumluluğudur. Mülakatlarda ve toplantılarda ise araç kullanılamaz. Bu yüzden temel İngilizce becerisini geliştirmek hâlâ en sağlam yatırımdır.
 
+### Neden bu üç araç?
+
+- **DeepL:** İş ve resmî metinlerde akıcı çevirisiyle tanınır. Kelimeye tıklayarak alternatifleri görme ve DeepL Write ile İngilizce metni düzeltme özellikleri yazma pratiğine uygundur.
+- **Google Çeviri:** En yaygın kullanılan ücretsiz çeviri aracıdır. Belge, kamera ve konuşma çevirisi sahada pratiktir. Ters çeviri kontrolü için hızlıdır.
+- **Yapay zekâ asistanı:** Bağlamı, tonu ve terim kurallarını istemle belirleyebilirsiniz. Belirsiz terimleri açıklamasını da isteyebilirsiniz. WMT24 değerlendirmesinde büyük dil modeli tabanlı sistemler en başarılılar arasında yer aldı (Kocmi ve diğ., 2024).
+
+Üç araç farklı hatalar yapabildiği için aynı metni ikisiyle çevirip karşılaştırmak, hatayı yakalamanın en pratik yoludur.
+
 ### Kelime kartı üretici (Anki / Quizlet)
 
 **Aralıklı tekrar** (*spaced repetition*), kelime öğrenmenin araştırmayla desteklenen en etkili yöntemlerinden biridir: aynı çalışma süresi tek oturuma yığılmak yerine günlere yayıldığında bilgi daha uzun süre akılda kalır (Kang, 2016). Aşağıdaki betik, veri sözlüğünü ücretsiz **Anki** ve **Quizlet** uygulamalarına aktarılabilir kartlara çevirir:
