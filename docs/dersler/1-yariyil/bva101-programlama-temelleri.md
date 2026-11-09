@@ -72,6 +72,8 @@ Bu rollerin tamamı Bologna bilgi paketinde programın mezun profili olarak say�
 
 ## 4. Uygulama: aynı problem, üç dil
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva101_kanal_iade_orani.ipynb) Python örneğini tarayıcıda çalıştırın: [`kanal_iade_orani`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva101_kanal_iade_orani.ipynb)
+
 !!! question "Problem"
     [Ortak veri setindeki](../../baslarken/ortak-veri-seti.md) `siparisler.csv` dosyasını okuyun. **Her satış kanalı** (Mobil, Web, Pazaryeri) için sipariş sayısını, iade edilen sipariş sayısını ve iade oranını hesaplayın. İade oranı **%10 ve üzeri** olan kanalların yanına "DİKKAT" yazdırın.
 

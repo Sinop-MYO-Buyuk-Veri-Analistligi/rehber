@@ -73,6 +73,8 @@ Büyük-O (*Big-O*), bir algoritmanın çalışma süresinin veri büyüdükçe 
 
 ## 4. Uygulama: aynı problem, üç dil
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva105_en_cok_satanlar.ipynb) Python örneğini tarayıcıda çalıştırın: [`en_cok_satanlar`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva105_en_cok_satanlar.ipynb)
+
 !!! question "Problem"
     `siparis_kalemleri.csv` dosyasında 19.939 satır var. **En çok satan 5 ürünü** (toplam adete göre) bulun.
 

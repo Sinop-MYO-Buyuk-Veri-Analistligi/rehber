@@ -88,6 +88,8 @@ Bu sorulardan hangisinde çalışırsanız çalışın, **zamanın önemli kısm
 
 ## 4. Uygulama: aynı problem, üç araç
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva103_veri_temizleme_ve_kesif.ipynb) Python örneğini tarayıcıda çalıştırın: [`veri_temizleme_ve_kesif`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva103_veri_temizleme_ve_kesif.ipynb)
+
 !!! question "Problem"
     `musteriler_ham.csv` dosyası kasıtlı olarak kirletilmiştir. Dosyada kopya satırlar, farklı yazılmış il adları, 140 ya da -5 gibi geçersiz yaşlar ve iki farklı tarih biçimi vardır.
 

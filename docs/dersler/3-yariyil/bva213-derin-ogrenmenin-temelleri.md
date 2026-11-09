@@ -81,6 +81,8 @@ Sinir ağlarının çok sayıda parametresi vardır ve küçük veride kolayca e
 
 ## 4. Uygulama: aynı ağ, üç çerçeve
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva213_jax_rakam_tanima.ipynb) Python örneğini tarayıcıda çalıştırın: [`jax_rakam_tanima`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva213_jax_rakam_tanima.ipynb) · [`keras_rakam_tanima`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva213_keras_rakam_tanima.ipynb) · [`pytorch_rakam_tanima`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva213_pytorch_rakam_tanima.ipynb)
+
 !!! question "Problem"
     scikit-learn ile gelen **1.797 el yazısı rakam** görüntüsünü (8×8 piksel, 0–9 arası rakamlar) sınıflandırın. Veri internet gerektirmez.
 

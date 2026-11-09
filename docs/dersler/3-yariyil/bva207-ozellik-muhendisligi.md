@@ -69,6 +69,8 @@ description: Ham işlem verisinden anlamlı özellikler üretmek, dönüştürme
 
 ## 4. Uygulama: aynı özellikler, üç araç
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva207_ozellik_muhendisligi.ipynb) Python örneğini tarayıcıda çalıştırın: [`ozellik_muhendisligi`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva207_ozellik_muhendisligi.ipynb)
+
 !!! question "Problem"
     [BVA104](../2-yariyil/bva104-makine-ogrenmesinin-temelleri.md)'teki kayıp modelini **ham verilerden başlayarak** kurun:
 

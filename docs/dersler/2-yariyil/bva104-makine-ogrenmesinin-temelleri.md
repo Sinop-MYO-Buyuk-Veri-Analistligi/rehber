@@ -75,6 +75,8 @@ description: Denetimli öğrenme, eğitim-test ayrımı, aşırı öğrenme ve b
 
 ## 4. Uygulama: aynı problem, üç araç
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva104_kayip_tahmini.ipynb) Python örneğini tarayıcıda çalıştırın: [`kayip_tahmini`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva104_kayip_tahmini.ipynb)
+
 !!! question "Problem"
     `musteri_kayip.csv`: 2025'in ikinci yarısında aktif 970 müşteri ve 2026'nın ilk çeyreğinde alışveriş yapıp yapmadıkları (kayıp = 1). Kayıp oranı %38,6 (374 müşteri).
 

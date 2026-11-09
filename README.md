@@ -1,6 +1,6 @@
 # Büyük Veri Analistliği Rehberi
 
-[![Siteyi yayınla](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/actions/workflows/siteyi-yayinla.yml/badge.svg)](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/actions/workflows/siteyi-yayinla.yml)
+[![Siteyi yayımla](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/actions/workflows/siteyi-yayinla.yml/badge.svg)](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/actions/workflows/siteyi-yayinla.yml)
 [![Örnekleri test et](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/actions/workflows/ornekleri-test-et.yml/badge.svg)](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/actions/workflows/ornekleri-test-et.yml)
 [![İçerik: CC BY 4.0](https://img.shields.io/badge/içerik-CC%20BY%204.0-blue.svg)](LICENSE-ICERIK.md)
 [![Kod: MIT](https://img.shields.io/badge/kod-MIT-green.svg)](LICENSE)

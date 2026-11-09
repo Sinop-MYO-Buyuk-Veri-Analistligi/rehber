@@ -62,6 +62,8 @@ description: Betimsel istatistik, olasılık, güven aralığı ve hipotez testi
 
 ## 4. Uygulama: aynı problem, üç araç
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva107_kanal_sepet_testi.ipynb) Python örneğini tarayıcıda çalıştırın: [`kanal_sepet_testi`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva107_kanal_sepet_testi.ipynb)
+
 !!! question "Problem"
     Pazarlama ekibi, Mobil uygulamadan gelen siparişlerin Web sitesinden gelenlere göre **daha küçük sepetli** olduğunu düşünüyor ve mobil için ayrı kampanya planlıyor. 2025 yılı verisiyle bu iddiayı sınayın:
 

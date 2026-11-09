@@ -75,6 +75,8 @@ Bir satış serisi genellikle şu parçalara ayrılır:
 
 ## 4. Uygulama: aynı tahmin, üç araç
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva108_satis_tahmini.ipynb) Python örneğini tarayıcıda çalıştırın: [`satis_tahmini`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva108_satis_tahmini.ipynb)
+
 !!! question "Problem"
     `aylik_satis.csv` dosyasında 2024-01 ile 2025-12 arasındaki **24 aylık ciro** var. Finans ekibi 2026'nın ilk çeyreği için bütçe yapacak.
 

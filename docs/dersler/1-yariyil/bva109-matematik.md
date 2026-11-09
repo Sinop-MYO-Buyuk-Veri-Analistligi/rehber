@@ -63,6 +63,8 @@ Bu formül, Excel'deki eğilim çizgisinin, `SLOPE` fonksiyonunun ve doğrusal r
 
 ## 4. Uygulama: aynı problem, üç araç
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva109_fiyat_optimizasyonu.ipynb) Python örneğini tarayıcıda çalıştırın: [`fiyat_optimizasyonu`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva109_fiyat_optimizasyonu.ipynb)
+
 !!! question "Problem"
     Karadeniz Ticaret, "Fındık Ezmesi 350 g" ürünü için 8 hafta boyunca farklı fiyatlar denedi (varsayımsal deney):
 

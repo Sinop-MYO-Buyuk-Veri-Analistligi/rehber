@@ -81,6 +81,8 @@ description: Yapay zekâ teknolojileri haritası (görü, ses, dil, öneri, ajan
 
 ## 4. Uygulama: aynı görev, üç OCR teknolojisi
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva219_tesseract_fatura_oku.ipynb) Python örneğini tarayıcıda çalıştırın: [`tesseract_fatura_oku`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva219_tesseract_fatura_oku.ipynb)
+
 !!! question "Problem"
     Muhasebe ekibi her ay yüzlerce taranmış faturayı elle sisteme giriyor. Bir pilot için şu görev tanımlandı: **Taranmış bir faturadan fatura numarası, tarih, müşteri kodu ve genel toplamı otomatik çıkarın.** Hiçbir alan bulunamazsa belgeyi insan kontrolüne gönderin.
 

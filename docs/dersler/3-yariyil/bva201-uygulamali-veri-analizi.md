@@ -66,6 +66,8 @@ Yöneticiler önce **sonucu** duymak ister. Rapor, önce ana mesajı vermeli, ar
 
 ## 4. Uygulama: aynı vaka, üç araç
 
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva201_karlilik_analizi.ipynb) Python örneğini tarayıcıda çalıştırın: [`karlilik_analizi`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva201_karlilik_analizi.ipynb)
+
 !!! question "Vaka: Kârlılık nerede eriyor?"
     Karadeniz Ticaret'in finans müdürü "Ciro büyüyor ama kâr aynı hızla büyümüyor gibi. 2025'te kârlılığı en çok hangi kategori ve kanal düşürüyor?" diye soruyor.
 
