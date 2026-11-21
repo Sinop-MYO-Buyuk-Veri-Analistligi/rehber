@@ -20,6 +20,7 @@ Sinop Üniversitesi Meslek Yüksekokulu Büyük Veri Analistliği programının 
 - **Bir problem, üç araç:** Her derste aynı uygulama sektörde en yaygın üç araçla çözülür. Örneğin istatistikte Excel · SPSS · Python, iş zekâsında Power BI · Tableau · Python, bulutta AWS · Azure · Google Cloud.
 - **Test edilmiş kod:** Python, R, SQL (PostgreSQL, MariaDB, DuckDB), Spark/Hive, Java, C++, JavaScript, Octave ve SPSS sözdizimi örnekleri otomatik olarak çalıştırılır.
 - **Ortak sentetik veri seti:** Hayali "Karadeniz Ticaret" şirketinin müşteri, sipariş, ürün, yorum ve sosyal ağ verileri. Bir dersin çıktısı sonrakinin girdisi olur.
+- **Kısa Yollar sayfası:** Sık yapılan 10 işin Python · SQL · R · Excel karşılıkları (üç dilde aynı sonucu verdiği test edildi), klavye kısayolları, hızlı karar tabloları ve 24 dersin kopya kağıtları.
 - **Kariyer bölümü:** Meslekler ve sektörler, sertifikalar (2026 değişiklikleriyle), mülakat soruları, portfolyo, işletmede mesleki eğitim.
 - **Hukuk ve etik:** KVKK (7499 sayılı Kanun değişiklikleri ve 2026 cezaları), AB Yapay Zekâ Yasası ve Dijital Omnibus takvimi, Türkiye Yapay Zekâ Eylem Planı 2026–2030, adalet ölçütleri uygulaması.
 

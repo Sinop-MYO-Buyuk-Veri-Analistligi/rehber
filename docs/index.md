@@ -31,6 +31,14 @@ Bu rehber, Büyük Veri Analistliği ön lisans programındaki 24 dersin her bir
 
     [:octicons-arrow-right-24: Ders listesi](dersler/index.md)
 
+-   :material-lightning-bolt:{ .lg .middle } **Kısa Yollar**
+
+    ---
+
+    Sık yapılan 10 işin Python, SQL, R ve Excel karşılıkları, klavye kısayolları, karar tabloları ve 24 dersin kopya kağıtları.
+
+    [:octicons-arrow-right-24: Kısa yollar](kisa-yollar.md)
+
 -   :material-briefcase-variant:{ .lg .middle } **Kariyer**
 
     ---
@@ -62,6 +70,14 @@ Bu rehber, Büyük Veri Analistliği ön lisans programındaki 24 dersin her bir
     Açık veri setleri, araç seçiminin gerekçeleri, 2016–2026 kaynakçası ve birleşik TR–EN sözlük.
 
     [:octicons-arrow-right-24: Açık veri setleri](kaynaklar/acik-veri-setleri.md)
+
+-   :material-notebook-outline:{ .lg .middle } **Colab Defterleri**
+
+    ---
+
+    Python örneklerini kurulum yapmadan tarayıcıda çalıştırın. İlk hücre depoyu ve veri setini indirir.
+
+    [:octicons-arrow-right-24: Defter listesi](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/tree/main/notebooks)
 
 </div>
 

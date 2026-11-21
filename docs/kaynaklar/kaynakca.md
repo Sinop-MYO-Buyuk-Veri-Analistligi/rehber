@@ -5,7 +5,7 @@ description: Rehberdeki tüm sayfalarda kullanılan akademik, resmî, sektörel 
 
 # Kaynakça (2016–2026)
 
-Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmiştir (299 benzersiz kaynak). Her kaynağın yanında onu kullanan sayfalar listelenir.
+Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmiştir (305 benzersiz kaynak). Her kaynağın yanında onu kullanan sayfalar listelenir.
 
 !!! info "Kaynak ilkesi"
     İçerik, **2016–2026** döneminin akademik yayınlarına, resmî belgelere, sektör raporlarına ve uygulayıcıların deneyimlerine dayanır. Yazılım belgeleri ve mevzuat gibi sürekli güncellenen kaynaklar en güncel sürümleriyle verilmiştir. Daha eski klasik eserler yalnızca güncel baskıları üzerinden anılmıştır.
@@ -78,7 +78,7 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - Malkov, Y. A. ve Yashunin, D. A. (2020). Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs. *IEEE TPAMI, 42*(4), 824–836. <https://doi.org/10.1109/TPAMI.2018.2889473> <small>· [BVA105](../dersler/1-yariyil/bva105-veri-yapilari-ve-algoritmalar.md)</small>
 - Martínez-Plumed, F. ve diğ. (2021). CRISP-DM Twenty Years Later: From Data Mining Processes to Data Science Trajectories. *IEEE Transactions on Knowledge and Data Engineering, 33*(8), 3048–3061. <https://doi.org/10.1109/TKDE.2019.2962680> <small>· [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md), [BVA229](../dersler/3-yariyil/bva229-proje-yonetimi-ve-uygulamalari.md)</small>
 - Matthes, E. (2023). *Python Crash Course* (3. baskı). No Starch Press. <small>· [BVA101](../dersler/1-yariyil/bva101-programlama-temelleri.md)</small>
-- McKinney, W. (2022). *Python for Data Analysis* (3. baskı). O'Reilly. Ücretsiz çevrim içi: <https://wesmckinney.com/book/> <small>· [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md), [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md)</small>
+- McKinney, W. (2022). *Python for Data Analysis* (3. baskı). O'Reilly. Ücretsiz çevrim içi: <https://wesmckinney.com/book/> <small>· [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md), [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md), [Kısa Yollar](../kisa-yollar.md)</small>
 - Menczer, F., Fortunato, S. ve Davis, C. A. (2020). *A First Course in Network Science*. Cambridge University Press. <small>· [BVA205](../dersler/3-yariyil/bva205-sosyal-ag-analizi.md)</small>
 - Mitchell, M. ve diğ. (2019). Model Cards for Model Reporting. *FAT\* '19*. <https://doi.org/10.1145/3287560.3287596> <small>· [BVA104](../dersler/2-yariyil/bva104-makine-ogrenmesinin-temelleri.md), [Yapay Zekâ Etiği ve AB Yapay Zekâ Yasası](../hukuk-ve-etik/yapay-zeka-yasasi-ve-etik.md)</small>
 - Molnar, C. (2022). *Interpretable Machine Learning* (2. baskı). Ücretsiz: <https://christophm.github.io/interpretable-ml-book/> <small>· [BVA104](../dersler/2-yariyil/bva104-makine-ogrenmesinin-temelleri.md)</small>
@@ -116,7 +116,7 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - Vuorikari, R., Kluzer, S. ve Punie, Y. (2022). *DigComp 2.2: The Digital Competence Framework for Citizens*. Avrupa Komisyonu Ortak Araştırma Merkezi. <https://doi.org/10.2760/115376> <small>· [BVA119](../dersler/1-yariyil/bva119-medya-okuryazarligi.md)</small>
 - Wasserstein, R. L. ve Lazar, N. A. (2016). The ASA Statement on p-Values: Context, Process, and Purpose. *The American Statistician, 70*(2), 129–133. <https://doi.org/10.1080/00031305.2016.1154108> <small>· [BVA107](../dersler/1-yariyil/bva107-istatistik-ve-olasilik.md)</small>
 - Wei, J. ve diğ. (2022). Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. *NeurIPS 35*. <https://arxiv.org/abs/2201.11903> <small>· [BVA118](../dersler/2-yariyil/bva118-uretken-yapay-zekalar.md)</small>
-- Wickham, H., Çetinkaya-Rundel, M. ve Grolemund, G. (2023). *R for Data Science* (2. baskı). O'Reilly. Ücretsiz: <https://r4ds.hadley.nz/> <small>· [BVA101](../dersler/1-yariyil/bva101-programlama-temelleri.md), [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md), [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md)</small>
+- Wickham, H., Çetinkaya-Rundel, M. ve Grolemund, G. (2023). *R for Data Science* (2. baskı). O'Reilly. Ücretsiz: <https://r4ds.hadley.nz/> <small>· [BVA101](../dersler/1-yariyil/bva101-programlama-temelleri.md), [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md), [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md), [Kısa Yollar](../kisa-yollar.md)</small>
 - Wickham, H. ve diğ. (2019). Welcome to the Tidyverse. *Journal of Open Source Software, 4*(43), 1686. <https://doi.org/10.21105/joss.01686> <small>· [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md)</small>
 - Wilke, C. O. (2019). *Fundamentals of Data Visualization*. O'Reilly. Ücretsiz: <https://clauswilke.com/dataviz/> <small>· [BVA209](../dersler/3-yariyil/bva209-veri-gorsellestirme.md)</small>
 - Wilkinson, M. D. ve diğ. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data*, 3, 160018. <https://doi.org/10.1038/sdata.2016.18> <small>· [Açık Veri Setleri](../kaynaklar/acik-veri-setleri.md)</small>
@@ -130,7 +130,7 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 
 ## Resmî belgeler, sektörel kaynaklar ve dokümantasyon
 
-<small>143 kaynak</small>
+<small>149 kaynak</small>
 
 - 6698 sayılı Kişisel Verilerin Korunması Kanunu (Resmî Gazete, 07.04.2016). <https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5> <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
 - 7499 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun (Resmî Gazete, 12.03.2024, 32487). <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
@@ -153,11 +153,13 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - Databricks. *Databricks Certification*. <https://www.databricks.com/learn/certification> <small>· [Sertifikalar](../kariyer/sertifikalar.md)</small>
 - Davenport, T. H. ve Patil, D. J. (2022). Is Data Scientist Still the Sexiest Job of the 21st Century? *Harvard Business Review*. <https://hbr.org/2022/07/is-data-scientist-still-the-sexiest-job-of-the-21st-century> <small>· [Sektör Rehberi](../kariyer/sektor-rehberi.md)</small>
 - dbt Labs. *dbt belgeleri*. <https://docs.getdbt.com/> <small>· [BVA207](../dersler/3-yariyil/bva207-ozellik-muhendisligi.md)</small>
+- DuckDB. *Documentation* (SQL ve pencere fonksiyonları). <https://duckdb.org/docs/> <small>· [Kısa Yollar](../kisa-yollar.md)</small>
 - DuckDB. *Parquet ve Hive bölümleme*. <https://duckdb.org/docs/stable/data/partitioning/hive_partitioning> <small>· [BVA106](../dersler/2-yariyil/bva106-buyuk-veri-teknolojileri.md)</small>
 - DuckDB. *SQL Introduction*. <https://duckdb.org/docs/stable/sql/introduction> <small>· [BVA207](../dersler/3-yariyil/bva207-ozellik-muhendisligi.md)</small>
 - European Data Protection Board (2025). *Guidelines 01/2025 on Pseudonymisation* (kamuoyu görüşüne açılan sürüm). <https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines_en> <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
 - Feast. *Feature store belgeleri*. <https://docs.feast.dev/> <small>· [BVA207](../dersler/3-yariyil/bva207-ozellik-muhendisligi.md)</small>
 - Gephi. *Quick Start Guide*. <https://gephi.org/users/quick-start/> <small>· [BVA205](../dersler/3-yariyil/bva205-sosyal-ag-analizi.md)</small>
+- Git. *Pro Git* kitabı (çevrim içi, güncel sürüm; Türkçe çevirisi var). <https://git-scm.com/book/tr/v2> <small>· [Kısa Yollar](../kisa-yollar.md)</small>
 - GitHub (2025). *Octoverse 2025*. <https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/> <small>· [BVA101](../dersler/1-yariyil/bva101-programlama-temelleri.md), [Trendler 2026](../trendler.md)</small>
 - GitHub Docs. *About GitHub Pages*. <https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages> <small>· [Portfolyo ve GitHub](../kariyer/portfolyo.md)</small>
 - GitHub Docs. *Managing your profile README*. <https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme> <small>· [Portfolyo ve GitHub](../kariyer/portfolyo.md)</small>
@@ -199,6 +201,7 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - Microsoft. *ÇAPRAZARA (XLOOKUP) işlevi*. <https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929> <small>· [BVA113](../dersler/1-yariyil/bva113-ileri-ofis-uygulamalari.md)</small>
 - Microsoft. *ÇOKETOPLA (SUMIFS) işlevi*. <https://support.microsoft.com/en-us/office/sumifs-function-c9e748f5-7ea7-455d-9406-611cebce642b> <small>· [BVA113](../dersler/1-yariyil/bva113-ileri-ofis-uygulamalari.md)</small>
 - Microsoft. *Çözücü ile problem tanımlama ve çözme*. <https://support.microsoft.com/en-us/office/define-and-solve-a-problem-by-using-solver-5d1a388f-079d-43ac-a7eb-f63e45925040> <small>· [BVA109](../dersler/1-yariyil/bva109-matematik.md)</small>
+- Microsoft. *Excel işlevleri (kategoriye göre)*. <https://support.microsoft.com/tr-TR/Excel/excel-functions-by-category> <small>· [Kısa Yollar](../kisa-yollar.md)</small>
 - Microsoft. *Excel'de Python*. <https://support.microsoft.com/en-us/office/introduction-to-python-in-excel-55643c2e-ff56-4168-b1ce-9428c8308545> <small>· [BVA113](../dersler/1-yariyil/bva113-ileri-ofis-uygulamalari.md)</small>
 - Microsoft. *Excel'de tahmin işlevleri (FORECAST.ETS)*. <https://support.microsoft.com/en-us/office/forecasting-functions-reference-897a2fe9-6595-4680-a0b0-93e0308d5f6e> <small>· [BVA108](../dersler/2-yariyil/bva108-ileri-veri-analitigi.md)</small>
 - Microsoft Learn. *Exam and assessment lab retirement*. <https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams> <small>· [Sertifikalar](../kariyer/sertifikalar.md)</small>
@@ -212,7 +215,9 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - Microsoft. *SQL Server teknik belgeleri*. <https://learn.microsoft.com/tr-tr/sql/sql-server/> <small>· [BVA112](../dersler/2-yariyil/bva112-veritabani-teknolojileri.md)</small>
 - Microsoft. *Synapse serverless SQL ile Parquet sorgulama*. <https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/query-parquet-files> <small>· [BVA203](../dersler/3-yariyil/bva203-buyuk-veri-icin-bulut-bilisim.md)</small>
 - Microsoft. *T.TEST fonksiyonu*. <https://support.microsoft.com/en-us/office/t-test-function-d4e08ec3-c545-485f-962e-276f7cbed055> <small>· [BVA107](../dersler/1-yariyil/bva107-istatistik-ve-olasilik.md)</small>
+- Microsoft. *Visual Studio Code — Key Bindings*. <https://code.visualstudio.com/docs/getstarted/keybindings> <small>· [Kısa Yollar](../kisa-yollar.md)</small>
 - Microsoft. *What's happening to Azure Data Studio?* <https://learn.microsoft.com/en-us/azure-data-studio/whats-happening-azure-data-studio> <small>· [BVA112](../dersler/2-yariyil/bva112-veritabani-teknolojileri.md)</small>
+- Microsoft. *Windows için Excel'de klavye kısayolları*. <https://support.microsoft.com/tr-tr/office/windows-için-excel-de-klavye-kısayolları-1798d9d5-842a-42b8-9c99-9b7213f0040f> <small>· [Kısa Yollar](../kisa-yollar.md)</small>
 - mlxtend. *Association rules*. <https://rasbt.github.io/mlxtend/user_guide/frequent_patterns/association_rules/> <small>· [BVA102](../dersler/2-yariyil/bva102-veri-madenciligi.md)</small>
 - Mozilla. *MDN JavaScript Guide*. <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide> <small>· [BVA101](../dersler/1-yariyil/bva101-programlama-temelleri.md)</small>
 - Near, J. P. ve Abuah, C. (2021). *Programming Differential Privacy*. Ücretsiz: <https://programming-dp.com/> <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
@@ -230,6 +235,7 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - Paraşüt (2026). *Stajyer maaşı 2026: hesaplama ve devlet katkısı*. <https://www.parasut.com/blog/stajyer-maasi> <small>· [İşletmede Mesleki Eğitim ve Staj](../kariyer/ime-ve-staj.md)</small>
 - pgvector. <https://github.com/pgvector/pgvector> <small>· [BVA112](../dersler/2-yariyil/bva112-veritabani-teknolojileri.md)</small>
 - Plotly. *Plotly Python belgeleri*. <https://plotly.com/python/> <small>· [BVA209](../dersler/3-yariyil/bva209-veri-gorsellestirme.md)</small>
+- Posit. *Keyboard Shortcuts in the RStudio IDE*. <https://support.posit.co/hc/en-us/articles/200711853-Keyboard-Shortcuts-in-the-RStudio-IDE> <small>· [Kısa Yollar](../kisa-yollar.md)</small>
 - Posit. *Quarto belgeleri*. <https://quarto.org/docs/guide/> <small>· [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md)</small>
 - PostgreSQL Global Development Group. *PostgreSQL 16 belgeleri*. <https://www.postgresql.org/docs/16/> <small>· [BVA112](../dersler/2-yariyil/bva112-veritabani-teknolojileri.md)</small>
 - PPC Land (2026, 11 Haziran). *ChatGPT drops to 52.7% as Claude triples its AI traffic share* (Similarweb verileri). <https://ppc.land/chatgpt-drops-to-52-7-as-claude-triples-its-ai-traffic-share> <small>· [BVA118](../dersler/2-yariyil/bva118-uretken-yapay-zekalar.md), [Araç Seçimi ve Gerekçeler](../kaynaklar/platform-secimi.md), [Trendler 2026](../trendler.md)</small>

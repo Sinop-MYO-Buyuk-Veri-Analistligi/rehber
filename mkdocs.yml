@@ -120,6 +120,7 @@ nav:
       - baslarken/index.md
       - Kurulum: baslarken/kurulum.md
       - Ortak Veri Seti: baslarken/ortak-veri-seti.md
+  - Kısa Yollar: kisa-yollar.md
   - Dersler:
       - dersler/index.md
       - 1. Yarıyıl:
