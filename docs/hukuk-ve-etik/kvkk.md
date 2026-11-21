@@ -1,6 +1,6 @@
 ---
 title: KVKK ve Veri Koruma
-description: Veri analistleri için 6698 sayılı KVKK; 7499 sayılı Kanunla gelen 2024 değişiklikleri, yurt dışına aktarım, üretken yapay zekâ rehberi, 2026 idari para cezaları ve takma ad / k-anonimlik uygulaması.
+description: Veri analistleri için 6698 sayılı KVKK; 7499 sayılı Kanunla gelen 2024 değişiklikleri, üniversiteleri kapsayan 2026/1301 sayılı İlke Kararı, yurt dışına aktarım, üretken yapay zekâ rehberi, 2026 idari para cezaları ve takma ad / k-anonimlik uygulaması.
 ---
 
 # KVKK ve Veri Koruma
@@ -63,6 +63,19 @@ Cezalar her yıl yeniden değerleme oranında artırılır. 2026 için oran **%2
 | VERBİS kayıt ve bildirim | 341.809 | 17.092.242 |
 | Yurt dışı aktarımda standart sözleşme bildirimi | 90.308 | 1.806.377 |
 
+## Üniversitelerin internette paylaşımı: 2026/1301 sayılı İlke Kararı
+
+Kişisel Verileri Koruma Kurulu'nun 1 Temmuz 2026 tarihli ve 2026/1301 sayılı *Kamu Tüzel Kişiliğini Haiz Veri Sorumluları Tarafından Kişisel Verilerin İnternet Ortamında Paylaşılması Hakkında İlke Kararı*, 28 Temmuz 2026 tarihli ve 33323 sayılı Resmî Gazete'de yayımlandı. Karar; kamu kurumlarını, belediyeleri, il özel idarelerini ve **üniversiteleri** kapsar. Yalnızca resmî internet siteleri değil, kurumların **sosyal medya hesapları** da kapsamdadır.
+
+Kararın temel mesajları:
+
+- Kişisel veri içeren bir belgeyi internette yayımlamak da **kişisel veri işleme** faaliyetidir. Bu nedenle Kanun'un 5. maddesindeki (özel nitelikli veriler için 6. maddesindeki) işleme şartlarından birine dayanmalıdır.
+- Paylaşım **amaçla sınırlı ve ölçülü** olmalıdır. Amacın gerektirmediği kişisel veriler yayımlanmamalı, gerekli teknik ve idari tedbirler alınmalıdır.
+- Örneğin sınav ve mülakat sonuçları gibi listeler, kişileri gereksiz yere tanımlayacak biçimde toplu olarak yayımlanmamalıdır.
+
+!!! tip "Öğrenciler, kulüpler ve analistler için pratik sonuç"
+    Ders, kulüp veya proje sayfalarında öğrenci adı, numarası, fotoğrafı ve iletişim bilgisini **varsayılan olarak yayımlamayın**. Sonuçları toplulaştırılmış ve kişiyi tanımlamayan biçimde paylaşın. Kişisel bilgi gerekiyorsa kişinin bilgilendirilmiş açık rızasını yazılı olarak alın ve rızanın her kanal (web sitesi, sosyal medya, basılı materyal) için ayrı verildiğinden emin olun. GitHub gibi sürüm kontrollü ortamlarda bir dosyayı silmek onu geçmişten silmez. Bu nedenle kişisel veriyi **hiç commit etmemek** en güvenli yoldur.
+
 ## Üretken yapay zekâ ve kişisel veri
 
 Kurum, **24 Kasım 2025**'te *Üretken Yapay Zekâ ve Kişisel Verilerin Korunması Rehberi (15 Soruda)* yayımladı. Rehber; üretken yapay zekânın yaşam döngüsünü ve risklerini, bu sistemlerdeki veri işlemenin KVKK karşısındaki durumunu ve bireysel kullanıcılar ile ebeveynler için önerileri ele alır.
@@ -115,6 +128,7 @@ Avrupa Birliği'ndeki kişilere hizmet veren Türk şirketleri **GDPR**'a (2016/
 - 6698 sayılı Kişisel Verilerin Korunması Kanunu (Resmî Gazete, 07.04.2016). <https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5>
 - 7499 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun (Resmî Gazete, 12.03.2024, 32487).
 - Kişisel Verilerin Yurt Dışına Aktarılmasına İlişkin Usul ve Esaslar Hakkında Yönetmelik (Resmî Gazete, 10.07.2024).
+- Kişisel Verileri Koruma Kurulu (2026). *Kamu Tüzel Kişiliğini Haiz Veri Sorumluları Tarafından Kişisel Verilerin İnternet Ortamında Paylaşılması Hakkında İlke Kararı* (2026/1301; Resmî Gazete, 28.07.2026, 33323). Kamuoyu duyurusu: <https://www.kvkk.gov.tr/Icerik/8835/kamu-tuzel-kisiligini-haiz-veri-sorumlulari-tarafindan-kisisel-verilerin-internet-ortaminda-paylasilmasi-hakkinda-kisisel-verileri-koruma-kurulunun-01-07-2026-tarihli-ve-2026-1301-sayili-ilke-kararina-iliskin-kamuoyu-duyurusu>
 - Kişisel Verileri Koruma Kurumu (2025). *Üretken Yapay Zekâ ve Kişisel Verilerin Korunması Rehberi (15 Soruda)*. <https://www.kvkk.gov.tr/Icerik/8547/uretken-yapay-zeka-ve-kisisel-verilerin-korunmasi-rehberi-15-soruda>
 - Kişisel Verileri Koruma Kurumu. *Rehberler* (anonimleştirme, veri güvenliği, aydınlatma). <https://www.kvkk.gov.tr/Icerik/2030/rehberler>
 - Cottgroup (2025). *Administrative fine amounts in KVKK for 2026*. <https://cottgroup.com/tr/mevzuat/item/administrative-fine-amounts-in-kvkk-for-2026>

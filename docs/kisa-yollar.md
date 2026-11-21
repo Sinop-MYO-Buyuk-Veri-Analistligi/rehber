@@ -12,7 +12,7 @@ Bu sayfa, veri işinde en sık ihtiyaç duyacağınız **kısa yolları** tek ye
 
 ## 1. Sık yapılan 10 iş, dört araçta
 
-Tam kodlar: [`kisa_yollar.py`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/blob/main/ornekler/kisa_yollar/kisa_yollar.py) · [`kisa_yollar.sql`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/blob/main/ornekler/kisa_yollar/kisa_yollar.sql) · [`kisa_yollar.R`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/blob/main/ornekler/kisa_yollar/kisa_yollar.R). Excel formülleri **Türkçe Excel** için yazılmıştır: işlev adları Türkçe, ayırıcı noktalı virgüldür. İngilizce adları parantez içinde verilmiştir.
+Tam kodlar: [`kisa_yollar.py`](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/ornekler/kisa_yollar/kisa_yollar.py) · [`kisa_yollar.sql`](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/ornekler/kisa_yollar/kisa_yollar.sql) · [`kisa_yollar.R`](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/ornekler/kisa_yollar/kisa_yollar.R). Excel formülleri **Türkçe Excel** için yazılmıştır: işlev adları Türkçe, ayırıcı noktalı virgüldür. İngilizce adları parantez içinde verilmiştir.
 
 ### 1) Eksik değer oranı
 

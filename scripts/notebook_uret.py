@@ -19,8 +19,8 @@ from pathlib import Path
 
 KOK = Path(__file__).resolve().parents[1]
 HEDEF = KOK / "notebooks"
-DEPO = "https://github.com/vcicek/buyuk-veri-analistligi-rehberi"
-COLAB = "https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks"
+DEPO = "https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber"
+COLAB = "https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks"
 
 
 def hucre(tur: str, kaynak: str) -> dict:
@@ -40,7 +40,7 @@ def kurulum_kodu(kod: str) -> str:
         "",
         'if not os.path.exists("ornekler"):',
         f'    subprocess.run(["git", "clone", "-q", "{DEPO}.git"], check=True)',
-        '    os.chdir("buyuk-veri-analistligi-rehberi")',
+        '    os.chdir("rehber")',
         'print("Çalışma klasörü:", os.getcwd())',
     ]
     ek = []

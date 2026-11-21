@@ -63,7 +63,7 @@ Bu formül, Excel'deki eğilim çizgisinin, `SLOPE` fonksiyonunun ve doğrusal r
 
 ## 4. Uygulama: aynı problem, üç araç
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva109_fiyat_optimizasyonu.ipynb) Python örneğini tarayıcıda çalıştırın: [`fiyat_optimizasyonu`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva109_fiyat_optimizasyonu.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva109_fiyat_optimizasyonu.ipynb) Python örneğini tarayıcıda çalıştırın: [`fiyat_optimizasyonu`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva109_fiyat_optimizasyonu.ipynb)
 
 !!! question "Problem"
     Karadeniz Ticaret, "Fındık Ezmesi 350 g" ürünü için 8 hafta boyunca farklı fiyatlar denedi (varsayımsal deney):
@@ -88,7 +88,7 @@ Bu formül, Excel'deki eğilim çizgisinin, `SLOPE` fonksiyonunun ve doğrusal r
 
 === "Excel"
 
-    Hazır dosya: [`ornekler/bva109/excel/fiyat_optimizasyonu.xlsx`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/raw/main/ornekler/bva109/excel/fiyat_optimizasyonu.xlsx)
+    Hazır dosya: [`ornekler/bva109/excel/fiyat_optimizasyonu.xlsx`](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/raw/main/ornekler/bva109/excel/fiyat_optimizasyonu.xlsx)
 
     | Hücre | Formül (EN) | Türkçe Excel |
     |---|---|---|

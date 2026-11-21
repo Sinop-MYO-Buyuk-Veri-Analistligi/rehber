@@ -55,12 +55,12 @@ Program bilgi paketinde mezunlar için öngörülen meslekler: **veri analisti, 
 | **Grafik arayüzlü araçlar** | Excel, SPSS, Power BI, Tableau, KNIME, Gephi vb. | Sayfadaki adım adım yönergeleri izleyin. Hazır çalışma kitapları depoda bulunur. |
 
 !!! tip "Komutları depo kök klasöründen çalıştırın"
-    Tüm örnekler veri dosyalarına `ornekler/veri/...` gibi **göreli yollarla** erişir. Bu nedenle komutları her zaman deponun kök klasöründen (`buyuk-veri-analistligi-rehberi/`) çalıştırın.
+    Tüm örnekler veri dosyalarına `ornekler/veri/...` gibi **göreli yollarla** erişir. Bu nedenle komutları her zaman deponun kök klasöründen (`rehber/`) çalıştırın.
 
 ## Depo yapısı
 
 ```text
-buyuk-veri-analistligi-rehberi/
+rehber/
 ├── docs/                  # Bu web sitesinin sayfaları (Markdown)
 │   ├── dersler/           # 24 ders sayfası (1-yariyil/, 2-yariyil/, 3-yariyil/)
 │   ├── kariyer/           # Meslekler, sertifikalar, mülakat, portfolyo, İME

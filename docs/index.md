@@ -13,6 +13,9 @@ Bu rehber, Büyük Veri Analistliği ön lisans programındaki 24 dersin her bir
 
 <small>Hazırlayan: **Öğr. Gör. Veysel ÇİÇEK** · Özverili Yapay Zeka Kulübü. Sinop Üniversitesi Meslek Yüksekokulu Büyük Veri Analistliği programının dersleri esas alınarak hazırlanmıştır.</small>
 
+!!! tip "Öğrenci topluluğumuz"
+    Rehberdeki konuları atölyelerde birlikte uygulamak, proje ve yarışma takımlarına katılmak için programımızın öğrencilerinin kurduğu [**Özverili Yapay Zekâ Kulübü**](https://ozverili-yapay-zeka-kulubu.github.io/)'ne göz atın.
+
 <div class="grid cards" markdown>
 
 -   :material-rocket-launch:{ .lg .middle } **Başlarken**
@@ -77,7 +80,7 @@ Bu rehber, Büyük Veri Analistliği ön lisans programındaki 24 dersin her bir
 
     Python örneklerini kurulum yapmadan tarayıcıda çalıştırın. İlk hücre depoyu ve veri setini indirir.
 
-    [:octicons-arrow-right-24: Defter listesi](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/tree/main/notebooks)
+    [:octicons-arrow-right-24: Defter listesi](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/tree/main/notebooks)
 
 </div>
 
@@ -96,14 +99,14 @@ Bu rehber, Büyük Veri Analistliği ön lisans programındaki 24 dersin her bir
 === "Tarayıcıda (kurulum yok)"
 
     1. Bir ders sayfası açın, örneğin [BVA101 Programlama Temelleri](dersler/1-yariyil/bva101-programlama-temelleri.md).
-    2. Uygulama bölümündeki kodu kopyalayın veya [`notebooks/`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/tree/main/notebooks) klasöründeki defteri **Google Colab** ile açın.
+    2. Uygulama bölümündeki kodu kopyalayın veya [`notebooks/`](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/tree/main/notebooks) klasöründeki defteri **Google Colab** ile açın.
     3. Defterin ilk hücresi depoyu ve veri setini otomatik indirir.
 
 === "Kendi bilgisayarınızda"
 
     ```bash
-    git clone https://github.com/vcicek/buyuk-veri-analistligi-rehberi.git
-    cd buyuk-veri-analistligi-rehberi
+    git clone https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber.git
+    cd rehber
     python -m venv .venv
     source .venv/bin/activate        # Windows: .venv\Scripts\activate
     pip install -r requirements-ornekler.txt

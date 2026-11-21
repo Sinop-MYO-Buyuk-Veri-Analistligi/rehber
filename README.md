@@ -1,13 +1,13 @@
 # Büyük Veri Analistliği Rehberi
 
-[![Siteyi yayımla](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/actions/workflows/siteyi-yayinla.yml/badge.svg)](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/actions/workflows/siteyi-yayinla.yml)
-[![Örnekleri test et](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/actions/workflows/ornekleri-test-et.yml/badge.svg)](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/actions/workflows/ornekleri-test-et.yml)
+[![Siteyi yayımla](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/actions/workflows/siteyi-yayinla.yml/badge.svg)](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/actions/workflows/siteyi-yayinla.yml)
+[![Örnekleri test et](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/actions/workflows/ornekleri-test-et.yml/badge.svg)](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/actions/workflows/ornekleri-test-et.yml)
 [![İçerik: CC BY 4.0](https://img.shields.io/badge/içerik-CC%20BY%204.0-blue.svg)](LICENSE-ICERIK.md)
 [![Kod: MIT](https://img.shields.io/badge/kod-MIT-green.svg)](LICENSE)
 
 **Mezuniyet sonrası iş hayatında ihtiyaç duyacağınız bilgi, belge ve uygulamalar tek yerde.**
 
-📖 **Web sitesi:** https://vcicek.github.io/buyuk-veri-analistligi-rehberi/
+📖 **Web sitesi:** https://sinop-myo-buyuk-veri-analistligi.github.io/rehber/
 
 Hazırlayan: **Öğr. Gör. Veysel ÇİÇEK** · Özverili Yapay Zeka Kulübü
 Sinop Üniversitesi Meslek Yüksekokulu Büyük Veri Analistliği programının dersleri esas alınarak hazırlanmıştır.
@@ -43,8 +43,8 @@ Sinop Üniversitesi Meslek Yüksekokulu Büyük Veri Analistliği programının 
 ## Hızlı başlangıç
 
 ```bash
-git clone https://github.com/vcicek/buyuk-veri-analistligi-rehberi.git
-cd buyuk-veri-analistligi-rehberi
+git clone https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber.git
+cd rehber
 python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements-ornekler.txt

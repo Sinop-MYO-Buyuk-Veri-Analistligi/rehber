@@ -70,7 +70,7 @@ Ağda **içeride sık, dışarıyla seyrek bağlantılı** grupları bulmaktır.
 
 ## 4. Uygulama: aynı ağ, üç araç
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva205_ag_analizi.ipynb) Python örneğini tarayıcıda çalıştırın: [`ag_analizi`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva205_ag_analizi.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva205_ag_analizi.ipynb) Python örneğini tarayıcıda çalıştırın: [`ag_analizi`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva205_ag_analizi.ipynb)
 
 !!! question "Problem"
     Karadeniz Ticaret'in pazarlama ekibi, marka hakkında konuşan **80 sosyal medya hesabı** arasındaki etkileşimleri topladı (`sosyal_ag_kenarlar.csv`: 202 bağlantı ve etkileşim sayısı; `sosyal_ag_hesaplar.csv`: hesabın ilgi alanı ve takipçi sayısı). Ekip şunları soruyor:

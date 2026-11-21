@@ -73,7 +73,7 @@ Programın mezun profilinde yer alan **iş zekâsı uzmanı** ve **raporlama uzm
 
 ## 4. Uygulama: aynı pano, üç araç
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva209_satis_panosu.ipynb) Python örneğini tarayıcıda çalıştırın: [`satis_panosu`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva209_satis_panosu.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva209_satis_panosu.ipynb) Python örneğini tarayıcıda çalıştırın: [`satis_panosu`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva209_satis_panosu.ipynb)
 
 !!! question "Problem"
     Karadeniz Ticaret yönetimi için **2025 satış panosu** hazırlayın:

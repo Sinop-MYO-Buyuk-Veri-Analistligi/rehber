@@ -52,7 +52,7 @@ Avrupa Ortak Dil Çerçevesi'ne (CEFR) göre **B1** düzeyinde bir kişi, alış
 
 ## 3. Veri sözlüğü (TR–EN)
 
-Depoda, iş hayatında en sık karşılaşılan **80 veri terimi** basit İngilizce örnek cümleleriyle birlikte yer alır: [`ornekler/yd101/veri_sozlugu_tr_en.csv`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/blob/main/ornekler/yd101/veri_sozlugu_tr_en.csv). Bir seçki (tablodaki bazı satırlar birden fazla terimi bir arada gösterir):
+Depoda, iş hayatında en sık karşılaşılan **80 veri terimi** basit İngilizce örnek cümleleriyle birlikte yer alır: [`ornekler/yd101/veri_sozlugu_tr_en.csv`](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/ornekler/yd101/veri_sozlugu_tr_en.csv). Bir seçki (tablodaki bazı satırlar birden fazla terimi bir arada gösterir):
 
 | English | Türkçe | Example sentence |
 |---|---|---|

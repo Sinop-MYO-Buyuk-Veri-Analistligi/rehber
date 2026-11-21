@@ -5,7 +5,7 @@ description: Rehberdeki tüm sayfalarda kullanılan akademik, resmî, sektörel 
 
 # Kaynakça (2016–2026)
 
-Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmiştir (305 benzersiz kaynak). Her kaynağın yanında onu kullanan sayfalar listelenir.
+Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmiştir (306 benzersiz kaynak). Her kaynağın yanında onu kullanan sayfalar listelenir.
 
 !!! info "Kaynak ilkesi"
     İçerik, **2016–2026** döneminin akademik yayınlarına, resmî belgelere, sektör raporlarına ve uygulayıcıların deneyimlerine dayanır. Yazılım belgeleri ve mevzuat gibi sürekli güncellenen kaynaklar en güncel sürümleriyle verilmiştir. Daha eski klasik eserler yalnızca güncel baskıları üzerinden anılmıştır.
@@ -130,7 +130,7 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 
 ## Resmî belgeler, sektörel kaynaklar ve dokümantasyon
 
-<small>149 kaynak</small>
+<small>150 kaynak</small>
 
 - 6698 sayılı Kişisel Verilerin Korunması Kanunu (Resmî Gazete, 07.04.2016). <https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5> <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
 - 7499 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun (Resmî Gazete, 12.03.2024, 32487). <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
@@ -188,6 +188,7 @@ Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmi�
 - JAX. *JAX belgeleri*. <https://docs.jax.dev/> <small>· [BVA213](../dersler/3-yariyil/bva213-derin-ogrenmenin-temelleri.md)</small>
 - Kaggle Learn. *Pandas* ve *Data Cleaning* kısa kursları (ücretsiz). <https://www.kaggle.com/learn> <small>· [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md)</small>
 - Keras. *Keras 3 belgeleri*. <https://keras.io/> <small>· [BVA213](../dersler/3-yariyil/bva213-derin-ogrenmenin-temelleri.md)</small>
+- Kişisel Verileri Koruma Kurulu (2026). *Kamu Tüzel Kişiliğini Haiz Veri Sorumluları Tarafından Kişisel Verilerin İnternet Ortamında Paylaşılması Hakkında İlke Kararı* (2026/1301; Resmî Gazete, 28.07.2026, 33323). Kamuoyu duyurusu: <https://www.kvkk.gov.tr/Icerik/8835/kamu-tuzel-kisiligini-haiz-veri-sorumlulari-tarafindan-kisisel-verilerin-internet-ortaminda-paylasilmasi-hakkinda-kisisel-verileri-koruma-kurulunun-01-07-2026-tarihli-ve-2026-1301-sayili-ilke-kararina-iliskin-kamuoyu-duyurusu> <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
 - Kişisel Verileri Koruma Kurumu. *Rehberler* (anonimleştirme, veri güvenliği, aydınlatma). <https://www.kvkk.gov.tr/Icerik/2030/rehberler> <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
 - Kişisel Verilerin Yurt Dışına Aktarılmasına İlişkin Usul ve Esaslar Hakkında Yönetmelik (Resmî Gazete, 10.07.2024). <small>· [KVKK ve Veri Koruma](../hukuk-ve-etik/kvkk.md)</small>
 - KNIME. *k-Means node* ve başlangıç kılavuzları. <https://docs.knime.com> <small>· [BVA102](../dersler/2-yariyil/bva102-veri-madenciligi.md)</small>

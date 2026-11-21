@@ -54,6 +54,8 @@ def main() -> int:
         yeni = tam_kelime(metin, eski_kullanici, yeni_kullanici)
         if yeni_depo != eski_depo:
             yeni = tam_kelime(yeni, eski_depo, yeni_depo)
+        # GitHub Pages alan adları küçük harfle yazılır: Kullanici-Adi.github.io -> kullanici-adi.github.io
+        yeni = re.sub(r"(?<=https://)([A-Za-z0-9-]+)(?=\.github\.io)", lambda m: m.group(1).lower(), yeni)
         if yeni != metin:
             yol.write_text(yeni, encoding="utf-8")
             sayac += 1

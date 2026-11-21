@@ -38,8 +38,8 @@ description: Python, R, Git, Java, veritabanları ve grafik arayüzlü araçlar�
 **Sanal ortam** (*virtual environment*), her proje için ayrı bir paket klasörüdür. Projeler birbirinin paket sürümünü bozmaz.
 
 ```bash
-git clone https://github.com/vcicek/buyuk-veri-analistligi-rehberi.git
-cd buyuk-veri-analistligi-rehberi
+git clone https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber.git
+cd rehber
 
 python -m venv .venv
 # Windows:      .venv\Scripts\activate
@@ -144,7 +144,7 @@ Bilgisayarınızda kurulu olmayan araçların (ör. R, Octave) örnekleri otomat
     - **MySQL:** Bağlantıdan sonra `SET NAMES utf8mb4;` çalıştırın.
 
 ??? failure "FileNotFoundError: ornekler/veri/... bulunamadı"
-    Komutu deponun kök klasöründe çalıştırmıyorsunuz. `cd buyuk-veri-analistligi-rehberi` ile kök klasöre geçin.
+    Komutu deponun kök klasöründe çalıştırmıyorsunuz. `cd rehber` ile kök klasöre geçin.
 
 ??? failure "ModuleNotFoundError: No module named 'pandas'"
     Sanal ortam etkin değil veya paketler kurulmamış. Sanal ortamı etkinleştirip `pip install -r requirements-ornekler.txt` komutunu tekrar çalıştırın.

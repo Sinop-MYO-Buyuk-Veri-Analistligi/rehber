@@ -75,7 +75,9 @@ description: Denetimli öğrenme, eğitim-test ayrımı, aşırı öğrenme ve b
 
 ## 4. Uygulama: aynı problem, üç araç
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva104_kayip_tahmini.ipynb) Python örneğini tarayıcıda çalıştırın: [`kayip_tahmini`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva104_kayip_tahmini.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva104_kayip_tahmini.ipynb) Python örneğini tarayıcıda çalıştırın: [`kayip_tahmini`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva104_kayip_tahmini.ipynb)
+
+:material-account-group: **Kulüpte uygula:** Bu konu [Özverili Yapay Zekâ Kulübü](https://ozverili-yapay-zeka-kulubu.github.io/) atölyesinde adım adım çalışılıyor: [İlk makine öğrenmesi modeli](https://ozverili-yapay-zeka-kulubu.github.io/atolyeler/02-ilk-makine-ogrenmesi-modeli/)
 
 !!! question "Problem"
     `musteri_kayip.csv`: 2025'in ikinci yarısında aktif 970 müşteri ve 2026'nın ilk çeyreğinde alışveriş yapıp yapmadıkları (kayıp = 1). Kayıp oranı %38,6 (374 müşteri).

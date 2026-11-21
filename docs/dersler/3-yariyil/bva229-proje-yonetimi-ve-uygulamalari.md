@@ -73,7 +73,7 @@ Veri analisti genellikle bir ekibin üyesidir. Ancak kendi analiz taleplerini ö
 
 ## 4. Uygulama: aynı proje, üç araç
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva229_kritik_yol_ve_gantt.ipynb) Python örneğini tarayıcıda çalıştırın: [`kritik_yol_ve_gantt`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva229_kritik_yol_ve_gantt.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva229_kritik_yol_ve_gantt.ipynb) Python örneğini tarayıcıda çalıştırın: [`kritik_yol_ve_gantt`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva229_kritik_yol_ve_gantt.ipynb)
 
 !!! question "Problem"
     [BVA104](../2-yariyil/bva104-makine-ogrenmesinin-temelleri.md)'teki müşteri kaybı modelini gerçek bir şirket projesine dönüştürün. CRISP-DM aşamalarına göre 12 görevlik iş listesi hazırlandı: `ornekler/bva229/proje_is_listesi.csv`. Listede görev, aşama, sorumlu, süre ve bağımlılık bilgileri yer alıyor.

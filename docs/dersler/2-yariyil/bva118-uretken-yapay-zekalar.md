@@ -78,7 +78,9 @@ Dil modeli şirketinizin iade politikasını bilmez. **Erişim destekli üretim*
 
 ## 4. Uygulama: aynı görev, üç asistan
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva118_rag_erisim_ornegi.ipynb) Python örneğini tarayıcıda çalıştırın: [`rag_erisim_ornegi`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva118_rag_erisim_ornegi.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva118_rag_erisim_ornegi.ipynb) Python örneğini tarayıcıda çalıştırın: [`rag_erisim_ornegi`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva118_rag_erisim_ornegi.ipynb)
+
+:material-account-group: **Kulüpte uygula:** Bu konu [Özverili Yapay Zekâ Kulübü](https://ozverili-yapay-zeka-kulubu.github.io/) atölyesinde adım adım çalışılıyor: [Üretken yapay zekâ ile sorumlu çalışma](https://ozverili-yapay-zeka-kulubu.github.io/atolyeler/03-uretken-yapay-zeka-ile-sorumlu-calisma/)
 
 !!! question "Görev"
     Karadeniz Ticaret'in 20 müşteri yorumunu (`ornekler/bva118/yorumlar_ornek.csv`) analiz ettirin. İstenenler: (1) yönetici özeti, (2) en sık 3 şikâyet konusu, (3) her konu için iyileştirme önerisi ve (4) **geçerli bir JSON çıktısı**.

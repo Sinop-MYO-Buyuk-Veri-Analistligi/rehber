@@ -4,9 +4,9 @@ site_description: >-
   her ders için sade özet, sektörde kullanım, aynı uygulamanın en yaygın üç araçta çözümü,
   güncel trendler, 2016–2026 kaynakları ve kariyer araçları.
 site_author: Öğr. Gör. Veysel ÇİÇEK · Özverili Yapay Zeka Kulübü
-site_url: https://vcicek.github.io/buyuk-veri-analistligi-rehberi/
-repo_url: https://github.com/vcicek/buyuk-veri-analistligi-rehberi
-repo_name: buyuk-veri-analistligi-rehberi
+site_url: https://sinop-myo-buyuk-veri-analistligi.github.io/rehber/
+repo_url: https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber
+repo_name: rehber
 edit_uri: edit/main/docs/
 copyright: >-
   İçerik <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>,
@@ -20,6 +20,9 @@ theme:
     logo: material/database-search
     repo: fontawesome/brands/github
   favicon: assets/favicon.svg
+  font:
+    text: Inter
+    code: JetBrains Mono
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -68,8 +71,11 @@ extra:
   generator: false
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/vcicek/buyuk-veri-analistligi-rehberi
-      name: GitHub deposu
+      link: https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi
+      name: Sinop MYO Büyük Veri Analistliği · GitHub
+    - icon: material/robot-happy-outline
+      link: https://ozverili-yapay-zeka-kulubu.github.io/
+      name: Özverili Yapay Zekâ Kulübü
 
 markdown_extensions:
   - abbr
@@ -156,6 +162,7 @@ nav:
       - Sertifikalar: kariyer/sertifikalar.md
       - Mülakat Hazırlığı: kariyer/mulakat.md
       - Portfolyo ve GitHub: kariyer/portfolyo.md
+      - Öğrenci Projeleri: kariyer/ogrenci-projeleri.md
       - İşletmede Mesleki Eğitim: kariyer/ime-ve-staj.md
   - Hukuk ve Etik:
       - KVKK ve Veri Koruma: hukuk-ve-etik/kvkk.md

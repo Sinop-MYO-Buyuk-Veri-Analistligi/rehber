@@ -74,7 +74,7 @@ Lakehouse yaklaşımı, iki dünyayı tek katmanda birleştirmek için önerildi
 
 ## 4. Uygulama: aynı sorgu, üç motor
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva106_pyspark_il_ozeti.ipynb) Python örneğini tarayıcıda çalıştırın: [`pyspark_il_ozeti`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva106_pyspark_il_ozeti.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva106_pyspark_il_ozeti.ipynb) Python örneğini tarayıcıda çalıştırın: [`pyspark_il_ozeti`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva106_pyspark_il_ozeti.ipynb)
 
 !!! question "Problem"
     2025 yılına ait **5 milyon** satırlık tıklama ve satın alma olayı (Parquet, aylara bölümlenmiş, ~66 MB) var. **Ciroya göre ilk 5 il** için görüntüleme sayısını, satın alma sayısını, ciroyu ve **dönüşüm oranını** (satın alma / görüntüleme) bulun.

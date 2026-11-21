@@ -29,7 +29,7 @@ Bu rehber, Büyük Veri Analistliği ön lisans programı öğrencilerinin ve me
 | Kod örnekleri ve betikler | **MIT** | Kodu kendi projelerinizde serbestçe kullanabilirsiniz. Lisans metnini korumanız yeterlidir. |
 | Sentetik veri seti | **CC BY 4.0** | Gerçek kişi veya şirketlere ait değildir. Eğitim ve portfolyo amacıyla serbestçe kullanılabilir. |
 
-Lisans metinleri: [LICENSE](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/blob/main/LICENSE) (MIT) ve [LICENSE-ICERIK.md](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/blob/main/LICENSE-ICERIK.md) (CC BY 4.0).
+Lisans metinleri: [LICENSE](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/LICENSE) (MIT) ve [LICENSE-ICERIK.md](https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/LICENSE-ICERIK.md) (CC BY 4.0).
 
 Rehber, telif hakkıyla korunan kitap, makale veya ders notlarının kopyalarını **içermez**. Bu eserlere yalnızca bağlantı verilir ve kaynak gösterilir.
 
@@ -37,7 +37,7 @@ Rehber, telif hakkıyla korunan kitap, makale veya ders notlarının kopyaların
 
 Rehberi bir çalışmada kullanırsanız şu biçimde kaynak gösterebilirsiniz:
 
-> Çiçek, V. (2026). *Büyük Veri Analistliği Rehberi* [Çevrim içi rehber]. Özverili Yapay Zeka Kulübü. CC BY 4.0. https://vcicek.github.io/buyuk-veri-analistligi-rehberi/
+> Çiçek, V. (2026). *Büyük Veri Analistliği Rehberi* [Çevrim içi rehber]. Özverili Yapay Zeka Kulübü. CC BY 4.0. https://sinop-myo-buyuk-veri-analistligi.github.io/rehber/
 
 Depodaki `CITATION.cff` dosyası sayesinde GitHub'daki **"Cite this repository"** düğmesiyle APA ve BibTeX biçimleri de alınabilir.
 

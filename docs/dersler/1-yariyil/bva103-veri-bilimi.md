@@ -88,7 +88,9 @@ Bu sorulardan hangisinde çalışırsanız çalışın, **zamanın önemli kısm
 
 ## 4. Uygulama: aynı problem, üç araç
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva103_veri_temizleme_ve_kesif.ipynb) Python örneğini tarayıcıda çalıştırın: [`veri_temizleme_ve_kesif`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva103_veri_temizleme_ve_kesif.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva103_veri_temizleme_ve_kesif.ipynb) Python örneğini tarayıcıda çalıştırın: [`veri_temizleme_ve_kesif`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva103_veri_temizleme_ve_kesif.ipynb)
+
+:material-account-group: **Kulüpte uygula:** Bu konu [Özverili Yapay Zekâ Kulübü](https://ozverili-yapay-zeka-kulubu.github.io/) atölyesinde adım adım çalışılıyor: [Pandas ile veri temizleme](https://ozverili-yapay-zeka-kulubu.github.io/atolyeler/01-pandas-ile-veri-temizleme/)
 
 !!! question "Problem"
     `musteriler_ham.csv` dosyası kasıtlı olarak kirletilmiştir. Dosyada kopya satırlar, farklı yazılmış il adları, 140 ya da -5 gibi geçersiz yaşlar ve iki farklı tarih biçimi vardır.
