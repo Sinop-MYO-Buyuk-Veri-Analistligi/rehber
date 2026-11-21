@@ -66,7 +66,7 @@ Yöneticiler önce **sonucu** duymak ister. Rapor, önce ana mesajı vermeli, ar
 
 ## 4. Uygulama: aynı vaka, üç araç
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva201_karlilik_analizi.ipynb) Python örneğini tarayıcıda çalıştırın: [`karlilik_analizi`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva201_karlilik_analizi.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva201_karlilik_analizi.ipynb) Python örneğini tarayıcıda çalıştırın: [`karlilik_analizi`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva201_karlilik_analizi.ipynb)
 
 !!! question "Vaka: Kârlılık nerede eriyor?"
     Karadeniz Ticaret'in finans müdürü "Ciro büyüyor ama kâr aynı hızla büyümüyor gibi. 2025'te kârlılığı en çok hangi kategori ve kanal düşürüyor?" diye soruyor.
@@ -80,7 +80,7 @@ Yöneticiler önce **sonucu** duymak ister. Rapor, önce ana mesajı vermeli, ar
 
 === "Excel"
 
-    Hazır dosya: [`ornekler/bva201/excel/karlilik_analizi.xlsx`](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/raw/main/ornekler/bva201/excel/karlilik_analizi.xlsx) (2025 yılı, 11.440 satış satırı)
+    Hazır dosya: [`ornekler/bva201/excel/karlilik_analizi.xlsx`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/raw/main/ornekler/bva201/excel/karlilik_analizi.xlsx) (2025 yılı, 11.440 satış satırı)
 
     **Veri sayfasındaki yardımcı sütunlar** (2. satır için):
 

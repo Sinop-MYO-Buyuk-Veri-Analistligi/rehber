@@ -80,13 +80,13 @@ Bu rehber, Büyük Veri Analistliği ön lisans programındaki 24 dersin her bir
 === "Tarayıcıda (kurulum yok)"
 
     1. Bir ders sayfası açın, örneğin [BVA101 Programlama Temelleri](dersler/1-yariyil/bva101-programlama-temelleri.md).
-    2. Uygulama bölümündeki kodu kopyalayın veya [`notebooks/`](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/tree/main/notebooks) klasöründeki defteri **Google Colab** ile açın.
+    2. Uygulama bölümündeki kodu kopyalayın veya [`notebooks/`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/tree/main/notebooks) klasöründeki defteri **Google Colab** ile açın.
     3. Defterin ilk hücresi depoyu ve veri setini otomatik indirir.
 
 === "Kendi bilgisayarınızda"
 
     ```bash
-    git clone https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi.git
+    git clone https://github.com/vcicek/buyuk-veri-analistligi-rehberi.git
     cd buyuk-veri-analistligi-rehberi
     python -m venv .venv
     source .venv/bin/activate        # Windows: .venv\Scripts\activate

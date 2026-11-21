@@ -70,7 +70,7 @@ Türkçe Excel'de fonksiyon adları da Türkçedir ve bağımsız değişken ay�
     3. Tabloya renk skalası (koşullu biçimlendirme) ve sütun grafiği ekleyin.
     4. Aynı özeti **pivot tablo** ile doğrulayın.
 
-    Hazır kitap: [`ornekler/bva113/ceyrek_satis_raporu.xlsx`](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/raw/main/ornekler/bva113/ceyrek_satis_raporu.xlsx) (3.760 satış satırı). Dosya üç programda da açılır.
+    Hazır kitap: [`ornekler/bva113/ceyrek_satis_raporu.xlsx`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/raw/main/ornekler/bva113/ceyrek_satis_raporu.xlsx) (3.760 satış satırı). Dosya üç programda da açılır.
 
 === "Microsoft Excel"
 

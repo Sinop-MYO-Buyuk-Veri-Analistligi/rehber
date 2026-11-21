@@ -4,8 +4,8 @@ site_description: >-
   her ders için sade özet, sektörde kullanım, aynı uygulamanın en yaygın üç araçta çözümü,
   güncel trendler, 2016–2026 kaynakları ve kariyer araçları.
 site_author: Öğr. Gör. Veysel ÇİÇEK · Özverili Yapay Zeka Kulübü
-site_url: https://KULLANICI_ADI.github.io/buyuk-veri-analistligi-rehberi/
-repo_url: https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi
+site_url: https://vcicek.github.io/buyuk-veri-analistligi-rehberi/
+repo_url: https://github.com/vcicek/buyuk-veri-analistligi-rehberi
 repo_name: buyuk-veri-analistligi-rehberi
 edit_uri: edit/main/docs/
 copyright: >-
@@ -68,7 +68,7 @@ extra:
   generator: false
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi
+      link: https://github.com/vcicek/buyuk-veri-analistligi-rehberi
       name: GitHub deposu
 
 markdown_extensions:

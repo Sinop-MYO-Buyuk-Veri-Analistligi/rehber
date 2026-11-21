@@ -8,7 +8,7 @@ amaçla kopyalayabilir, dağıtabilir, uyarlayabilir ve üzerine yeni içerik ü
 
 **Önerilen atıf:**
 > Çiçek, V. (2026). *Büyük Veri Analistliği Rehberi* [Çevrim içi rehber]. Özverili Yapay Zeka Kulübü.
-> CC BY 4.0. https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi
+> CC BY 4.0. https://github.com/vcicek/buyuk-veri-analistligi-rehberi
 
 Lisansın tam metni: https://creativecommons.org/licenses/by/4.0/legalcode.tr
 

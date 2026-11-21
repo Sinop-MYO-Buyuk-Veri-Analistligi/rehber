@@ -1,13 +1,13 @@
 # Büyük Veri Analistliği Rehberi
 
-[![Siteyi yayımla](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/actions/workflows/siteyi-yayinla.yml/badge.svg)](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/actions/workflows/siteyi-yayinla.yml)
-[![Örnekleri test et](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/actions/workflows/ornekleri-test-et.yml/badge.svg)](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/actions/workflows/ornekleri-test-et.yml)
+[![Siteyi yayımla](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/actions/workflows/siteyi-yayinla.yml/badge.svg)](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/actions/workflows/siteyi-yayinla.yml)
+[![Örnekleri test et](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/actions/workflows/ornekleri-test-et.yml/badge.svg)](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/actions/workflows/ornekleri-test-et.yml)
 [![İçerik: CC BY 4.0](https://img.shields.io/badge/içerik-CC%20BY%204.0-blue.svg)](LICENSE-ICERIK.md)
 [![Kod: MIT](https://img.shields.io/badge/kod-MIT-green.svg)](LICENSE)
 
 **Mezuniyet sonrası iş hayatında ihtiyaç duyacağınız bilgi, belge ve uygulamalar tek yerde.**
 
-📖 **Web sitesi:** https://KULLANICI_ADI.github.io/buyuk-veri-analistligi-rehberi/
+📖 **Web sitesi:** https://vcicek.github.io/buyuk-veri-analistligi-rehberi/
 
 Hazırlayan: **Öğr. Gör. Veysel ÇİÇEK** · Özverili Yapay Zeka Kulübü
 Sinop Üniversitesi Meslek Yüksekokulu Büyük Veri Analistliği programının dersleri esas alınarak hazırlanmıştır.
@@ -42,7 +42,7 @@ Sinop Üniversitesi Meslek Yüksekokulu Büyük Veri Analistliği programının 
 ## Hızlı başlangıç
 
 ```bash
-git clone https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi.git
+git clone https://github.com/vcicek/buyuk-veri-analistligi-rehberi.git
 cd buyuk-veri-analistligi-rehberi
 python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
@@ -70,10 +70,12 @@ pip install -r requirements.txt
 mkdocs serve          # http://127.0.0.1:8000
 ```
 
-## Bu depoyu kendi hesabınızda yayımlamak
+## Kendi kopyanızı yayımlamak (fork)
 
-1. GitHub'da `buyuk-veri-analistligi-rehberi` adlı **herkese açık** bir depo oluşturun ve dosyaları yükleyin.
-2. Bağlantılardaki yer tutucuyu kendi kullanıcı adınızla değiştirin:
+Rehberi kendi dersiniz veya kulübünüz için uyarlamak isterseniz:
+
+1. Sağ üstteki **Fork** düğmesiyle depoyu kendi hesabınıza kopyalayın ve bilgisayarınıza indirin.
+2. Site, Colab ve rozet bağlantılarını kendi kullanıcı adınıza çevirin:
    ```bash
    python scripts/repo_ayarla.py KULLANICI_ADINIZ
    ```

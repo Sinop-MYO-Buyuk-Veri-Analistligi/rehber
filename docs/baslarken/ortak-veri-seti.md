@@ -62,7 +62,7 @@ Veri rastgele üretilse de iş hayatındaki örüntüleri taşıyacak biçimde t
 Bütün kod örnekleri **deponun kök klasöründen** çalıştırılacak biçimde yazılmıştır:
 
 ```bash
-git clone https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi.git
+git clone https://github.com/vcicek/buyuk-veri-analistligi-rehberi.git
 cd buyuk-veri-analistligi-rehberi
 python ornekler/bva101/python/siparis_ozeti.py
 ```

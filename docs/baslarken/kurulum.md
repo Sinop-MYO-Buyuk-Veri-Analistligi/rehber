@@ -38,7 +38,7 @@ description: Python, R, Git, Java, veritabanları ve grafik arayüzlü araçlar�
 **Sanal ortam** (*virtual environment*), her proje için ayrı bir paket klasörüdür. Projeler birbirinin paket sürümünü bozmaz.
 
 ```bash
-git clone https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi.git
+git clone https://github.com/vcicek/buyuk-veri-analistligi-rehberi.git
 cd buyuk-veri-analistligi-rehberi
 
 python -m venv .venv

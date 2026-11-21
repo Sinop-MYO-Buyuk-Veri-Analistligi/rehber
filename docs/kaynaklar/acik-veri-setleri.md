@@ -36,7 +36,7 @@ Rehberin örnekleri sentetik [Karadeniz Ticaret](../baslarken/ortak-veri-seti.md
 
 ## Kendi verinizi üretmek
 
-- **Sentetik veri:** Rehberdeki [`uret_veri.py`](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/ornekler/veri/uret_veri.py) betiği, mevsimsellik, enflasyon ve kirli kayıtlar içeren gerçekçi bir veri setinin nasıl üretileceğini gösterir. Python'daki **Faker** kütüphanesi Türkçe ad ve adres üretebilir (`Faker("tr_TR")`).
+- **Sentetik veri:** Rehberdeki [`uret_veri.py`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/blob/main/ornekler/veri/uret_veri.py) betiği, mevsimsellik, enflasyon ve kirli kayıtlar içeren gerçekçi bir veri setinin nasıl üretileceğini gösterir. Python'daki **Faker** kütüphanesi Türkçe ad ve adres üretebilir (`Faker("tr_TR")`).
 - **Anket:** Google Forms veya Microsoft Forms ile kendi anketinizi yapın ([BVA121](../dersler/1-yariyil/bva121-arastirma-yontem-ve-teknikleri.md)). Katılımcılara aydınlatma metni sunmayı unutmayın.
 - **Web'den veri toplama:** Sitenin kullanım koşullarına ve `robots.txt` dosyasına uyun. Mümkünse sitenin resmî API'sini kullanın.
 

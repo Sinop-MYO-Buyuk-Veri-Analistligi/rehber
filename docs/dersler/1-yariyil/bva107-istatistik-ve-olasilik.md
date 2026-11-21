@@ -62,7 +62,7 @@ description: Betimsel istatistik, olasılık, güven aralığı ve hipotez testi
 
 ## 4. Uygulama: aynı problem, üç araç
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva107_kanal_sepet_testi.ipynb) Python örneğini tarayıcıda çalıştırın: [`kanal_sepet_testi`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva107_kanal_sepet_testi.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva107_kanal_sepet_testi.ipynb) Python örneğini tarayıcıda çalıştırın: [`kanal_sepet_testi`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva107_kanal_sepet_testi.ipynb)
 
 !!! question "Problem"
     Pazarlama ekibi, Mobil uygulamadan gelen siparişlerin Web sitesinden gelenlere göre **daha küçük sepetli** olduğunu düşünüyor ve mobil için ayrı kampanya planlıyor. 2025 yılı verisiyle bu iddiayı sınayın:
@@ -74,7 +74,7 @@ description: Betimsel istatistik, olasılık, güven aralığı ve hipotez testi
 
 === "Excel"
 
-    Hazır çalışma kitabı: [`ornekler/bva107/excel/kanal_sepet_testi.xlsx`](https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/raw/main/ornekler/bva107/excel/kanal_sepet_testi.xlsx). `Veri` sayfasında iki sütun vardır (A: Mobil, B: Web). `Analiz` sayfasındaki formüller:
+    Hazır çalışma kitabı: [`ornekler/bva107/excel/kanal_sepet_testi.xlsx`](https://github.com/vcicek/buyuk-veri-analistligi-rehberi/raw/main/ornekler/bva107/excel/kanal_sepet_testi.xlsx). `Veri` sayfasında iki sütun vardır (A: Mobil, B: Web). `Analiz` sayfasındaki formüller:
 
     | Ölçü | İngilizce Excel | Türkçe Excel |
     |---|---|---|

@@ -19,8 +19,8 @@ from pathlib import Path
 
 KOK = Path(__file__).resolve().parents[1]
 HEDEF = KOK / "notebooks"
-DEPO = "https://github.com/KULLANICI_ADI/buyuk-veri-analistligi-rehberi"
-COLAB = "https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks"
+DEPO = "https://github.com/vcicek/buyuk-veri-analistligi-rehberi"
+COLAB = "https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks"
 
 
 def hucre(tur: str, kaynak: str) -> dict:

@@ -73,7 +73,7 @@ Türkçe **eklemeli** (*agglutinative*) bir dildir: "beğen-e-me-dik-ler-imiz-de
 
 ## 4. Uygulama: aynı problem, üç yaklaşım
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva110_hugging_face_bert_ince_ayar.ipynb) Python örneğini tarayıcıda çalıştırın: [`hugging_face_bert_ince_ayar`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva110_hugging_face_bert_ince_ayar.ipynb) · [`scikit_learn_duygu_analizi_tfidf`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva110_scikit_learn_duygu_analizi_tfidf.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva110_hugging_face_bert_ince_ayar.ipynb) Python örneğini tarayıcıda çalıştırın: [`hugging_face_bert_ince_ayar`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva110_hugging_face_bert_ince_ayar.ipynb) · [`scikit_learn_duygu_analizi_tfidf`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva110_scikit_learn_duygu_analizi_tfidf.ipynb)
 
 !!! question "Problem"
     `yorumlar.csv` dosyasında 3.000 Türkçe ürün yorumu ve duygu etiketi (olumlu / nötr / olumsuz) var. Yorumların bir kısmı **karışık duygu** içerir: "Kargo hızlıydı ama ürün kalitesiz". Bu nedenle görev göründüğünden zordur.

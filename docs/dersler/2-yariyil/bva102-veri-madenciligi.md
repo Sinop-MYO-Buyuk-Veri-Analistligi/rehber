@@ -69,7 +69,7 @@ Algoritma, **küme içi kareler toplamını** (*inertia*) küçültür. Uzaklık
 
 ## 4. Uygulama: aynı problem, üç araç
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva102_rfm_kumeleme.ipynb) Python örneğini tarayıcıda çalıştırın: [`rfm_kumeleme`](https://colab.research.google.com/github/KULLANICI_ADI/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva102_rfm_kumeleme.ipynb)
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva102_rfm_kumeleme.ipynb) Python örneğini tarayıcıda çalıştırın: [`rfm_kumeleme`](https://colab.research.google.com/github/vcicek/buyuk-veri-analistligi-rehberi/blob/main/notebooks/bva102_rfm_kumeleme.ipynb)
 
 !!! question "Problem"
     Pazarlama ekibi müşterilere aynı e-postayı gönderiyor ve farklı gruplara farklı kampanya yapmak istiyor.
