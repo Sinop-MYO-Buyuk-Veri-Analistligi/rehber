@@ -5,6 +5,14 @@ description: Dördüncü yarıyıldaki işletmede mesleki eğitim (+1 modeli) ve
 
 # İşletmede Mesleki Eğitim ve Staj
 
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">4. yarıyıl</span><span>+1 eğitim modeli</span><span>Mevzuat 2026</span></div>
+
+- Son yarıyıl işletmede geçer (+1 modeli); başvuru ve değerlendirme için MYO yönergesine ve program koordinatörünüze başvurun.
+- Veri işi ve mentoru olan bir yer seçin; dört adımı izleyin: tanı, problem seç, çöz ve belgele, sun ve devret.
+- Şirket verisi şirketindir: kişisel bilgisayara, kişisel buluta ya da halka açık yapay zekâ asistanlarına aktarmayın.
+</div>
+
 ## Dördüncü yarıyıl nasıl işler?
 
 Program, **+1 eğitim modeli** ile yürütülür: Öğrenciler son yarıyılı işletmede geçirir. Program ders listesine göre 4. yarıyıl şu derslerden oluşur:
@@ -22,22 +30,26 @@ Ayrıntılı uygulama esasları (başvuru tarihleri, iş yeri onayı, değerlend
 
 ## Mevzuat
 
-| Konu | Düzenleme |
-|---|---|
-| Çerçeve | **Yükseköğretimde Uygulamalı Eğitimler Çerçeve Yönetmeliği** (Resmî Gazete, 17.06.2021, sayı 31514) |
-| 2026 değişikliği | Yönetmelikte değişiklik (Resmî Gazete, **06.02.2026**, sayı 33160): İşletmede mesleki eğitim, YÖK'ün belirlediği programlarda **en az bir yarıyıl** süren, TYYÇ'nin 5. ve 6. düzey öğrenme çıktılarını geliştirmeyi amaçlayan uygulamalı eğitim olarak tanımlandı. Sözleşmelerde görevler, iş yeri öğrenme çıktıları, değerlendirme yöntemleri ve iş sağlığı ve güvenliği önlemleri yer almalıdır. |
-| Ücret | **3308 sayılı Mesleki Eğitim Kanunu, 25. madde:** İşletme, öğrenciye net asgari ücretin en az **%30'u** oranında ücret öder. Bu tutarın bir kısmı İşsizlik Sigortası Fonu'ndan **devlet katkısı** olarak karşılanır (20'den az personeli olan işletmelerde üçte ikisi, 20 ve üzeri personeli olanlarda üçte biri). |
-| Sigorta | **5510 sayılı Kanun, 5/b:** İş kazası ve meslek hastalığı sigorta primi **yükseköğretim kurumu** tarafından ödenir. İş kazası olursa işletme durumu SGK'ya ve okula bildirmekle yükümlüdür. |
+??? info "Yönetmelik, ücret ve sigorta"
 
-!!! info "Tutarlar her yıl değişir"
-    Ücret, asgari ücrete bağlı olduğu için her yıl yeniden hesaplanır. Örneğin 2026'da net asgari ücretin %30'u aylık **8.422,65 TL**'dir. Güncel tutarı ve devlet katkısı koşullarını okulunuzun İME birimine sorun.
+    | Konu | Düzenleme |
+    |---|---|
+    | Çerçeve | **Yükseköğretimde Uygulamalı Eğitimler Çerçeve Yönetmeliği** (Resmî Gazete, 17.06.2021, sayı 31514) |
+    | 2026 değişikliği | Yönetmelikte değişiklik (Resmî Gazete, **06.02.2026**, sayı 33160): İşletmede mesleki eğitim, YÖK'ün belirlediği programlarda **en az bir yarıyıl** süren, TYYÇ'nin 5. ve 6. düzey öğrenme çıktılarını geliştirmeyi amaçlayan uygulamalı eğitim olarak tanımlandı. Sözleşmelerde görevler, iş yeri öğrenme çıktıları, değerlendirme yöntemleri ve iş sağlığı ve güvenliği önlemleri yer almalıdır. |
+    | Ücret | **3308 sayılı Mesleki Eğitim Kanunu, 25. madde:** İşletme, öğrenciye net asgari ücretin en az **%30'u** oranında ücret öder. Bu tutarın bir kısmı İşsizlik Sigortası Fonu'ndan **devlet katkısı** olarak karşılanır (20'den az personeli olan işletmelerde üçte ikisi, 20 ve üzeri personeli olanlarda üçte biri). |
+    | Sigorta | **5510 sayılı Kanun, 5/b:** İş kazası ve meslek hastalığı sigorta primi **yükseköğretim kurumu** tarafından ödenir. İş kazası olursa işletme durumu SGK'ya ve okula bildirmekle yükümlüdür. |
+
+    !!! info "Tutarlar her yıl değişir"
+        Ücret, asgari ücrete bağlı olduğu için her yıl yeniden hesaplanır. Örneğin 2026'da net asgari ücretin %30'u aylık **8.422,65 TL**'dir. Güncel tutarı ve devlet katkısı koşullarını okulunuzun İME birimine sorun.
 
 ## İME yeri seçmek
 
-- **Veri işi gerçekten var mı?** "Bilgi işlem" biriminde yalnızca donanım destek işi yapılan bir yer yerine, raporlama, analiz veya veritabanı işi yapılan bir birim seçin.
-- **Mentor olacak biri var mı?** Sizi yönlendirecek bir analist, yazılımcı veya yönetici bulunmalı.
-- **Hangi araçlar kullanılıyor?** Excel, SQL, Power BI, ERP sistemleri (SAP, Logo, Netsis vb.) gibi araçları öğrenmek CV'nize doğrudan yansır.
-- **Yerel seçenekler:** Belediyeler, hastaneler, bankaların bölge müdürlükleri, enerji dağıtım şirketleri, lojistik firmaları, kooperatifler ve teknoparklar.
+??? tip "Yer seçerken dört soru"
+
+    - **Veri işi gerçekten var mı?** "Bilgi işlem" biriminde yalnızca donanım destek işi yapılan bir yer yerine, raporlama, analiz veya veritabanı işi yapılan bir birim seçin.
+    - **Mentor olacak biri var mı?** Sizi yönlendirecek bir analist, yazılımcı veya yönetici bulunmalı.
+    - **Hangi araçlar kullanılıyor?** Excel, SQL, Power BI, ERP sistemleri (SAP, Logo, Netsis vb.) gibi araçları öğrenmek CV'nize doğrudan yansır.
+    - **Yerel seçenekler:** Belediyeler, hastaneler, bankaların bölge müdürlükleri, enerji dağıtım şirketleri, lojistik firmaları, kooperatifler ve teknoparklar.
 
 ## İME sırasında: dört adım
 
@@ -53,22 +65,22 @@ flowchart LR
 3. **Çözün ve belgeleyin:** Her hafta ne yaptığınızı, hangi sorunla karşılaştığınızı ve nasıl çözdüğünüzü yazın.
 4. **Sunun ve devredin:** Son haftalarda kısa bir sunum yapın. Kodlarınızı ve kullanım notunuzu ekibe bırakın.
 
-### Haftalık iş günlüğü şablonu
+??? example "Haftalık iş günlüğü şablonu"
 
-```text
-Hafta: 5 (13–17 Nisan)
-Yaptıklarım:
-- Satış raporunun veri kaynağını (ERP satış tablosu) SQL ile çektim.
-- Excel'deki 3 elle hesaplanan sütunu Power Query adımlarına dönüştürdüm.
-Karşılaştığım sorun:
-- Şube kodları iki sistemde farklı yazılıyor (ör. "SNP01" / "Sinop-1").
-Çözüm / öğrendiğim:
-- Eşleştirme tablosu oluşturdum; yöneticimle doğruladık.
-Gelecek hafta:
-- Raporu Power BI'a taşıyıp otomatik yenilemeyi kurmak.
-```
+    ```text
+    Hafta: 5 (13–17 Nisan)
+    Yaptıklarım:
+    - Satış raporunun veri kaynağını (ERP satış tablosu) SQL ile çektim.
+    - Excel'deki 3 elle hesaplanan sütunu Power Query adımlarına dönüştürdüm.
+    Karşılaştığım sorun:
+    - Şube kodları iki sistemde farklı yazılıyor (ör. "SNP01" / "Sinop-1").
+    Çözüm / öğrendiğim:
+    - Eşleştirme tablosu oluşturdum; yöneticimle doğruladık.
+    Gelecek hafta:
+    - Raporu Power BI'a taşıyıp otomatik yenilemeyi kurmak.
+    ```
 
-Bu notlar staj defterinize, CV'nize ve mülakatlardaki STAR yanıtlarınıza dönüşür ([Mülakat Hazırlığı](mulakat.md)).
+    Bu notlar staj defterinize, CV'nize ve mülakatlardaki STAR yanıtlarınıza dönüşür ([Mülakat Hazırlığı](mulakat.md)).
 
 ## Gizlilik ve etik
 
@@ -87,8 +99,10 @@ Bu notlar staj defterinize, CV'nize ve mülakatlardaki STAR yanıtlarınıza dö
 
 ## Kaynaklar
 
-- Yükseköğretimde Uygulamalı Eğitimler Çerçeve Yönetmeliği (Resmî Gazete, 17.06.2021, 31514) ve değişikliği (Resmî Gazete, 06.02.2026, 33160). <https://www.mevzuat.gov.tr/>
-- 3308 sayılı Mesleki Eğitim Kanunu, madde 25. <https://www.mevzuat.gov.tr/>
-- 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, madde 5/b. <https://www.mevzuat.gov.tr/>
-- Paraşüt (2026). *Stajyer maaşı 2026: hesaplama ve devlet katkısı*. <https://www.parasut.com/blog/stajyer-maasi>
-- Sinop Üniversitesi. *Büyük Veri Analistliği Programı — Program Hakkında ve Ders Listesi*. <https://obs.sinop.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=8152>
+??? quote "Kaynakları göster (5)"
+
+    - Yükseköğretimde Uygulamalı Eğitimler Çerçeve Yönetmeliği (Resmî Gazete, 17.06.2021, 31514) ve değişikliği (Resmî Gazete, 06.02.2026, 33160). <https://www.mevzuat.gov.tr/>
+    - 3308 sayılı Mesleki Eğitim Kanunu, madde 25. <https://www.mevzuat.gov.tr/>
+    - 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, madde 5/b. <https://www.mevzuat.gov.tr/>
+    - Paraşüt (2026). *Stajyer maaşı 2026: hesaplama ve devlet katkısı*. <https://www.parasut.com/blog/stajyer-maasi>
+    - Sinop Üniversitesi. *Büyük Veri Analistliği Programı — Program Hakkında ve Ders Listesi*. <https://obs.sinop.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=8152>

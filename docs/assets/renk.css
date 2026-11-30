@@ -1,0 +1,10 @@
+/* Rehberin vurgu rengi: mavi. Ortak tasarım kuralları tema.css dosyasındadır. */
+:root {
+  --vurgu: #2F5BFF;          /* simge, işaret, büyük başlık vurgusu */
+  --vurgu-metin: #2F5BFF;    /* bağlantı (beyaz zeminde 5,2:1) */
+  --vurgu-dugme: #2F5BFF;    /* ana düğme */
+  --vurgu-koyu: #1F43D6;     /* üzerine gelince */
+  --vurgu-zemin: #EEF2FF;    /* açık vurgu zemini */
+  --vurgu-gece: #8AA4FF;     /* koyu temada vurgu (8:1) */
+  --vurgu-gece-zemin: #1A2250;
+}

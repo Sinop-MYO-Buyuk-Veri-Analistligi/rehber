@@ -5,70 +5,74 @@ description: Graf kavramları, merkezilik ölçüleri, köprüler ve topluluk te
 
 # BVA205 · Sosyal Ağ Analizi
 
-<div class="ders-kunye" markdown>
-<span><b>Yarıyıl</b>3. yarıyıl · Zorunlu</span>
-<span><b>AKTS</b>4</span>
-<span><b>Üç araç</b>Python (NetworkX) · R (igraph) · Gephi</span>
-<span><b>En güçlü katkı (PÇ)</b>PÇ1 · ardından PÇ3, PÇ4, PÇ8, PÇ12, PÇ14, PÇ16</span>
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">3. yarıyıl · Zorunlu</span><span>4 AKTS</span><span>Python (NetworkX) · R (igraph) · Gephi</span></div>
+
+- İlişkileri ağ olarak modelle: kim etkili, kim köprü, hangi topluluklar var?
+- **Uygulama:** 80 hesaplık marka ağı NetworkX, igraph ve Gephi ile.
+- Merkezilik ölçüleri ve topluluk tespiti.
+
+<p class="pc">Program çıktılarına katkı: PÇ1 · ardından PÇ3, PÇ4, PÇ8, PÇ12, PÇ14, PÇ16</p>
 </div>
 
-!!! abstract "Bu sayfada"
-    İlişki verisini (kim kimle etkileşimde?) ağ olarak modellemek, etkili ve köprü konumundaki aktörleri bulmak, toplulukları ortaya çıkarmak. **Aynı ağ analizinin NetworkX, igraph ve Gephi ile yapılması.**
-
-## 1. Ders neyi öğretir?
+## Ders neyi öğretir?
 
 **Sosyal ağ analizi** (SNA), aktörleri (kişi, hesap, kurum) **düğüm**, aralarındaki ilişkileri **kenar** olarak ele alıp yapıyı inceler. Burada önemli olan aktörlerin tek başına ne yaptığından çok, **ağdaki konumlarıdır**.
 
-### Temel kavramlar
+??? info "Temel kavramlar"
 
-- **Yönlü / yönsüz ağ:** Takip etme yönlüdür (A, B'yi takip eder). Arkadaşlık yönsüzdür.
-- **Ağırlıklı ağ:** Kenarın bir şiddeti vardır (etkileşim sayısı, para transferi tutarı).
-- **Yoğunluk:** Olası tüm bağlantıların yüzde kaçı gerçekleşmiş?
-- **Bağlı bileşen:** Birbirine yol ile ulaşabilen düğüm grubu.
+    - **Yönlü / yönsüz ağ:** Takip etme yönlüdür (A, B'yi takip eder). Arkadaşlık yönsüzdür.
+    - **Ağırlıklı ağ:** Kenarın bir şiddeti vardır (etkileşim sayısı, para transferi tutarı).
+    - **Yoğunluk:** Olası tüm bağlantıların yüzde kaçı gerçekleşmiş?
+    - **Bağlı bileşen:** Birbirine yol ile ulaşabilen düğüm grubu.
 
-### Merkezilik ölçüleri: "önemli" kimdir?
+??? info "Merkezilik ölçüleri: "önemli" kimdir?"
 
-| Ölçü | Soru | İş dünyasındaki anlamı |
-|---|---|---|
-| **Derece** (degree) | Kaç bağlantısı var? | Popülerlik, doğrudan erişim |
-| **Arasındalık** (betweenness) | Başkaları arasındaki en kısa yolların ne kadarı onun üzerinden geçiyor? | **Köprü** rolü, bilgi akışını kontrol |
-| **Yakınlık** (closeness) | Herkese ortalama ne kadar yakın? | Bilgiyi hızlı yayma |
-| **Özvektör / PageRank** | Önemli düğümlerle mi bağlantılı? | Nüfuz, prestij |
+    | Ölçü | Soru | İş dünyasındaki anlamı |
+    |---|---|---|
+    | **Derece** (degree) | Kaç bağlantısı var? | Popülerlik, doğrudan erişim |
+    | **Arasındalık** (betweenness) | Başkaları arasındaki en kısa yolların ne kadarı onun üzerinden geçiyor? | **Köprü** rolü, bilgi akışını kontrol |
+    | **Yakınlık** (closeness) | Herkese ortalama ne kadar yakın? | Bilgiyi hızlı yayma |
+    | **Özvektör / PageRank** | Önemli düğümlerle mi bağlantılı? | Nüfuz, prestij |
 
-### Topluluk tespiti
+??? info "Topluluk tespiti"
 
-Ağda **içeride sık, dışarıyla seyrek bağlantılı** grupları bulmaktır. **Modülerlik** (*modularity*) ölçüsü bölümlemenin kalitesini gösterir. 0,3'ün üzerindeki değerler belirgin topluluk yapısına işaret eder. Yaygın algoritmalar açgözlü modülerlik (Clauset-Newman-Moore), Louvain ve onun geliştirilmiş hâli olan Leiden'dir (Traag, Waltman ve van Eck, 2019).
+    Ağda **içeride sık, dışarıyla seyrek bağlantılı** grupları bulmaktır. **Modülerlik** (*modularity*) ölçüsü bölümlemenin kalitesini gösterir. 0,3'ün üzerindeki değerler belirgin topluluk yapısına işaret eder. Yaygın algoritmalar açgözlü modülerlik (Clauset-Newman-Moore), Louvain ve onun geliştirilmiş hâli olan Leiden'dir (Traag, Waltman ve van Eck, 2019).
 
-## 2. Sektörde nerede kullanılır?
+## Sektörde nerede kullanılır?
 
-| Sektör | Uygulama | Ağ ölçüsü |
-|---|---|---|
-| Pazarlama | Etkileyici (influencer) seçimi, ağızdan ağıza yayılım | Derece, özvektör, arasındalık |
-| Bankacılık | Kara para aklama ve dolandırıcılık halkalarının tespiti | Topluluk, döngüler |
-| Telekom | Abone kaybının ağ içinde yayılması ("arkadaşı ayrılan ayrılır") | Komşuluk etkisi |
-| Siber güvenlik | Bot ağları ve koordineli kampanyalar | Topluluk, benzerlik |
-| İnsan kaynakları | Kurum içi iletişim ağı, kilit çalışanlar | Arasındalık |
-| Lojistik | Tedarik zinciri kırılganlığı | Arasındalık, bileşenler |
-| Sağlık | Salgın yayılımının modellenmesi | Ağ yapısı, merkezilik |
+??? example "Sektörlerden 7 örnek"
 
-## 3. Temel kavramlar sözlüğü
+    | Sektör | Uygulama | Ağ ölçüsü |
+    |---|---|---|
+    | Pazarlama | Etkileyici (influencer) seçimi, ağızdan ağıza yayılım | Derece, özvektör, arasındalık |
+    | Bankacılık | Kara para aklama ve dolandırıcılık halkalarının tespiti | Topluluk, döngüler |
+    | Telekom | Abone kaybının ağ içinde yayılması ("arkadaşı ayrılan ayrılır") | Komşuluk etkisi |
+    | Siber güvenlik | Bot ağları ve koordineli kampanyalar | Topluluk, benzerlik |
+    | İnsan kaynakları | Kurum içi iletişim ağı, kilit çalışanlar | Arasındalık |
+    | Lojistik | Tedarik zinciri kırılganlığı | Arasındalık, bileşenler |
+    | Sağlık | Salgın yayılımının modellenmesi | Ağ yapısı, merkezilik |
 
-| Türkçe | İngilizce | Kısa açıklama |
-|---|---|---|
-| Graf / ağ | Graph / network | Düğüm ve kenarlardan oluşan yapı |
-| Düğüm / kenar | Node (vertex) / edge (link) | Aktör / ilişki |
-| Komşuluk matrisi | Adjacency matrix | Kimin kime bağlı olduğunu gösteren tablo |
-| Kenar listesi | Edge list | Her satırı bir ilişki olan tablo |
-| Yoğunluk | Density | Gerçekleşen / olası bağlantı oranı |
-| En kısa yol | Shortest path | İki düğüm arasındaki en az adımlı yol |
-| Derece / arasındalık / yakınlık merkeziliği | Degree / betweenness / closeness centrality | Önem ölçüleri |
-| Topluluk | Community / cluster | Yoğun bağlantılı alt grup |
-| Modülerlik | Modularity | Topluluk bölümlemesinin kalitesi |
-| Homofili | Homophily | Benzerlerin birbirine bağlanma eğilimi |
-| Yapısal boşluk | Structural hole | İki grup arasındaki bağlantısızlık; köprüye fırsat |
-| Kuvvete yönelme yerleşimi | Force-directed layout | Ağı çizmek için fizik benzetimli yerleşim |
+## Temel kavramlar sözlüğü
 
-## 4. Uygulama: aynı ağ, üç araç
+??? abstract "Sözlüğü aç (12 terim)"
+
+    | Türkçe | İngilizce | Kısa açıklama |
+    |---|---|---|
+    | Graf / ağ | Graph / network | Düğüm ve kenarlardan oluşan yapı |
+    | Düğüm / kenar | Node (vertex) / edge (link) | Aktör / ilişki |
+    | Komşuluk matrisi | Adjacency matrix | Kimin kime bağlı olduğunu gösteren tablo |
+    | Kenar listesi | Edge list | Her satırı bir ilişki olan tablo |
+    | Yoğunluk | Density | Gerçekleşen / olası bağlantı oranı |
+    | En kısa yol | Shortest path | İki düğüm arasındaki en az adımlı yol |
+    | Derece / arasındalık / yakınlık merkeziliği | Degree / betweenness / closeness centrality | Önem ölçüleri |
+    | Topluluk | Community / cluster | Yoğun bağlantılı alt grup |
+    | Modülerlik | Modularity | Topluluk bölümlemesinin kalitesi |
+    | Homofili | Homophily | Benzerlerin birbirine bağlanma eğilimi |
+    | Yapısal boşluk | Structural hole | İki grup arasındaki bağlantısızlık; köprüye fırsat |
+    | Kuvvete yönelme yerleşimi | Force-directed layout | Ağı çizmek için fizik benzetimli yerleşim |
+
+## Uygulama: aynı ağ, üç araç
 
 [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva205_ag_analizi.ipynb) Python örneğini tarayıcıda çalıştırın: [`ag_analizi`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva205_ag_analizi.ipynb)
 
@@ -124,25 +128,27 @@ Ağda **içeride sık, dışarıyla seyrek bağlantılı** grupları bulmaktır.
 !!! success "Pazarlama ekibine öneri"
     Kampanyayı en çok takipçili hesaplarla değil, **farklı toplulukları birbirine bağlayan köprü hesaplarla** (ör. @gast_15, @kita_02, @tekn_01) başlatmak, mesajın tek bir ilgi grubunda kalmayıp ağın geneline yayılmasını sağlayabilir. Etkiyi ölçmek için köprü hesaplarla ve yalnızca popüler hesaplarla yapılan iki kampanyayı A/B testiyle karşılaştırın.
 
-!!! tip "Kendiniz deneyin"
+??? tip "Kendiniz deneyin"
     1. Louvain ve Leiden algoritmalarını deneyin (`nx.community.louvain_communities`, igraph `cluster_leiden`). Topluluk sayısı ve modülerlik nasıl değişiyor? Neden her çalıştırmada farklı olabilir?
     2. PageRank merkeziliğini hesaplayıp derece ile karşılaştırın.
     3. Köprü hesapları ağdan çıkarın (`G.remove_nodes_from(...)`). Bağlı bileşen sayısı nasıl değişiyor? Bu, ağın kırılganlığını gösterir.
 
-### Neden bu üç araç?
+??? info "Neden bu üç araç?"
 
-- **NetworkX (Python):** Ağ analizinin Python'daki standart kütüphanesi. Veri işleme ve makine öğrenmesi akışlarıyla kolayca birleşir.
-- **igraph (R ve Python):** C ile yazılmış çekirdeği sayesinde büyük ağlarda hızlıdır. Sosyal bilim araştırmalarında yaygındır.
-- **Gephi:** Kod gerektirmeyen, etkileşimli ağ görselleştirme aracı. Gazetecilik, dijital medya araştırması ve sunum hazırlamada sık kullanılır.
+    - **NetworkX (Python):** Ağ analizinin Python'daki standart kütüphanesi. Veri işleme ve makine öğrenmesi akışlarıyla kolayca birleşir.
+    - **igraph (R ve Python):** C ile yazılmış çekirdeği sayesinde büyük ağlarda hızlıdır. Sosyal bilim araştırmalarında yaygındır.
+    - **Gephi:** Kod gerektirmeyen, etkileşimli ağ görselleştirme aracı. Gazetecilik, dijital medya araştırması ve sunum hazırlamada sık kullanılır.
 
-## 5. Güncel eğilimler (2024–2026)
+## Güncel eğilimler (2024–2026)
 
-- **Graf veritabanları ve bilgi grafları:** Neo4j gibi graf veritabanları ve kurumsal bilgi grafları, dolandırıcılık tespiti ve öneri sistemlerinde yaygınlaşıyor. Büyük dil modelleriyle birleştirilen **GraphRAG** yaklaşımı, belgelerdeki varlık ilişkilerini kullanarak daha tutarlı yanıt üretmeyi hedefliyor.
-- **Graf sinir ağları (GNN):** Ağ yapısını doğrudan öğrenen modeller ilaç keşfi, öneri ve dolandırıcılık tespitinde kullanılıyor.
-- **Veri erişimi sorunu:** Büyük sosyal medya platformlarının API'lerini ücretli hâle getirmesi veya kısıtlaması akademik ve sektörel sosyal medya analizini zorlaştırdı. AB Dijital Hizmetler Yasası araştırmacılara veri erişimi için yeni bir çerçeve getirdi.
-- **Bot ve koordineli davranış tespiti:** Sahte hesap ağlarını bulmak, seçimler ve kriz dönemlerinde giderek daha önemli hâle geliyor (Ferrara ve diğ., 2016). Ayrıca bkz. [BVA119 Medya Okuryazarlığı](../1-yariyil/bva119-medya-okuryazarligi.md).
+??? tip "Eğilimleri oku"
 
-## 6. Kariyer araçları
+    - **Graf veritabanları ve bilgi grafları:** Neo4j gibi graf veritabanları ve kurumsal bilgi grafları, dolandırıcılık tespiti ve öneri sistemlerinde yaygınlaşıyor. Büyük dil modelleriyle birleştirilen **GraphRAG** yaklaşımı, belgelerdeki varlık ilişkilerini kullanarak daha tutarlı yanıt üretmeyi hedefliyor.
+    - **Graf sinir ağları (GNN):** Ağ yapısını doğrudan öğrenen modeller ilaç keşfi, öneri ve dolandırıcılık tespitinde kullanılıyor.
+    - **Veri erişimi sorunu:** Büyük sosyal medya platformlarının API'lerini ücretli hâle getirmesi veya kısıtlaması akademik ve sektörel sosyal medya analizini zorlaştırdı. AB Dijital Hizmetler Yasası araştırmacılara veri erişimi için yeni bir çerçeve getirdi.
+    - **Bot ve koordineli davranış tespiti:** Sahte hesap ağlarını bulmak, seçimler ve kriz dönemlerinde giderek daha önemli hâle geliyor (Ferrara ve diğ., 2016). Ayrıca bkz. [BVA119 Medya Okuryazarlığı](../1-yariyil/bva119-medya-okuryazarligi.md).
+
+## Kariyer araçları
 
 ### Kopya kağıdı: NetworkX ↔ igraph
 
@@ -157,43 +163,45 @@ Ağda **içeride sık, dışarıyla seyrek bağlantılı** grupları bulmaktır.
 | Topluluk | `nx.community.louvain_communities(G)` | `cluster_louvain(G)` |
 | Gephi'ye aktar | `nx.write_gexf(G, "ag.gexf")` | `write_graph(G, "ag.graphml", "graphml")` |
 
-### Mülakat soruları
+??? question "Mülakat soruları"
 
-??? question "Derece merkeziliği yüksek bir hesap neden her zaman en etkili hesap değildir?"
-    Çok bağlantısı olan bir hesap, tek bir topluluğun içinde kapalı kalmış olabilir. Arasındalığı yüksek bir hesap ise farklı grupları bağlar ve bilginin bir gruptan diğerine geçmesini sağlar. Hedef, mesajın farklı kitlelere yayılmasıysa köprü konumundaki hesaplar daha değerlidir.
+    ??? question "Derece merkeziliği yüksek bir hesap neden her zaman en etkili hesap değildir?"
+        Çok bağlantısı olan bir hesap, tek bir topluluğun içinde kapalı kalmış olabilir. Arasındalığı yüksek bir hesap ise farklı grupları bağlar ve bilginin bir gruptan diğerine geçmesini sağlar. Hedef, mesajın farklı kitlelere yayılmasıysa köprü konumundaki hesaplar daha değerlidir.
 
-??? question "Topluluk tespit algoritması iki farklı çalıştırmada farklı sonuç verdi. Neden?"
-    Louvain gibi algoritmalar rastgele bir sırayla düğümleri işler ve yerel en iyi çözümlerde takılabilir. Bu yüzden sonuçlar değişebilir. Tohum (seed) sabitlenir, birden çok çalıştırma yapılıp en yüksek modülerlik seçilir veya daha kararlı Leiden algoritması kullanılır. Sonuçlar iş bilgisiyle doğrulanmalıdır.
+    ??? question "Topluluk tespit algoritması iki farklı çalıştırmada farklı sonuç verdi. Neden?"
+        Louvain gibi algoritmalar rastgele bir sırayla düğümleri işler ve yerel en iyi çözümlerde takılabilir. Bu yüzden sonuçlar değişebilir. Tohum (seed) sabitlenir, birden çok çalıştırma yapılıp en yüksek modülerlik seçilir veya daha kararlı Leiden algoritması kullanılır. Sonuçlar iş bilgisiyle doğrulanmalıdır.
 
-??? question "Bir bankada dolandırıcılık tespitinde ağ analizini nasıl kullanırsınız?"
-    Hesapları düğüm, para transferlerini kenar olarak modellerim. Kısa sürede çok sayıda hesap arasında dönen para döngülerini, yeni açılmış hesaplardan oluşan yoğun toplulukları ve ortak cihaz/IP kullanan hesap gruplarını ararım. Ağ özelliklerini (derece, topluluk büyüklüğü) makine öğrenmesi modeline girdi olarak eklerim.
+    ??? question "Bir bankada dolandırıcılık tespitinde ağ analizini nasıl kullanırsınız?"
+        Hesapları düğüm, para transferlerini kenar olarak modellerim. Kısa sürede çok sayıda hesap arasında dönen para döngülerini, yeni açılmış hesaplardan oluşan yoğun toplulukları ve ortak cihaz/IP kullanan hesap gruplarını ararım. Ağ özelliklerini (derece, topluluk büyüklüğü) makine öğrenmesi modeline girdi olarak eklerim.
 
-### Ücretsiz eğitim
+??? note "Ücretsiz eğitim"
 
-- Barabási, A.-L. *Network Science* (ücretsiz etkileşimli kitap).
-- **NetworkX** ve **igraph** öğreticileri.
-- **Gephi** "Quick Start" kılavuzu ve topluluk eğitimleri.
+    - Barabási, A.-L. *Network Science* (ücretsiz etkileşimli kitap).
+    - **NetworkX** ve **igraph** öğreticileri.
+    - **Gephi** "Quick Start" kılavuzu ve topluluk eğitimleri.
 
-### Portfolyo projesi önerisi
+??? note "Portfolyo projesi önerisi"
 
-> **"GitHub İş Birliği Ağı":** Açık kaynaklı bir veri bilimi projesinin (ör. pandas) katkıcılarını GitHub API'siyle toplayın. Aynı dosyayı değiştiren katkıcılar arasında kenar kurun, toplulukları ve köprü katkıcıları bulun, Gephi ile görselleştirin. Bulguları bir blog yazısıyla anlatın.
+    > **"GitHub İş Birliği Ağı":** Açık kaynaklı bir veri bilimi projesinin (ör. pandas) katkıcılarını GitHub API'siyle toplayın. Aynı dosyayı değiştiren katkıcılar arasında kenar kurun, toplulukları ve köprü katkıcıları bulun, Gephi ile görselleştirin. Bulguları bir blog yazısıyla anlatın.
 
-## 7. Kaynaklar (2016–2026)
+## Kaynaklar (2016–2026)
 
-**Akademik ve ders kitapları**
+??? quote "Kaynakları göster (9)"
 
-- Barabási, A.-L. (2016). *Network Science*. Cambridge University Press. Ücretsiz: <https://networksciencebook.com/>
-- Newman, M. (2018). *Networks* (2. baskı). Oxford University Press.
-- Traag, V. A., Waltman, L. ve van Eck, N. J. (2019). From Louvain to Leiden: guaranteeing well-connected communities. *Scientific Reports, 9*, 5233. <https://doi.org/10.1038/s41598-019-41695-z>
-- Ferrara, E., Varol, O., Davis, C., Menczer, F. ve Flammini, A. (2016). The Rise of Social Bots. *Communications of the ACM, 59*(7), 96–104. <https://doi.org/10.1145/2818717>
-- Menczer, F., Fortunato, S. ve Davis, C. A. (2020). *A First Course in Network Science*. Cambridge University Press.
+    **Akademik ve ders kitapları**
 
-**Sektörel kaynaklar ve resmi dokümantasyon**
+    - Barabási, A.-L. (2016). *Network Science*. Cambridge University Press. Ücretsiz: <https://networksciencebook.com/>
+    - Newman, M. (2018). *Networks* (2. baskı). Oxford University Press.
+    - Traag, V. A., Waltman, L. ve van Eck, N. J. (2019). From Louvain to Leiden: guaranteeing well-connected communities. *Scientific Reports, 9*, 5233. <https://doi.org/10.1038/s41598-019-41695-z>
+    - Ferrara, E., Varol, O., Davis, C., Menczer, F. ve Flammini, A. (2016). The Rise of Social Bots. *Communications of the ACM, 59*(7), 96–104. <https://doi.org/10.1145/2818717>
+    - Menczer, F., Fortunato, S. ve Davis, C. A. (2020). *A First Course in Network Science*. Cambridge University Press.
 
-- NetworkX. *Algorithms — Centrality, Community*. <https://networkx.org/documentation/stable/reference/algorithms/>
-- igraph. *R igraph manual*. <https://r.igraph.org/>
-- Gephi. *Quick Start Guide*. <https://gephi.org/users/quick-start/>
+    **Sektörel kaynaklar ve resmi dokümantasyon**
 
-**Uygulayıcı deneyimi**
+    - NetworkX. *Algorithms — Centrality, Community*. <https://networkx.org/documentation/stable/reference/algorithms/>
+    - igraph. *R igraph manual*. <https://r.igraph.org/>
+    - Gephi. *Quick Start Guide*. <https://gephi.org/users/quick-start/>
 
-- Microsoft Research (2024). *GraphRAG: Unlocking LLM discovery on narrative private data*. <https://www.microsoft.com/en-us/research/blog/graphrag-unlocking-llm-discovery-on-narrative-private-data/>
+    **Uygulayıcı deneyimi**
+
+    - Microsoft Research (2024). *GraphRAG: Unlocking LLM discovery on narrative private data*. <https://www.microsoft.com/en-us/research/blog/graphrag-unlocking-llm-discovery-on-narrative-private-data/>

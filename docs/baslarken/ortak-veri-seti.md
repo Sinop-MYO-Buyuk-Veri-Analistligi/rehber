@@ -5,12 +5,22 @@ description: Rehberdeki örneklerin çoğunun kullandığı sentetik e-ticaret v
 
 # Ortak Veri Seti: Karadeniz Ticaret
 
-Rehberdeki uygulamaların çoğu **aynı hayali şirketin** verisini kullanır. *Karadeniz Ticaret*, Türkiye'nin 18 ilinde müşterisi olan küçük bir çevrim içi mağazadır. Elektronikten yöresel gıdaya altı kategoride 60 ürün satar.
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">Sentetik veri</span><span>11 dosya</span><span>18 il · 60 ürün</span></div>
 
-Ortak veri setinin amacı **bağlamı korumaktır**. Programlama Temelleri'nde okuduğunuz sipariş dosyasını Veri Bilimi'nde temizler, Makine Öğrenmesi'nde müşteri kaybını tahmin etmek için kullanır, Veri Görselleştirme'de pano hâline getirirsiniz. İş hayatında da durum budur: aynı şirket verisi her gün farklı sorularla yeniden ele alınır.
+- *Karadeniz Ticaret*: 18 ilde müşterisi olan, altı kategoride 60 ürün satan hayali bir çevrim içi mağaza; uygulamaların çoğu bu veriyi kullanır.
+- Aynı veri her derste yeni bir soruyla ele alınır: temizleme, tahmin, pano. İş hayatında da böyledir.
+- Kayıtlar tamamen yapaydır (`SEED = 42`): kişisel veri içermez, serbestçe paylaşılabilir.
+</div>
 
-!!! info "Veriler tamamen yapaydır"
-    Tüm kayıtlar `ornekler/veri/uret_veri.py` programıyla **rastgele üretilmiştir**; gerçek kişi veya kurumlarla ilgisi yoktur. Bu yüzden kişisel veri içermez ve [KVKK](../hukuk-ve-etik/kvkk.md) açısından serbestçe paylaşılabilir. Program sabit bir tohum (`SEED = 42`) kullandığı için her çalıştırmada birebir aynı dosyalar oluşur.
+??? info "Neden ortak veri seti?"
+
+    Rehberdeki uygulamaların çoğu **aynı hayali şirketin** verisini kullanır. *Karadeniz Ticaret*, Türkiye'nin 18 ilinde müşterisi olan küçük bir çevrim içi mağazadır. Elektronikten yöresel gıdaya altı kategoride 60 ürün satar.
+
+    Ortak veri setinin amacı **bağlamı korumaktır**. Programlama Temelleri'nde okuduğunuz sipariş dosyasını Veri Bilimi'nde temizler, Makine Öğrenmesi'nde müşteri kaybını tahmin etmek için kullanır, Veri Görselleştirme'de pano hâline getirirsiniz. İş hayatında da durum budur: aynı şirket verisi her gün farklı sorularla yeniden ele alınır.
+
+    !!! info "Veriler tamamen yapaydır"
+        Tüm kayıtlar `ornekler/veri/uret_veri.py` programıyla **rastgele üretilmiştir**; gerçek kişi veya kurumlarla ilgisi yoktur. Bu yüzden kişisel veri içermez ve [KVKK](../hukuk-ve-etik/kvkk.md) açısından serbestçe paylaşılabilir. Program sabit bir tohum (`SEED = 42`) kullandığı için her çalıştırmada birebir aynı dosyalar oluşur.
 
 ## Dosyalar
 
@@ -44,14 +54,16 @@ erDiagram
 
 Veri rastgele üretilse de iş hayatındaki örüntüleri taşıyacak biçimde tasarlandı. Analiz yaparken bunları keşfetmeye çalışın:
 
-- **Mevsimsellik:** Kasım (indirim günleri) ve aralık aylarında sipariş artar, şubatta düşer.
-- **Enflasyon:** Fiyatlar her ay ortalama yaklaşık %2,2 artar. Ciro artışının bir kısmı satış artışı değil, fiyat artışıdır. Reel ve nominal büyümeyi ayırt etmek önemli bir analist becerisidir.
-- **Kanal tercihi:** Genç müşteriler mobil uygulamayı daha çok kullanır.
-- **Kargo ve memnuniyet:** Uzak illerde kargo süresi uzar. Uzun kargo süresi düşük puan ve iade olasılığını artırır.
-- **İade:** Giyimde iade oranı belirgin biçimde yüksektir.
-- **Kayıp (churn) tanımı:** 2025'in ikinci yarısında en az bir sipariş verip 2026'nın ilk üç ayında hiç sipariş vermeyen müşteri "kayıp" (1) sayılır. Özellikler yalnızca 2025 sonuna kadarki veriden hesaplanır. Bu ayrım, modelin geleceği "görmesini" (veri sızıntısını) engeller.
+??? tip "6 örüntüyü göster"
 
-!!! tip "Verileri yeniden üretmek"
+    - **Mevsimsellik:** Kasım (indirim günleri) ve aralık aylarında sipariş artar, şubatta düşer.
+    - **Enflasyon:** Fiyatlar her ay ortalama yaklaşık %2,2 artar. Ciro artışının bir kısmı satış artışı değil, fiyat artışıdır. Reel ve nominal büyümeyi ayırt etmek önemli bir analist becerisidir.
+    - **Kanal tercihi:** Genç müşteriler mobil uygulamayı daha çok kullanır.
+    - **Kargo ve memnuniyet:** Uzak illerde kargo süresi uzar. Uzun kargo süresi düşük puan ve iade olasılığını artırır.
+    - **İade:** Giyimde iade oranı belirgin biçimde yüksektir.
+    - **Kayıp (churn) tanımı:** 2025'in ikinci yarısında en az bir sipariş verip 2026'nın ilk üç ayında hiç sipariş vermeyen müşteri "kayıp" (1) sayılır. Özellikler yalnızca 2025 sonuna kadarki veriden hesaplanır. Bu ayrım, modelin geleceği "görmesini" (veri sızıntısını) engeller.
+
+??? tip "Verileri yeniden üretmek"
     ```bash
     python ornekler/veri/uret_veri.py
     ```

@@ -5,75 +5,79 @@ description: Betimleyici, tanılayıcı, tahmine dayalı ve yönlendirici analit
 
 # BVA108 · İleri Veri Analitiği
 
-<div class="ders-kunye" markdown>
-<span><b>Yarıyıl</b>2. yarıyıl · Zorunlu</span>
-<span><b>AKTS</b>4</span>
-<span><b>Üç araç</b>Python (statsmodels) · R (forecast) · Excel (TAHMİN.ETS)</span>
-<span><b>En güçlü katkı (PÇ)</b>PÇ4, PÇ8, PÇ12, PÇ13, PÇ14, PÇ15, PÇ16 · ardından PÇ6</span>
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">2. yarıyıl · Zorunlu</span><span>4 AKTS</span><span>Python (statsmodels) · R (forecast) · Excel (TAHMİN.ETS)</span></div>
+
+- Analitiğin dört düzeyi: ne oldu, neden oldu, ne olacak, ne yapmalı?
+- **Uygulama:** 2026 ilk çeyrek satış tahmini Python, R ve Excel ile.
+- Her tahmini basit bir kıyas modeliyle karşılaştır.
+
+<p class="pc">Program çıktılarına katkı: PÇ4, PÇ8, PÇ12, PÇ13, PÇ14, PÇ15, PÇ16 · ardından PÇ6</p>
 </div>
 
-!!! abstract "Bu sayfada"
-    Analitiğin dört düzeyi, zaman serilerinin bileşenleri ve tahmin modellerinin dürüstçe nasıl değerlendirileceği. **Aynı satış tahmininin Python, R ve Excel ile yapılması**, araçların neden farklı sonuç verdiği ve basit bir kıyas modelinin önemi.
+## Ders neyi öğretir?
 
-## 1. Ders neyi öğretir?
+??? info "Analitiğin dört düzeyi"
 
-### Analitiğin dört düzeyi
+    | Düzey | Soru | Örnek çıktı | Zorluk / değer |
+    |---|---|---|---|
+    | **Betimleyici** (descriptive) | Ne oldu? | Aylık satış raporu | Düşük |
+    | **Tanılayıcı** (diagnostic) | Neden oldu? | Kasım artışının kampanya etkisi analizi | Orta |
+    | **Tahmine dayalı** (predictive) | Ne olacak? | Gelecek çeyreğin satış tahmini | Yüksek |
+    | **Yönlendirici** (prescriptive) | Ne yapmalıyız? | Stok ve fiyat optimizasyonu | En yüksek |
 
-| Düzey | Soru | Örnek çıktı | Zorluk / değer |
-|---|---|---|---|
-| **Betimleyici** (descriptive) | Ne oldu? | Aylık satış raporu | Düşük |
-| **Tanılayıcı** (diagnostic) | Neden oldu? | Kasım artışının kampanya etkisi analizi | Orta |
-| **Tahmine dayalı** (predictive) | Ne olacak? | Gelecek çeyreğin satış tahmini | Yüksek |
-| **Yönlendirici** (prescriptive) | Ne yapmalıyız? | Stok ve fiyat optimizasyonu | En yüksek |
+    Bu derste odak, işletmelerde en sık ihtiyaç duyulan tahmine dayalı analitik türü olan **zaman serisi tahminidir**.
 
-Bu derste odak, işletmelerde en sık ihtiyaç duyulan tahmine dayalı analitik türü olan **zaman serisi tahminidir**.
+??? info "Zaman serisinin bileşenleri"
 
-### Zaman serisinin bileşenleri
+    Bir satış serisi genellikle şu parçalara ayrılır:
 
-Bir satış serisi genellikle şu parçalara ayrılır:
+    - **Düzey** (level): Serinin o anki ortalama seviyesi.
+    - **Eğilim** (trend): Uzun dönemli artış veya azalış.
+    - **Mevsimsellik** (seasonality): Belirli aralıklarla tekrarlanan örüntü (ör. her kasımda artış).
+    - **Düzensiz bileşen** (noise): Açıklanamayan rastgele dalgalanma.
 
-- **Düzey** (level): Serinin o anki ortalama seviyesi.
-- **Eğilim** (trend): Uzun dönemli artış veya azalış.
-- **Mevsimsellik** (seasonality): Belirli aralıklarla tekrarlanan örüntü (ör. her kasımda artış).
-- **Düzensiz bileşen** (noise): Açıklanamayan rastgele dalgalanma.
+    **Üstel düzeltme (exponential smoothing / ETS)** yöntemi, bu bileşenleri yakın geçmişe daha fazla ağırlık vererek günceller. Holt-Winters adıyla da bilinir ve iş dünyasında en çok kullanılan tahmin ailesidir (Hyndman ve Athanasopoulos, 2021).
 
-**Üstel düzeltme (exponential smoothing / ETS)** yöntemi, bu bileşenleri yakın geçmişe daha fazla ağırlık vererek günceller. Holt-Winters adıyla da bilinir ve iş dünyasında en çok kullanılan tahmin ailesidir (Hyndman ve Athanasopoulos, 2021).
+    !!! warning "Tahminin altın kuralları"
+        1. **Gelecekteki veriyi saklayın:** Modeli geçmişle eğitip hiç görmediği dönemde sınayın.
+        2. **Her zaman basit bir kıyas modeliyle karşılaştırın:** "Geçen yılın aynı ayı" gibi naif bir tahmin, karmaşık modeli çoğu zaman yener.
+        3. **Belirsizliği gösterin:** Tek bir sayı yerine tahmin aralığı verin.
+        4. **Yapısal değişimlere dikkat edin:** Kriz, kampanya, fiyat değişimi veya enflasyon geçmiş örüntüyü bozabilir.
 
-!!! warning "Tahminin altın kuralları"
-    1. **Gelecekteki veriyi saklayın:** Modeli geçmişle eğitip hiç görmediği dönemde sınayın.
-    2. **Her zaman basit bir kıyas modeliyle karşılaştırın:** "Geçen yılın aynı ayı" gibi naif bir tahmin, karmaşık modeli çoğu zaman yener.
-    3. **Belirsizliği gösterin:** Tek bir sayı yerine tahmin aralığı verin.
-    4. **Yapısal değişimlere dikkat edin:** Kriz, kampanya, fiyat değişimi veya enflasyon geçmiş örüntüyü bozabilir.
+## Sektörde nerede kullanılır?
 
-## 2. Sektörde nerede kullanılır?
+??? example "Sektörlerden 7 örnek"
 
-| Sektör | Tahmin edilen | Kullanım |
-|---|---|---|
-| Perakende | Ürün bazında haftalık talep | Stok ve sipariş planlama |
-| Enerji | Saatlik elektrik tüketimi | Üretim planlama, piyasa teklifleri |
-| Lojistik | Günlük gönderi hacmi | Kurye ve araç planlama |
-| Sağlık | Acil servis başvuruları | Vardiya planlama |
-| Finans | Nakit akışı | Likidite yönetimi |
-| Turizm | Doluluk oranları | Dinamik fiyatlama |
-| Çağrı merkezi | Saatlik çağrı sayısı | Personel planlama |
+    | Sektör | Tahmin edilen | Kullanım |
+    |---|---|---|
+    | Perakende | Ürün bazında haftalık talep | Stok ve sipariş planlama |
+    | Enerji | Saatlik elektrik tüketimi | Üretim planlama, piyasa teklifleri |
+    | Lojistik | Günlük gönderi hacmi | Kurye ve araç planlama |
+    | Sağlık | Acil servis başvuruları | Vardiya planlama |
+    | Finans | Nakit akışı | Likidite yönetimi |
+    | Turizm | Doluluk oranları | Dinamik fiyatlama |
+    | Çağrı merkezi | Saatlik çağrı sayısı | Personel planlama |
 
-## 3. Temel kavramlar sözlüğü
+## Temel kavramlar sözlüğü
 
-| Türkçe | İngilizce | Kısa açıklama |
-|---|---|---|
-| Zaman serisi | Time series | Zaman sırasına göre kaydedilmiş gözlemler |
-| Eğilim / mevsimsellik | Trend / seasonality | Uzun dönem yönü / tekrarlanan örüntü |
-| Üstel düzeltme | Exponential smoothing (ETS) | Ağırlıklı ortalama tabanlı tahmin |
-| ARIMA | ARIMA | Otoregresif bütünleşik hareketli ortalama modeli |
-| Durağanlık | Stationarity | Ortalama ve varyansın zamanla değişmemesi |
-| Tahmin ufku | Forecast horizon | Kaç dönem ileri tahmin yapıldığı |
-| Tahmin aralığı | Prediction interval | Gelecek değerin olası aralığı |
-| Ortalama mutlak yüzde hata | MAPE | Tahmin hatasının yüzdesel ortalaması |
-| Naif / kıyas modeli | Naive / benchmark model | Karşılaştırma için en basit tahmin |
-| Geriye dönük sınama | Backtesting | Modeli geçmiş dönemlerde deneme |
-| Kohort analizi | Cohort analysis | Aynı dönemde başlayan grupları izleme |
+??? abstract "Sözlüğü aç (11 terim)"
 
-## 4. Uygulama: aynı tahmin, üç araç
+    | Türkçe | İngilizce | Kısa açıklama |
+    |---|---|---|
+    | Zaman serisi | Time series | Zaman sırasına göre kaydedilmiş gözlemler |
+    | Eğilim / mevsimsellik | Trend / seasonality | Uzun dönem yönü / tekrarlanan örüntü |
+    | Üstel düzeltme | Exponential smoothing (ETS) | Ağırlıklı ortalama tabanlı tahmin |
+    | ARIMA | ARIMA | Otoregresif bütünleşik hareketli ortalama modeli |
+    | Durağanlık | Stationarity | Ortalama ve varyansın zamanla değişmemesi |
+    | Tahmin ufku | Forecast horizon | Kaç dönem ileri tahmin yapıldığı |
+    | Tahmin aralığı | Prediction interval | Gelecek değerin olası aralığı |
+    | Ortalama mutlak yüzde hata | MAPE | Tahmin hatasının yüzdesel ortalaması |
+    | Naif / kıyas modeli | Naive / benchmark model | Karşılaştırma için en basit tahmin |
+    | Geriye dönük sınama | Backtesting | Modeli geçmiş dönemlerde deneme |
+    | Kohort analizi | Cohort analysis | Aynı dönemde başlayan grupları izleme |
+
+## Uygulama: aynı tahmin, üç araç
 
 [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva108_satis_tahmini.ipynb) Python örneğini tarayıcıda çalıştırın: [`satis_tahmini`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva108_satis_tahmini.ipynb)
 
@@ -128,26 +132,28 @@ Bir satış serisi genellikle şu parçalara ayrılır:
     3. **Hepsi fazla iyimser:** 2025'in son çeyreğindeki sıçrama modelleri yukarı çekti. Oysa 2026 başında müşteri kaybı arttı ([BVA104](bva104-makine-ogrenmesinin-temelleri.md)). Geçmiş örüntüye dayanan modeller **yapısal değişimi göremez**. Bu yüzden tahminler mutlaka iş bilgisiyle birlikte yorumlanmalıdır.
     4. **Nominal ve reel ayrımı:** Cironun bir kısmı fiyat artışından geliyor (aylık ~%2,2). Enflasyondan arındırılmış (reel) seriyle modellemek eğilimi daha doğru gösterebilir.
 
-!!! tip "Kendiniz deneyin"
+??? tip "Kendiniz deneyin"
     1. Ciro yerine **logaritmasını** modelleyin (çarpımsal mevsimsellik). MAPE iyileşiyor mu?
     2. R'da `auto.arima(seri)` ve `ets(seri)` (otomatik model seçimi) ile deneyin.
     3. Seriyi aylık %2,2 enflasyonla reel değerlere çevirip yeniden tahmin edin.
     4. Yönlendirici analitiğe geçin: Tahmin aralığının üst sınırına göre ne kadar stok tutulmalı?
 
-### Neden bu üç araç?
+??? info "Neden bu üç araç?"
 
-- **Python (statsmodels, Prophet, sktime, Darts):** Otomasyon ve çok sayıda seriyi aynı anda tahmin etmek için.
-- **R (forecast, fable):** Zaman serisi tahmininde akademik ve uygulamalı standart. Rob Hyndman'ın ücretsiz kitabıyla birlikte öğrenmenin en iyi yolu.
-- **Excel (TAHMİN.ETS, Tahmin Sayfası):** Finans ve bütçe ekiplerinin en sık kullandığı tahmin aracı. Tek tıkla grafik ve güven aralığı üretir.
+    - **Python (statsmodels, Prophet, sktime, Darts):** Otomasyon ve çok sayıda seriyi aynı anda tahmin etmek için.
+    - **R (forecast, fable):** Zaman serisi tahmininde akademik ve uygulamalı standart. Rob Hyndman'ın ücretsiz kitabıyla birlikte öğrenmenin en iyi yolu.
+    - **Excel (TAHMİN.ETS, Tahmin Sayfası):** Finans ve bütçe ekiplerinin en sık kullandığı tahmin aracı. Tek tıkla grafik ve güven aralığı üretir.
 
-## 5. Güncel eğilimler (2024–2026)
+## Güncel eğilimler (2024–2026)
 
-- **Zaman serisi temel modelleri:** Büyük dil modellerine benzer biçimde çok sayıda seri üzerinde önceden eğitilmiş modeller (Amazon Chronos, Google TimesFM, Nixtla TimeGPT) "sıfır atışla" (*zero-shot*) tahmin yapabiliyor. Yine de güçlü klasik yöntemleri her zaman geçmiyorlar. Kıyaslama hâlâ şart.
-- **Büyük ölçekli tahmin yarışmalarının dersleri:** M5 yarışmasında, ağaç tabanlı makine öğrenmesi yöntemleri (LightGBM) çok sayıda hiyerarşik seride klasik yöntemleri geçti (Makridakis ve diğ., 2022).
-- **Olasılıksal tahmin:** Tek sayı yerine dağılım (ör. %10, %50, %90 nicelikleri) raporlamak stok ve risk kararlarında standart hâle geliyor.
-- **Tanılayıcı analitikte nedensel çıkarım:** "Kampanya satışları gerçekten artırdı mı?" sorusu için fark-içinde-fark ve sentetik kontrol yöntemleri kullanılıyor.
+??? tip "Eğilimleri oku"
 
-## 6. Kariyer araçları
+    - **Zaman serisi temel modelleri:** Büyük dil modellerine benzer biçimde çok sayıda seri üzerinde önceden eğitilmiş modeller (Amazon Chronos, Google TimesFM, Nixtla TimeGPT) "sıfır atışla" (*zero-shot*) tahmin yapabiliyor. Yine de güçlü klasik yöntemleri her zaman geçmiyorlar. Kıyaslama hâlâ şart.
+    - **Büyük ölçekli tahmin yarışmalarının dersleri:** M5 yarışmasında, ağaç tabanlı makine öğrenmesi yöntemleri (LightGBM) çok sayıda hiyerarşik seride klasik yöntemleri geçti (Makridakis ve diğ., 2022).
+    - **Olasılıksal tahmin:** Tek sayı yerine dağılım (ör. %10, %50, %90 nicelikleri) raporlamak stok ve risk kararlarında standart hâle geliyor.
+    - **Tanılayıcı analitikte nedensel çıkarım:** "Kampanya satışları gerçekten artırdı mı?" sorusu için fark-içinde-fark ve sentetik kontrol yöntemleri kullanılıyor.
+
+## Kariyer araçları
 
 ### Kopya kağıdı: tahmin hata ölçütleri
 
@@ -158,42 +164,44 @@ Bir satış serisi genellikle şu parçalara ayrılır:
 | MAPE | Ortalama \|hata / gerçek\| × 100 | Yöneticiye yüzde olarak anlatmak için (gerçek değer 0'a yakınsa kullanılmaz) |
 | MASE | MAE / naif modelin MAE'si | Serileri ve modelleri adil karşılaştırmak için (1'in altı naiften iyidir) |
 
-### Mülakat soruları
+??? question "Mülakat soruları"
 
-??? question "Tahmin modelinizi nasıl değerlendirirsiniz?"
-    Zaman sırasını bozmadan eğitim ve test dönemlerine ayırırım (rastgele bölme yapmam). Kayan pencereyle birden fazla dönemde geriye dönük sınama yaparım. MAE/MAPE gibi ölçütleri naif bir kıyas modeliyle karşılaştırırım. Tahmin aralıklarının kapsama oranını (%95 aralığın gerçekten %95 oranında tutup tutmadığını) da kontrol ederim.
+    ??? question "Tahmin modelinizi nasıl değerlendirirsiniz?"
+        Zaman sırasını bozmadan eğitim ve test dönemlerine ayırırım (rastgele bölme yapmam). Kayan pencereyle birden fazla dönemde geriye dönük sınama yaparım. MAE/MAPE gibi ölçütleri naif bir kıyas modeliyle karşılaştırırım. Tahmin aralıklarının kapsama oranını (%95 aralığın gerçekten %95 oranında tutup tutmadığını) da kontrol ederim.
 
-??? question "Zaman serisinde neden rastgele eğitim-test bölmesi yapılmaz?"
-    Rastgele bölme, modelin gelecekteki gözlemlerden öğrenmesine yol açar (veri sızıntısı). Gerçekte tahmin yaparken geleceği bilmeyiz. Bu yüzden test dönemi her zaman eğitim döneminden sonra gelmelidir.
+    ??? question "Zaman serisinde neden rastgele eğitim-test bölmesi yapılmaz?"
+        Rastgele bölme, modelin gelecekteki gözlemlerden öğrenmesine yol açar (veri sızıntısı). Gerçekte tahmin yaparken geleceği bilmeyiz. Bu yüzden test dönemi her zaman eğitim döneminden sonra gelmelidir.
 
-??? question "Kampanya döneminde tahmin modeli neden yanılır, ne yaparsınız?"
-    Model, geçmişte benzer kampanyaları görmediyse etkiyi bilemez. Kampanya takvimini modele açıklayıcı değişken olarak eklerim (ör. tatil/indirim günü göstergesi). Model yapamıyorsa tahmine uzman görüşüyle düzeltme yapar ve bunu belgelerim.
+    ??? question "Kampanya döneminde tahmin modeli neden yanılır, ne yaparsınız?"
+        Model, geçmişte benzer kampanyaları görmediyse etkiyi bilemez. Kampanya takvimini modele açıklayıcı değişken olarak eklerim (ör. tatil/indirim günü göstergesi). Model yapamıyorsa tahmine uzman görüşüyle düzeltme yapar ve bunu belgelerim.
 
-### Ücretsiz eğitim
+??? note "Ücretsiz eğitim"
 
-- Hyndman, R. J. ve Athanasopoulos, G. *Forecasting: Principles and Practice* (3. baskı, ücretsiz çevrim içi; Python sürümü de var).
-- **Kaggle Learn — Time Series** kursu.
-- **Nixtla** açık kaynak kütüphanelerinin (StatsForecast, NeuralForecast) belgeleri.
+    - Hyndman, R. J. ve Athanasopoulos, G. *Forecasting: Principles and Practice* (3. baskı, ücretsiz çevrim içi; Python sürümü de var).
+    - **Kaggle Learn — Time Series** kursu.
+    - **Nixtla** açık kaynak kütüphanelerinin (StatsForecast, NeuralForecast) belgeleri.
 
-### Portfolyo projesi önerisi
+??? note "Portfolyo projesi önerisi"
 
-> **"Kategori Bazında Talep Tahmini Panosu":** Ortak veri setinden altı kategorinin aylık satış adedini çıkarın. Her kategori için naif, ETS ve ARIMA modellerini kayan pencereyle karşılaştırın. En iyi modeli otomatik seçen bir betik yazın ve sonuçları bir panoya aktarın.
+    > **"Kategori Bazında Talep Tahmini Panosu":** Ortak veri setinden altı kategorinin aylık satış adedini çıkarın. Her kategori için naif, ETS ve ARIMA modellerini kayan pencereyle karşılaştırın. En iyi modeli otomatik seçen bir betik yazın ve sonuçları bir panoya aktarın.
 
-## 7. Kaynaklar (2016–2026)
+## Kaynaklar (2016–2026)
 
-**Akademik ve ders kitapları**
+??? quote "Kaynakları göster (8)"
 
-- Hyndman, R. J. ve Athanasopoulos, G. (2021). *Forecasting: Principles and Practice* (3. baskı). OTexts. Ücretsiz: <https://otexts.com/fpp3/>
-- Makridakis, S., Spiliotis, E. ve Assimakopoulos, V. (2022). M5 accuracy competition: Results, findings, and conclusions. *International Journal of Forecasting, 38*(4), 1346–1364. <https://doi.org/10.1016/j.ijforecast.2021.11.013>
-- Petropoulos, F. ve diğ. (2022). Forecasting: theory and practice. *International Journal of Forecasting, 38*(3), 705–871. <https://doi.org/10.1016/j.ijforecast.2021.11.001>
-- Ansari, A. F. ve diğ. (2024). Chronos: Learning the Language of Time Series. *Transactions on Machine Learning Research*. <https://arxiv.org/abs/2403.07815>
+    **Akademik ve ders kitapları**
 
-**Sektörel kaynaklar ve resmi dokümantasyon**
+    - Hyndman, R. J. ve Athanasopoulos, G. (2021). *Forecasting: Principles and Practice* (3. baskı). OTexts. Ücretsiz: <https://otexts.com/fpp3/>
+    - Makridakis, S., Spiliotis, E. ve Assimakopoulos, V. (2022). M5 accuracy competition: Results, findings, and conclusions. *International Journal of Forecasting, 38*(4), 1346–1364. <https://doi.org/10.1016/j.ijforecast.2021.11.013>
+    - Petropoulos, F. ve diğ. (2022). Forecasting: theory and practice. *International Journal of Forecasting, 38*(3), 705–871. <https://doi.org/10.1016/j.ijforecast.2021.11.001>
+    - Ansari, A. F. ve diğ. (2024). Chronos: Learning the Language of Time Series. *Transactions on Machine Learning Research*. <https://arxiv.org/abs/2403.07815>
 
-- statsmodels. *Exponential smoothing*. <https://www.statsmodels.org/stable/examples/notebooks/generated/exponential_smoothing.html>
-- Hyndman, R. J. ve diğ. *forecast* R paketi. <https://pkg.robjhyndman.com/forecast/>
-- Microsoft. *Excel'de tahmin işlevleri (FORECAST.ETS)*. <https://support.microsoft.com/en-us/office/forecasting-functions-reference-897a2fe9-6595-4680-a0b0-93e0308d5f6e>
+    **Sektörel kaynaklar ve resmi dokümantasyon**
 
-**Uygulayıcı deneyimi**
+    - statsmodels. *Exponential smoothing*. <https://www.statsmodels.org/stable/examples/notebooks/generated/exponential_smoothing.html>
+    - Hyndman, R. J. ve diğ. *forecast* R paketi. <https://pkg.robjhyndman.com/forecast/>
+    - Microsoft. *Excel'de tahmin işlevleri (FORECAST.ETS)*. <https://support.microsoft.com/en-us/office/forecasting-functions-reference-897a2fe9-6595-4680-a0b0-93e0308d5f6e>
 
-- Taylor, S. J. ve Letham, B. (2018). Forecasting at Scale. *The American Statistician, 72*(1), 37–45. (Facebook Prophet'in tanıtımı) <https://doi.org/10.1080/00031305.2017.1380080>
+    **Uygulayıcı deneyimi**
+
+    - Taylor, S. J. ve Letham, B. (2018). Forecasting at Scale. *The American Statistician, 72*(1), 37–45. (Facebook Prophet'in tanıtımı) <https://doi.org/10.1080/00031305.2017.1380080>

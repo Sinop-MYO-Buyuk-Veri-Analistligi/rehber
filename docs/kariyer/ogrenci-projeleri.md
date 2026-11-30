@@ -5,7 +5,13 @@ description: Büyük Veri Analistliği öğrencilerinin portfolyo projeleri; vit
 
 # Öğrenci Projeleri Vitrini
 
-Bu sayfa, programımızın öğrencilerinin ve mezunlarının **kendi GitHub hesaplarında** yürüttüğü projeleri tanıtır. Proje kodu öğrencide kalır, burada yalnızca seçilmiş bağlantılar listelenir. Vitrin, işverenlerin ve yeni öğrencilerin neler yapılabileceğini görmesi için hazırlanmıştır.
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">Proje vitrini</span><span>Yalnızca kullanıcı adı</span><span>Pull Request ile ekle</span></div>
+
+- Öğrencilerin ve mezunların kendi GitHub hesaplarında yürüttüğü projeler; kod öğrencide kalır, burada yalnızca seçilmiş bağlantılar listelenir.
+- Vitrin, işverenlerin ve yeni öğrencilerin neler yapılabileceğini görmesi içindir.
+- Satırda yalnızca GitHub kullanıcı adınız görünür; gerçek kişisel veri içeren projeler vitrine alınmaz.
+</div>
 
 !!! info "Vitrin henüz yeni"
     İlk projeler eklendikçe aşağıdaki tablo dolacak. Projenizi eklemek için aşağıdaki adımları izleyin.

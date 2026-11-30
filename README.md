@@ -9,7 +9,7 @@
 
 📖 **Web sitesi:** https://sinop-myo-buyuk-veri-analistligi.github.io/rehber/
 
-Hazırlayan: **Öğr. Gör. Veysel ÇİÇEK** · Özverili Yapay Zeka Kulübü
+Hazırlayan: **Öğr. Gör. Veysel ÇİÇEK** · Özverili Yapay Zekâ Kulübü
 Sinop Üniversitesi Meslek Yüksekokulu Büyük Veri Analistliği programının dersleri esas alınarak hazırlanmıştır.
 
 ---

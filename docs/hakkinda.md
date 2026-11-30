@@ -5,13 +5,21 @@ description: Rehberin amacı, hazırlayan, lisanslar, kaynak gösterme, yapay ze
 
 # Hakkında
 
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">Açık lisans</span><span>Test edilmiş kod</span><span>Kasım 2026</span></div>
+
+- Öğrenci ve mezunların iş hayatında ihtiyaç duyacağı bilgi, belge ve uygulamalar tek yerde, açık lisansla.
+- Hazırlayan: **Öğr. Gör. Veysel ÇİÇEK** · Özverili Yapay Zekâ Kulübü.
+- Metinler CC BY 4.0, kodlar MIT lisanslı; rehber dersin resmî izlencesinin yerine geçmez.
+</div>
+
 ## Amaç
 
 Bu rehber, Büyük Veri Analistliği ön lisans programı öğrencilerinin ve mezunlarının iş hayatında ihtiyaç duyacağı bilgi, belge ve uygulamaları **tek bir yerde, düzenli ve açık lisanslı** olarak sunmak için hazırlanmıştır. İçerik, Sinop Üniversitesi Meslek Yüksekokulu Büyük Veri Analistliği programının dersleri ve program öğrenme çıktıları esas alınarak düzenlenmiştir.
 
 ## Hazırlayan
 
-**Öğr. Gör. Veysel ÇİÇEK** · Özverili Yapay Zeka Kulübü
+**Öğr. Gör. Veysel ÇİÇEK** · Özverili Yapay Zekâ Kulübü
 
 ## Nasıl hazırlandı?
 
@@ -37,7 +45,7 @@ Rehber, telif hakkıyla korunan kitap, makale veya ders notlarının kopyaların
 
 Rehberi bir çalışmada kullanırsanız şu biçimde kaynak gösterebilirsiniz:
 
-> Çiçek, V. (2026). *Büyük Veri Analistliği Rehberi* [Çevrim içi rehber]. Özverili Yapay Zeka Kulübü. CC BY 4.0. https://sinop-myo-buyuk-veri-analistligi.github.io/rehber/
+> Çiçek, V. (2026). *Büyük Veri Analistliği Rehberi* [Çevrim içi rehber]. Özverili Yapay Zekâ Kulübü. CC BY 4.0. https://sinop-myo-buyuk-veri-analistligi.github.io/rehber/
 
 Depodaki `CITATION.cff` dosyası sayesinde GitHub'daki **"Cite this repository"** düğmesiyle APA ve BibTeX biçimleri de alınabilir.
 
@@ -50,9 +58,11 @@ Depodaki `CITATION.cff` dosyası sayesinde GitHub'daki **"Cite this repository"*
 
 ## Katkı
 
-Hata bildirmek, güncelleme önermek veya yeni bir örnek eklemek için deponun **Issues** ve **Pull Request** bölümlerini kullanabilirsiniz. Katkı yaparken:
+??? info "Katkı adımları"
 
-1. Kod örneklerini depo kökünden çalıştırılabilir yazın ve `python scripts/ornekleri_test_et.py` ile test edin.
-2. Kaynakları 2016–2026 döneminden seçin ve sayfanın **Kaynaklar** bölümüne ekleyin.
-3. Sözlük veya kaynak eklediyseniz `python scripts/sozluk_uret.py` ve `python scripts/kaynakca_uret.py` komutlarını çalıştırın.
-4. Siteyi yerelde `mkdocs serve` ile önizleyin.
+    Hata bildirmek, güncelleme önermek veya yeni bir örnek eklemek için deponun **Issues** ve **Pull Request** bölümlerini kullanabilirsiniz. Katkı yaparken:
+
+    1. Kod örneklerini depo kökünden çalıştırılabilir yazın ve `python scripts/ornekleri_test_et.py` ile test edin.
+    2. Kaynakları 2016–2026 döneminden seçin ve sayfanın **Kaynaklar** bölümüne ekleyin.
+    3. Sözlük veya kaynak eklediyseniz `python scripts/sozluk_uret.py` ve `python scripts/kaynakca_uret.py` komutlarını çalıştırın.
+    4. Siteyi yerelde `mkdocs serve` ile önizleyin.

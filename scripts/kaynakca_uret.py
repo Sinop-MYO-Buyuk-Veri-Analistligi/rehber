@@ -98,16 +98,18 @@ cikti = [
     "",
     "# Kaynakça (2016–2026)",
     "",
-    f"Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenmiştir ({len(kayitlar)} benzersiz kaynak). "
-    "Her kaynağın yanında onu kullanan sayfalar listelenir.",
+    '<div class="kisaca" markdown>',
+    f'<div class="etiketler"><span class="ana">{len(kayitlar)} kaynak</span><span>2016–2026</span><span>APA 7</span></div>',
     "",
-    '!!! info "Kaynak ilkesi"',
+    "- Rehberdeki tüm sayfaların kaynak bölümlerinden **otomatik olarak** derlenir; her kaynağın yanında onu kullanan sayfalar listelenir.",
+    "- Akademik yayınlar, resmî belgeler, sektör raporları ve uygulayıcı deneyimi üç grupta toplanır.",
+    "- Akademik çalışmalarınızda APA 7 biçimini kullanabilirsiniz: *Yazar, A. A. (Yıl). Başlık. Yayıncı. https://doi.org/...*",
+    "</div>",
+    "",
+    '??? info "Kaynak ilkesi"',
     "    İçerik, **2016–2026** döneminin akademik yayınlarına, resmî belgelere, sektör raporlarına ve uygulayıcıların "
     "deneyimlerine dayanır. Yazılım belgeleri ve mevzuat gibi sürekli güncellenen kaynaklar en güncel sürümleriyle "
     "verilmiştir. Daha eski klasik eserler yalnızca güncel baskıları üzerinden anılmıştır.",
-    "",
-    '!!! tip "Kaynak gösterme"',
-    "    Akademik çalışmalarınızda APA 7 biçimini kullanabilirsiniz: *Yazar, A. A. (Yıl). Başlık. Yayıncı. https://doi.org/...*",
 ]
 
 for grup, ad in GRUPLAR.items():
@@ -115,10 +117,10 @@ for grup, ad in GRUPLAR.items():
     if not secilen:
         continue
     secilen.sort(key=lambda k: tr_sirala_anahtari(k["metin"]))
-    cikti += ["", f"## {ad}", "", f"<small>{len(secilen)} kaynak</small>", ""]
+    cikti += ["", f"## {ad}", "", f'??? quote "{len(secilen)} kaynağı göster"', ""]
     for k in secilen:
         nerede = ", ".join(f"[{e}]({y})" for e, y in k["sayfalar"])
-        cikti.append(f"- {k['metin']} <small>· {nerede}</small>")
+        cikti.append(f"    - {k['metin']} <small>· {nerede}</small>")
 
 cikti += ["", "<small>Bu sayfa `scripts/kaynakca_uret.py` ile üretilir; doğrudan düzenlemeyin.</small>", ""]
 HEDEF.write_text("\n".join(cikti), encoding="utf-8")

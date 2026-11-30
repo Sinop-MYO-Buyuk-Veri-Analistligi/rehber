@@ -5,17 +5,27 @@ description: Veri analisti, iş zekâsı uzmanı, raporlama uzmanı, veri yönet
 
 # Sektör Rehberi
 
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">5 meslek</span><span>7 sektör</span><span>Aranan beceriler</span></div>
+
+- İlanı okurken unvana değil görev tanımına bakın; unvanlar şirketten şirkete değişir.
+- Junior rollerde en çok **SQL, Excel ve bir görselleştirme aracı** beklenir; Python, R ve istatistik kıdemle ağırlık kazanır.
+- Sekmelerde her sektörün tipik veri problemleri ve rehberde karşılık gelen dersler.
+</div>
+
 ## Meslekler: ne yapar, ne kullanır?
 
 Aşağıdaki beş unvan, program bilgi paketinde mezunlar için öngörülen mesleklerdir. Unvanlar şirketten şirkete değişebilir. İlanı okurken unvana değil **görev tanımına** bakın.
 
-| Meslek | Günlük işler | Sık kullanılan araçlar | En ilgili dersler |
-|---|---|---|---|
-| **Veri analisti** (*data analyst*) | İş sorusunu netleştirme, veri çekme ve temizleme, analiz, bulguları anlatma | SQL, Excel, Python veya R, Power BI/Tableau | [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md), [BVA107](../dersler/1-yariyil/bva107-istatistik-ve-olasilik.md), [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md) |
-| **İş zekâsı uzmanı** (*BI specialist / developer*) | Veri modelleri ve panolar kurma, KPI tanımlama, rapor otomasyonu | Power BI (DAX, Power Query), Tableau, SQL, veri ambarı | [BVA209](../dersler/3-yariyil/bva209-veri-gorsellestirme.md), [BVA112](../dersler/2-yariyil/bva112-veritabani-teknolojileri.md) |
-| **Raporlama uzmanı** (*reporting specialist*) | Düzenli yönetim ve mevzuat raporları, veri doğruluğu kontrolü | Excel, SQL, Power BI, raporlama sunucuları | [BVA113](../dersler/1-yariyil/bva113-ileri-ofis-uygulamalari.md), [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md) |
-| **Veri yöneticisi** (*data steward / data management specialist*) | Veri kalitesi kuralları, veri sözlüğü ve kataloğu, erişim yetkileri, KVKK uyumu | SQL, veri kataloğu araçları, Excel, iş akışı araçları | [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md), [BVA207](../dersler/3-yariyil/bva207-ozellik-muhendisligi.md), [KVKK](../hukuk-ve-etik/kvkk.md) |
-| **Veri tabanı sorumlusu** (*junior DBA / database specialist*) | Şema tasarımı, yedekleme, performans ve indeks, kullanıcı yetkileri | PostgreSQL, SQL Server, MySQL, Oracle, bulut veritabanları | [BVA112](../dersler/2-yariyil/bva112-veritabani-teknolojileri.md), [BVA106](../dersler/2-yariyil/bva106-buyuk-veri-teknolojileri.md), [BVA203](../dersler/3-yariyil/bva203-buyuk-veri-icin-bulut-bilisim.md) |
+??? info "Beş mesleğin günlük işleri, araçları ve dersleri"
+
+    | Meslek | Günlük işler | Sık kullanılan araçlar | En ilgili dersler |
+    |---|---|---|---|
+    | **Veri analisti** (*data analyst*) | İş sorusunu netleştirme, veri çekme ve temizleme, analiz, bulguları anlatma | SQL, Excel, Python veya R, Power BI/Tableau | [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md), [BVA107](../dersler/1-yariyil/bva107-istatistik-ve-olasilik.md), [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md) |
+    | **İş zekâsı uzmanı** (*BI specialist / developer*) | Veri modelleri ve panolar kurma, KPI tanımlama, rapor otomasyonu | Power BI (DAX, Power Query), Tableau, SQL, veri ambarı | [BVA209](../dersler/3-yariyil/bva209-veri-gorsellestirme.md), [BVA112](../dersler/2-yariyil/bva112-veritabani-teknolojileri.md) |
+    | **Raporlama uzmanı** (*reporting specialist*) | Düzenli yönetim ve mevzuat raporları, veri doğruluğu kontrolü | Excel, SQL, Power BI, raporlama sunucuları | [BVA113](../dersler/1-yariyil/bva113-ileri-ofis-uygulamalari.md), [BVA201](../dersler/3-yariyil/bva201-uygulamali-veri-analizi.md) |
+    | **Veri yöneticisi** (*data steward / data management specialist*) | Veri kalitesi kuralları, veri sözlüğü ve kataloğu, erişim yetkileri, KVKK uyumu | SQL, veri kataloğu araçları, Excel, iş akışı araçları | [BVA103](../dersler/1-yariyil/bva103-veri-bilimi.md), [BVA207](../dersler/3-yariyil/bva207-ozellik-muhendisligi.md), [KVKK](../hukuk-ve-etik/kvkk.md) |
+    | **Veri tabanı sorumlusu** (*junior DBA / database specialist*) | Şema tasarımı, yedekleme, performans ve indeks, kullanıcı yetkileri | PostgreSQL, SQL Server, MySQL, Oracle, bulut veritabanları | [BVA112](../dersler/2-yariyil/bva112-veritabani-teknolojileri.md), [BVA106](../dersler/2-yariyil/bva106-buyuk-veri-teknolojileri.md), [BVA203](../dersler/3-yariyil/bva203-buyuk-veri-icin-bulut-bilisim.md) |
 
 ### Kariyer basamakları
 
@@ -32,7 +42,7 @@ flowchart LR
 
 Junior rollerde en çok **SQL, Excel ve bir görselleştirme aracı** beklenir. Python veya R, istatistik ve iş bilgisi kıdem arttıkça ağırlık kazanır. Veri bilimci rollerinde istatistik ve makine öğrenmesi derinliği, veri mühendisliğinde ise büyük veri ve bulut becerileri öne çıkar.
 
-!!! info "Yapay zekâ analist işini nasıl değiştiriyor?"
+??? info "Yapay zekâ analist işini nasıl değiştiriyor?"
     Kod yazma, sorgu taslağı hazırlama ve özetleme gibi işler yapay zekâ asistanlarıyla hızlanıyor. Bu nedenle değer, **doğru soruyu sormaya, sonucu doğrulamaya ve iş kararına bağlamaya** kayıyor. Asistanın ürettiği sorguyu okuyup hatasını bulabilmek için temel SQL ve istatistik bilgisi her zamankinden önemli ([BVA118](../dersler/2-yariyil/bva118-uretken-yapay-zekalar.md)).
 
 ## Sektörlere göre veri problemleri
@@ -121,8 +131,10 @@ Stack Overflow 2025 Geliştirici Anketi'nde en yaygın kullanılan diller arası
 
 ## Kaynaklar
 
-- Sinop Üniversitesi. *Büyük Veri Analistliği Programı — Mesleki Profiller*. <https://obs.sinop.edu.tr/oibs/bologna/progOccupationalProf.aspx?lang=tr&curSunit=8152>
-- Stack Overflow (2025). *2025 Developer Survey*. <https://survey.stackoverflow.co/2025/>
-- Davenport, T. H. ve Patil, D. J. (2022). Is Data Scientist Still the Sexiest Job of the 21st Century? *Harvard Business Review*. <https://hbr.org/2022/07/is-data-scientist-still-the-sexiest-job-of-the-21st-century>
-- Reis, J. ve Housley, M. (2022). *Fundamentals of Data Engineering*. O'Reilly.
-- Kelleher, J. D. ve Tierney, B. (2018). *Data Science*. MIT Press Essential Knowledge Series.
+??? quote "Kaynakları göster (5)"
+
+    - Sinop Üniversitesi. *Büyük Veri Analistliği Programı — Mesleki Profiller*. <https://obs.sinop.edu.tr/oibs/bologna/progOccupationalProf.aspx?lang=tr&curSunit=8152>
+    - Stack Overflow (2025). *2025 Developer Survey*. <https://survey.stackoverflow.co/2025/>
+    - Davenport, T. H. ve Patil, D. J. (2022). Is Data Scientist Still the Sexiest Job of the 21st Century? *Harvard Business Review*. <https://hbr.org/2022/07/is-data-scientist-still-the-sexiest-job-of-the-21st-century>
+    - Reis, J. ve Housley, M. (2022). *Fundamentals of Data Engineering*. O'Reilly.
+    - Kelleher, J. D. ve Tierney, B. (2018). *Data Science*. MIT Press Essential Knowledge Series.

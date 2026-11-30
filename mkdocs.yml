@@ -3,7 +3,7 @@ site_description: >-
   Büyük Veri Analistliği ön lisans dersleri için mezuniyet sonrası başvuru rehberi:
   her ders için sade özet, sektörde kullanım, aynı uygulamanın en yaygın üç araçta çözümü,
   güncel trendler, 2016–2026 kaynakları ve kariyer araçları.
-site_author: Öğr. Gör. Veysel ÇİÇEK · Özverili Yapay Zeka Kulübü
+site_author: Öğr. Gör. Veysel ÇİÇEK · Özverili Yapay Zekâ Kulübü
 site_url: https://sinop-myo-buyuk-veri-analistligi.github.io/rehber/
 repo_url: https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber
 repo_name: rehber
@@ -11,7 +11,7 @@ edit_uri: edit/main/docs/
 copyright: >-
   İçerik <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>,
   kod <a href="https://opensource.org/license/mit">MIT</a> lisanslıdır ·
-  Öğr. Gör. Veysel ÇİÇEK · Özverili Yapay Zeka Kulübü
+  Öğr. Gör. Veysel ÇİÇEK · Özverili Yapay Zekâ Kulübü
 
 theme:
   name: material
@@ -21,25 +21,28 @@ theme:
     repo: fontawesome/brands/github
   favicon: assets/favicon.svg
   font:
-    text: Inter
+    text: Plus Jakarta Sans
     code: JetBrains Mono
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Koyu temaya geç
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Açık temaya geç
   features:
+    - navigation.instant
+    - navigation.instant.progress
     - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
     - navigation.indexes
     - navigation.top
@@ -61,9 +64,11 @@ plugins:
         - en
 
 extra_css:
-  - assets/ek-stil.css
+  - assets/renk.css
+  - assets/tema.css
 
 extra_javascript:
+  - assets/acilir.js
   - assets/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 

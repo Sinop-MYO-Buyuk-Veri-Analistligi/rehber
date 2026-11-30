@@ -7,7 +7,7 @@ Bu lisansa göre içeriği, uygun atıf yapmak koşuluyla, ticari amaçlar dahil
 amaçla kopyalayabilir, dağıtabilir, uyarlayabilir ve üzerine yeni içerik üretebilirsiniz.
 
 **Önerilen atıf:**
-> Çiçek, V. (2026). *Büyük Veri Analistliği Rehberi* [Çevrim içi rehber]. Özverili Yapay Zeka Kulübü.
+> Çiçek, V. (2026). *Büyük Veri Analistliği Rehberi* [Çevrim içi rehber]. Özverili Yapay Zekâ Kulübü.
 > CC BY 4.0. https://github.com/Sinop-MYO-Buyuk-Veri-Analistligi/rehber
 
 Lisansın tam metni: https://creativecommons.org/licenses/by/4.0/legalcode.tr

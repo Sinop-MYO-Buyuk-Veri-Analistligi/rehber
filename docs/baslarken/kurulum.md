@@ -5,10 +5,13 @@ description: Python, R, Git, Java, veritabanları ve grafik arayüzlü araçlar�
 
 # Kurulum
 
-Örneklerin çoğu için **yalnızca Python** yeterlidir. Diğer araçları, ilgili dersin uygulamasına geldiğinizde kurabilirsiniz.
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">Önce Python</span><span>Kurulumsuz: Colab</span><span>Sık hatalar</span></div>
 
-!!! tip "Hiç kurulum yapmadan başlamak"
-    [Google Colab](https://colab.research.google.com/) tarayıcıda çalışan ücretsiz bir Python defteri ortamıdır. `notebooks/` klasöründeki defterler ilk hücrede depoyu indirir, böylece veri setiyle birlikte hazır gelir.
+- Örneklerin çoğu için yalnızca **Python** yeterli; diğer araçları ilgili dersin uygulamasına gelince kurun.
+- Hiç kurulum yapmadan başlamak için tarayıcıda çalışan ücretsiz [Google Colab](https://colab.research.google.com/): `notebooks/` klasöründeki defterler ilk hücrede depoyu indirir, veri setiyle birlikte hazır gelir.
+- Bir hata mı aldınız? En sık altı sorunun çözümü sayfanın sonunda.
+</div>
 
 ## 1. Python
 
@@ -48,72 +51,80 @@ python -m venv .venv
 pip install -r requirements-ornekler.txt
 ```
 
-!!! info "Alternatifler: Anaconda ve uv"
+??? info "Alternatifler: Anaconda ve uv"
     - **Anaconda / Miniconda:** Bilimsel paketleri hazır getiren dağıtımdır. Kurumsal ortamlarda yaygındır. Ticari kullanım koşullarını kurumunuzla kontrol edin.
     - **uv:** Hızlı, yeni nesil bir paket ve sanal ortam yöneticisidir. `uv venv` ve `uv pip install -r requirements-ornekler.txt` komutlarıyla aynı işi yapar.
 
-### Kod editörü: Visual Studio Code
+??? info "Kod editörü: Visual Studio Code"
 
-[VS Code](https://code.visualstudio.com/) ücretsizdir. **Python** ve **Jupyter** eklentilerini kurun. Örneklerdeki `# %%` satırları VS Code'da çalıştırılabilir **hücreler** oluşturur. Böylece bir `.py` dosyasını defter gibi adım adım çalıştırabilirsiniz.
+    [VS Code](https://code.visualstudio.com/) ücretsizdir. **Python** ve **Jupyter** eklentilerini kurun. Örneklerdeki `# %%` satırları VS Code'da çalıştırılabilir **hücreler** oluşturur. Böylece bir `.py` dosyasını defter gibi adım adım çalıştırabilirsiniz.
 
 ## 2. R ve RStudio
 
-R örnekleri (BVA101, BVA103, BVA104, BVA108, BVA121, BVA201, BVA205, BVA207) için:
+??? info "R ve RStudio kurulum adımları"
 
-1. R'yi <https://cran.r-project.org/> adresinden kurun (4.3 veya üstü).
-2. Editör olarak [RStudio Desktop](https://posit.co/download/rstudio-desktop/) veya Posit'in yeni editörü **Positron**'u kurun.
-3. Gerekli paketleri bir kez kurun:
+    R örnekleri (BVA101, BVA103, BVA104, BVA108, BVA121, BVA201, BVA205, BVA207) için:
 
-```r
-install.packages(c("tidyverse", "forecast", "igraph", "psych"))
-```
+    1. R'yi <https://cran.r-project.org/> adresinden kurun (4.3 veya üstü).
+    2. Editör olarak [RStudio Desktop](https://posit.co/download/rstudio-desktop/) veya Posit'in yeni editörü **Positron**'u kurun.
+    3. Gerekli paketleri bir kez kurun:
+
+    ```r
+    install.packages(c("tidyverse", "forecast", "igraph", "psych"))
+    ```
 
 ## 3. Git ve GitHub
 
-- Git'i <https://git-scm.com/downloads> adresinden kurun. Kurulumdan sonra adınızı ve e-postanızı tanımlayın:
+??? info "Git kurulumu ve ilk ayar"
 
-    ```bash
-    git config --global user.name "Adınız Soyadınız"
-    git config --global user.email "eposta@ornek.com"
-    ```
+    - Git'i <https://git-scm.com/downloads> adresinden kurun. Kurulumdan sonra adınızı ve e-postanızı tanımlayın:
 
-- Ücretsiz bir [GitHub](https://github.com/) hesabı açın. Öğrenciyseniz **GitHub Education** öğrenci paketine üniversite e-postanızla başvurabilirsiniz.
-- Portfolyonuzu nasıl kuracağınız için: [Portfolyo ve GitHub](../kariyer/portfolyo.md).
+        ```bash
+        git config --global user.name "Adınız Soyadınız"
+        git config --global user.email "eposta@ornek.com"
+        ```
+
+    - Ücretsiz bir [GitHub](https://github.com/) hesabı açın. Öğrenciyseniz **GitHub Education** öğrenci paketine üniversite e-postanızla başvurabilirsiniz.
+    - Portfolyonuzu nasıl kuracağınız için: [Portfolyo ve GitHub](../kariyer/portfolyo.md).
 
 ## 4. Diğer diller ve büyük veri araçları
 
-| Araç | Hangi örnek? | Kurulum |
-|---|---|---|
-| **Node.js** (JavaScript) | BVA101 | <https://nodejs.org/> · LTS sürümü |
-| **Java (JDK 17 veya 21)** | BVA105, BVA106 (Spark için zorunlu) | [Eclipse Temurin](https://adoptium.net/) |
-| **C++ derleyici** | BVA105 | Windows: [MSYS2](https://www.msys2.org/) ile `g++` · macOS: `xcode-select --install` · Linux: `sudo apt install g++` |
-| **PySpark, DuckDB** | BVA106, BVA207 | `requirements-ornekler.txt` ile gelir. PySpark için Java gerekir. |
-| **GNU Octave** | BVA109 | <https://octave.org/download> (MATLAB'a ücretsiz alternatif) |
-| **PostgreSQL** | BVA112 | <https://www.postgresql.org/download/> |
-| **MySQL / MariaDB** | BVA112 | <https://dev.mysql.com/downloads/> veya <https://mariadb.org/download/> |
-| **SQL Server Express / Developer** | BVA112 | <https://www.microsoft.com/sql-server/sql-server-downloads> |
+??? info "Araç tablosu ve Docker ipucu"
 
-!!! tip "Veritabanlarını Docker ile kurmak"
-    [Docker](https://www.docker.com/) kuruluysa veritabanlarını tek komutla deneyebilirsiniz. Örneğin:
+    | Araç | Hangi örnek? | Kurulum |
+    |---|---|---|
+    | **Node.js** (JavaScript) | BVA101 | <https://nodejs.org/> · LTS sürümü |
+    | **Java (JDK 17 veya 21)** | BVA105, BVA106 (Spark için zorunlu) | [Eclipse Temurin](https://adoptium.net/) |
+    | **C++ derleyici** | BVA105 | Windows: [MSYS2](https://www.msys2.org/) ile `g++` · macOS: `xcode-select --install` · Linux: `sudo apt install g++` |
+    | **PySpark, DuckDB** | BVA106, BVA207 | `requirements-ornekler.txt` ile gelir. PySpark için Java gerekir. |
+    | **GNU Octave** | BVA109 | <https://octave.org/download> (MATLAB'a ücretsiz alternatif) |
+    | **PostgreSQL** | BVA112 | <https://www.postgresql.org/download/> |
+    | **MySQL / MariaDB** | BVA112 | <https://dev.mysql.com/downloads/> veya <https://mariadb.org/download/> |
+    | **SQL Server Express / Developer** | BVA112 | <https://www.microsoft.com/sql-server/sql-server-downloads> |
 
-    ```bash
-    docker run --name bva-pg -e POSTGRES_PASSWORD=bva -p 5432:5432 -d postgres:16
-    ```
+    !!! tip "Veritabanlarını Docker ile kurmak"
+        [Docker](https://www.docker.com/) kuruluysa veritabanlarını tek komutla deneyebilirsiniz. Örneğin:
+
+        ```bash
+        docker run --name bva-pg -e POSTGRES_PASSWORD=bva -p 5432:5432 -d postgres:16
+        ```
 
 ## 5. Grafik arayüzlü araçlar
 
-| Araç | Ders | Lisans / erişim |
-|---|---|---|
-| **Microsoft Excel** | BVA107, BVA109, BVA113, BVA108, BVA201 | Ücretli. Üniversiteniz Microsoft 365 sağlıyorsa öğrenci hesabınızla ücretsiz olabilir. Ücretsiz web sürümü de vardır. |
-| **Google E-Tablolar** | BVA113 | Ücretsiz (Google hesabı) |
-| **LibreOffice Calc** | BVA113 | Ücretsiz, açık kaynak |
-| **IBM SPSS Statistics** | BVA107, BVA121 | Ücretli. Kurumsal lisans veya deneme sürümü. Ücretsiz alternatifler: **jamovi**, **JASP**, **PSPP** |
-| **jamovi** | BVA121 | Ücretsiz: <https://www.jamovi.org/> |
-| **KNIME Analytics Platform** | BVA102, BVA104 | Ücretsiz: <https://www.knime.com/downloads> |
-| **Power BI Desktop** | BVA209 | Ücretsiz (yalnızca Windows). Paylaşım için Power BI hizmeti lisansı gerekir. |
-| **Tableau Public** | BVA209 | Ücretsiz. Çalışmalar herkese açık yayımlanır. |
-| **Gephi** | BVA205 | Ücretsiz: <https://gephi.org/> |
-| **Power Query** | BVA103 | Excel ve Power BI içinde gelir |
+??? info "Araç tablosu ve lisanslar"
+
+    | Araç | Ders | Lisans / erişim |
+    |---|---|---|
+    | **Microsoft Excel** | BVA107, BVA109, BVA113, BVA108, BVA201 | Ücretli. Üniversiteniz Microsoft 365 sağlıyorsa öğrenci hesabınızla ücretsiz olabilir. Ücretsiz web sürümü de vardır. |
+    | **Google E-Tablolar** | BVA113 | Ücretsiz (Google hesabı) |
+    | **LibreOffice Calc** | BVA113 | Ücretsiz, açık kaynak |
+    | **IBM SPSS Statistics** | BVA107, BVA121 | Ücretli. Kurumsal lisans veya deneme sürümü. Ücretsiz alternatifler: **jamovi**, **JASP**, **PSPP** |
+    | **jamovi** | BVA121 | Ücretsiz: <https://www.jamovi.org/> |
+    | **KNIME Analytics Platform** | BVA102, BVA104 | Ücretsiz: <https://www.knime.com/downloads> |
+    | **Power BI Desktop** | BVA209 | Ücretsiz (yalnızca Windows). Paylaşım için Power BI hizmeti lisansı gerekir. |
+    | **Tableau Public** | BVA209 | Ücretsiz. Çalışmalar herkese açık yayımlanır. |
+    | **Gephi** | BVA205 | Ücretsiz: <https://gephi.org/> |
+    | **Power Query** | BVA103 | Excel ve Power BI içinde gelir |
 
 ## 6. Örnekleri çalıştırmak ve test etmek
 

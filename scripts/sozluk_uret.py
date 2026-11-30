@@ -8,6 +8,7 @@ Ders sayfasındaki bir terimi değiştirdiğinizde bu betiği yeniden çalışt�
 
 from __future__ import annotations
 
+import re
 import sys
 from pathlib import Path
 
@@ -36,7 +37,7 @@ excel_islevleri: list[tuple[str, str, str]] = []
 
 for sayfa in sayfa_listesi():
     metin = sayfa.read_text(encoding="utf-8")
-    sozluk = bolum(metin, r"^## 3\.")
+    sozluk = bolum(metin, r"^## (?:\d+\. )?.*[Ss]özlü")
     etiket = sayfa_etiketi(sayfa)
     goreli = Path("..") / sayfa.relative_to(DOCS)
     for hucre in tablo_satirlari(sozluk):
@@ -55,6 +56,20 @@ for sayfa in sayfa_listesi():
 
 sirali = sorted(terimler.values(), key=lambda k: tr_sirala_anahtari(k["tr"]))
 
+harfler: dict[str, list[dict]] = {}
+for kayit in sirali:
+    harfler.setdefault(bas_harf(kayit["tr"]), []).append(kayit)
+
+
+def harf_kimligi(harf: str) -> str:
+    return "harf-" + ("0-9" if harf == "0–9" else tr_kucuk(harf))
+
+
+def duz(metin: str) -> str:
+    """Açılır kutu başlığı için biçim işaretlerini temizler."""
+    return re.sub(r"[*`_\[\]\"]", "", metin).strip()
+
+
 cikti = [
     "---",
     "title: Sözlük (TR–EN)",
@@ -63,24 +78,29 @@ cikti = [
     "",
     "# Sözlük (TR–EN)",
     "",
-    f"Bu sözlük, ders sayfalarındaki terim tablolarından **otomatik olarak** derlenir ({len(sirali)} terim). "
-    "Bir terimin ayrıntısı için ilgili ders bağlantısına tıklayın. "
-    "Genel iş ve veri İngilizcesi için [YD101'in 80 terimlik sözlüğüne](../dersler/3-yariyil/yd101-yabanci-dil-1.md) bakın.",
+    '<div class="kisaca" markdown>',
+    f'<div class="etiketler"><span class="ana">{len(sirali)} terim</span><span>Türkçe ↔ İngilizce</span>'
+    f"<span>{len(excel_islevleri)} Excel işlevi</span></div>",
     "",
-    '!!! tip "Arama"',
-    "    Sayfada bir terimi hızla bulmak için tarayıcınızın arama kısayolunu (++ctrl+f++ veya ++cmd+f++) "
-    "ya da sitenin üst kısmındaki arama kutusunu kullanın.",
+    "- Ders sayfalarındaki terim tablolarından **otomatik olarak** derlenir; her terimin İngilizcesi, kısa açıklaması ve geçtiği ders bir arada.",
+    "- Harfe tıklayın, liste açılsın. Bir terimi aramak için üstteki arama kutusunu kullanın.",
+    "- Genel iş ve veri İngilizcesi için [YD101'in 80 terimlik sözlüğüne](../dersler/3-yariyil/yd101-yabanci-dil-1.md) bakın.",
+    "</div>",
+    "",
+    '<nav class="harfler" aria-label="Harfler">'
+    + "".join(f'<a href="#{harf_kimligi(h)}">{h}</a>' for h in harfler)
+    + "</nav>",
     "",
 ]
 
-mevcut_harf = None
-for kayit in sirali:
-    harf = bas_harf(kayit["tr"])
-    if harf != mevcut_harf:
-        mevcut_harf = harf
-        cikti += ["", f"## {harf}", "", "| Türkçe | İngilizce | Kısa açıklama | Ders |", "|---|---|---|---|"]
-    dersler = ", ".join(f"[{d}]({yol})" for d, yol in kayit["dersler"])
-    cikti.append(f"| {kayit['tr']} | {kayit['en']} | {kayit['aciklama']} | {dersler} |")
+for harf, liste in harfler.items():
+    ornek = ", ".join(duz(k["tr"]) for k in liste[:3])
+    baslik = f"{len(liste)} terim · {ornek}" + ("…" if len(liste) > 3 else "")
+    cikti += ["", f"## {harf} {{#{harf_kimligi(harf)} .harf}}", "", f'??? abstract "{baslik}"', "",
+              "    | Türkçe | İngilizce | Kısa açıklama | Ders |", "    |---|---|---|---|"]
+    for kayit in liste:
+        dersler = ", ".join(f"[{d}]({yol})" for d, yol in kayit["dersler"])
+        cikti.append(f"    | {kayit['tr']} | {kayit['en']} | {kayit['aciklama']} | {dersler} |")
 
 if excel_islevleri:
     cikti += [
@@ -90,11 +110,13 @@ if excel_islevleri:
         "Türkçe Excel'de işlev adları da Türkçedir. Dosya başka dildeki Excel'de açıldığında adlar otomatik çevrilir. "
         "Ayrıntılar: [BVA113](../dersler/1-yariyil/bva113-ileri-ofis-uygulamalari.md).",
         "",
-        "| Türkçe | İngilizce | Ne yapar? |",
-        "|---|---|---|",
+        f'??? abstract "{len(excel_islevleri)} işlevi göster"',
+        "",
+        "    | Türkçe | İngilizce | Ne yapar? |",
+        "    |---|---|---|",
     ]
     for tr, en, aciklama in excel_islevleri:
-        cikti.append(f"| {tr} | {en} | {aciklama} |")
+        cikti.append(f"    | {tr} | {en} | {aciklama} |")
 
 cikti.append("")
 cikti.append("<small>Bu sayfa `scripts/sozluk_uret.py` ile üretilir; doğrudan düzenlemeyin.</small>")

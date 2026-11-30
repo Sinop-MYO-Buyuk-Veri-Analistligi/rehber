@@ -5,71 +5,76 @@ description: Bilgi doğrulama, yanal okuma, görsel doğrulama ve veri okuryazar
 
 # BVA119 · Medya Okuryazarlığı
 
-<div class="ders-kunye" markdown>
-<span><b>Yarıyıl</b>1. yarıyıl · Seçmeli</span>
-<span><b>AKTS</b>3</span>
-<span><b>Üç araç</b>Google Lens · TinEye · InVID-WeVerify</span>
-<span><b>Program çıktıları</b>Bilgi paketinde katkı düzeyi girilmemiş; içerik olarak PÇ4, PÇ5 ve PÇ8 ile ilişkili</span>
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">1. yarıyıl · Seçmeli</span><span>3 AKTS</span><span>Google Lens · TinEye · InVID-WeVerify</span></div>
+
+- Kaynağı sorgula, iddiayı ve görseli doğrula, yanıltıcı grafiği tanı.
+- **Uygulama:** aynı viral görseli Google Lens, TinEye ve InVID-WeVerify ile doğrula.
+- Yapay zekâ ile üretilmiş içeriğe karşı 60 saniyelik doğrulama listesi.
+
 </div>
 
-!!! abstract "Bu sayfada"
-    Bir veri analisti için medya okuryazarlığının anlamı: kaynağı sorgulamak, görseli ve iddiayı doğrulamak, **yanıltıcı grafikleri** tanımak ve yapay zekâ ile üretilmiş içeriğe karşı dikkatli olmak. Aynı doğrulama görevinin üç araçla yapılışı.
-
-## 1. Ders neyi öğretir?
+## Ders neyi öğretir?
 
 Medya okuryazarlığı, medya mesajlarına **erişme, onları çözümleme, değerlendirme ve sorumlu biçimde üretme** becerisidir. UNESCO bu beceriyi "medya ve bilgi okuryazarlığı" olarak tanımlar ve dijital vatandaşlığın temeli sayar (UNESCO, 2021).
 
-Veri analisti için bu ders iki yönlüdür:
+??? info "Devamını oku"
 
-- **Tüketici olarak:** Raporlarınıza aldığınız veri, haber ve istatistiğin güvenilir olup olmadığını sorgularsınız.
-- **Üretici olarak:** Ürettiğiniz grafik ve raporların yanıltıcı olmamasından sorumlusunuz (PÇ8: verinin toplanması, değerlendirilmesi ve yayılmasında etik değerler).
+    Veri analisti için bu ders iki yönlüdür:
 
-### Yanlış bilginin türleri
+    - **Tüketici olarak:** Raporlarınıza aldığınız veri, haber ve istatistiğin güvenilir olup olmadığını sorgularsınız.
+    - **Üretici olarak:** Ürettiğiniz grafik ve raporların yanıltıcı olmamasından sorumlusunuz (PÇ8: verinin toplanması, değerlendirilmesi ve yayılmasında etik değerler).
 
-| Tür | Tanım | Örnek |
-|---|---|---|
-| **Yanlış bilgi** (misinformation) | Yanlış ama kasıtsız paylaşılan içerik | Eski bir deprem fotoğrafını yeni sanıp paylaşmak |
-| **Dezenformasyon** (disinformation) | Kasıtlı olarak yanıltmak için üretilen içerik | Sahte kurum logosuyla hazırlanmış "resmî açıklama" |
-| **Malinformasyon** (malinformation) | Doğru ama zarar vermek için bağlamından koparılan bilgi | Kişisel verilerin ifşası |
+??? info "Yanlış bilginin türleri"
 
-Bu ayrım, UNESCO'nun gazetecilik eğitimi el kitabında ayrıntılı olarak anlatılır (Ireton ve Posetti, 2018).
+    | Tür | Tanım | Örnek |
+    |---|---|---|
+    | **Yanlış bilgi** (misinformation) | Yanlış ama kasıtsız paylaşılan içerik | Eski bir deprem fotoğrafını yeni sanıp paylaşmak |
+    | **Dezenformasyon** (disinformation) | Kasıtlı olarak yanıltmak için üretilen içerik | Sahte kurum logosuyla hazırlanmış "resmî açıklama" |
+    | **Malinformasyon** (malinformation) | Doğru ama zarar vermek için bağlamından koparılan bilgi | Kişisel verilerin ifşası |
 
-### Yanal okuma ve SIFT yöntemi
+    Bu ayrım, UNESCO'nun gazetecilik eğitimi el kitabında ayrıntılı olarak anlatılır (Ireton ve Posetti, 2018).
 
-Profesyonel doğrulayıcılar bir sayfayı yukarıdan aşağı okumak yerine **yeni sekmeler açarak kaynağın kendisini araştırır**. Bu yöntemin adı **yanal okumadır** (*lateral reading*). Stanford'daki araştırmalar, bu yöntemin öğrencilerin kaynak değerlendirmesini belirgin biçimde iyileştirdiğini gösterdi (Wineburg ve diğ., 2022). Pratik bir kontrol listesi **SIFT**'tir (Caulfield ve Wineburg, 2023):
+??? info "Yanal okuma ve SIFT yöntemi"
 
-1. **S**top — Dur. Paylaşmadan önce duygusal tepkini fark et.
-2. **I**nvestigate the source — Kaynağı araştır: Kim yayımladı, uzmanlığı ne?
-3. **F**ind better coverage — Daha iyi kaynak bul: İddiayı güvenilir başka kaynaklar da doğruluyor mu?
-4. **T**race claims — İddiayı izini sürerek orijinaline götür: Fotoğrafın, alıntının, istatistiğin ilk kaynağı ne?
+    Profesyonel doğrulayıcılar bir sayfayı yukarıdan aşağı okumak yerine **yeni sekmeler açarak kaynağın kendisini araştırır**. Bu yöntemin adı **yanal okumadır** (*lateral reading*). Stanford'daki araştırmalar, bu yöntemin öğrencilerin kaynak değerlendirmesini belirgin biçimde iyileştirdiğini gösterdi (Wineburg ve diğ., 2022). Pratik bir kontrol listesi **SIFT**'tir (Caulfield ve Wineburg, 2023):
 
-## 2. Sektörde nerede kullanılır?
+    1. **S**top — Dur. Paylaşmadan önce duygusal tepkini fark et.
+    2. **I**nvestigate the source — Kaynağı araştır: Kim yayımladı, uzmanlığı ne?
+    3. **F**ind better coverage — Daha iyi kaynak bul: İddiayı güvenilir başka kaynaklar da doğruluyor mu?
+    4. **T**race claims — İddiayı izini sürerek orijinaline götür: Fotoğrafın, alıntının, istatistiğin ilk kaynağı ne?
 
-| Alan | Görev |
-|---|---|
-| Medya ve doğrulama kuruluşları | Viral iddiaları ve görselleri doğrulamak (teyit.org, Doğruluk Payı, Malumatfuruş, AFP Fact Check) |
-| Kurumsal iletişim / itibar yönetimi | Şirket hakkındaki sahte haberleri tespit etmek |
-| Sosyal medya analitiği | Bot hesapları ve koordineli kampanyaları ayırt etmek ([BVA205](../3-yariyil/bva205-sosyal-ag-analizi.md)) |
-| Bankacılık ve siber güvenlik | Sahte (deepfake) ses ve video ile dolandırıcılığı fark etmek |
-| Pazar araştırması | Rakip raporlarındaki istatistikleri kaynağına kadar izlemek |
-| Veri gazeteciliği | Açık veriyle haber üretmek ve grafikleri doğru sunmak |
+## Sektörde nerede kullanılır?
 
-## 3. Temel kavramlar sözlüğü
+??? example "Sektörlerden 6 örnek"
 
-| Türkçe | İngilizce | Kısa açıklama |
-|---|---|---|
-| Doğrulama | Fact-checking / verification | İddianın ya da içeriğin doğruluğunu sınama |
-| Tersine görsel arama | Reverse image search | Görselin internetteki diğer kopyalarını bulma |
-| Üst veri | Metadata (EXIF) | Fotoğrafın tarih, cihaz, konum bilgisi |
-| Yanal okuma | Lateral reading | Kaynağı başka sekmelerde araştırma |
-| Yankı odası | Echo chamber | Yalnızca benzer görüşlerin dolaştığı ortam |
-| Filtre balonu | Filter bubble | Algoritmaların kişiye göre içerik süzmesi |
-| Derin sahte | Deepfake | Yapay zekâyla üretilmiş gerçekçi sahte görüntü/ses |
-| İçerik kimlik bilgisi | Content Credentials (C2PA) | İçeriğin kaynağını ve düzenlemelerini kaydeden standart |
-| Tıklama tuzağı | Clickbait | Abartılı başlıkla tıklama toplama |
-| Kesik eksen | Truncated axis | Sıfırdan başlamayan, farkı abartan grafik ekseni |
+    | Alan | Görev |
+    |---|---|
+    | Medya ve doğrulama kuruluşları | Viral iddiaları ve görselleri doğrulamak (teyit.org, Doğruluk Payı, Malumatfuruş, AFP Fact Check) |
+    | Kurumsal iletişim / itibar yönetimi | Şirket hakkındaki sahte haberleri tespit etmek |
+    | Sosyal medya analitiği | Bot hesapları ve koordineli kampanyaları ayırt etmek ([BVA205](../3-yariyil/bva205-sosyal-ag-analizi.md)) |
+    | Bankacılık ve siber güvenlik | Sahte (deepfake) ses ve video ile dolandırıcılığı fark etmek |
+    | Pazar araştırması | Rakip raporlarındaki istatistikleri kaynağına kadar izlemek |
+    | Veri gazeteciliği | Açık veriyle haber üretmek ve grafikleri doğru sunmak |
 
-## 4. Uygulama: aynı görev, üç araç
+## Temel kavramlar sözlüğü
+
+??? abstract "Sözlüğü aç (10 terim)"
+
+    | Türkçe | İngilizce | Kısa açıklama |
+    |---|---|---|
+    | Doğrulama | Fact-checking / verification | İddianın ya da içeriğin doğruluğunu sınama |
+    | Tersine görsel arama | Reverse image search | Görselin internetteki diğer kopyalarını bulma |
+    | Üst veri | Metadata (EXIF) | Fotoğrafın tarih, cihaz, konum bilgisi |
+    | Yanal okuma | Lateral reading | Kaynağı başka sekmelerde araştırma |
+    | Yankı odası | Echo chamber | Yalnızca benzer görüşlerin dolaştığı ortam |
+    | Filtre balonu | Filter bubble | Algoritmaların kişiye göre içerik süzmesi |
+    | Derin sahte | Deepfake | Yapay zekâyla üretilmiş gerçekçi sahte görüntü/ses |
+    | İçerik kimlik bilgisi | Content Credentials (C2PA) | İçeriğin kaynağını ve düzenlemelerini kaydeden standart |
+    | Tıklama tuzağı | Clickbait | Abartılı başlıkla tıklama toplama |
+    | Kesik eksen | Truncated axis | Sıfırdan başlamayan, farkı abartan grafik ekseni |
+
+## Uygulama: aynı görev, üç araç
 
 !!! question "Görev 1 — Viral görsel doğrulama"
     Sosyal medyada "Dün Sinop limanında yaşanan fırtına" başlığıyla bir fotoğraf dolaşıyor. Görevin şu soruları yanıtlamak:
@@ -125,19 +130,21 @@ Soldaki grafikte üç hile var: **y ekseni 2.500'den başlıyor**, **belirsizlik
     --8<-- "ornekler/bva119/yaniltici_grafik.py"
     ```
 
-### Neden bu üç araç?
+??? info "Neden bu üç araç?"
 
-Tersine görsel arama ve görsel doğrulama, uluslararası doğrulama ağlarının eğitimlerinde temel beceri olarak öğretilir. **Google Lens** en büyük dizine, **TinEye** en eski yayını bulma ve kopya karşılaştırma yeteneğine, **InVID-WeVerify** ise gazetecilerin günlük kullandığı adli analiz ve üst veri araçlarına sahiptir. Üçü birlikte kullanıldığında doğrulama zinciri tamamlanır.
+    Tersine görsel arama ve görsel doğrulama, uluslararası doğrulama ağlarının eğitimlerinde temel beceri olarak öğretilir. **Google Lens** en büyük dizine, **TinEye** en eski yayını bulma ve kopya karşılaştırma yeteneğine, **InVID-WeVerify** ise gazetecilerin günlük kullandığı adli analiz ve üst veri araçlarına sahiptir. Üçü birlikte kullanıldığında doğrulama zinciri tamamlanır.
 
-## 5. Güncel eğilimler (2024–2026)
+## Güncel eğilimler (2024–2026)
 
-- **Üretken yapay zekâ ve derin sahteler:** Gerçekçi görsel, ses ve video üretmek herkes için kolaylaştı. Gözle tespit giderek zorlaşıyor. Bu yüzden kaynağı ve bağlamı doğrulamak, görüntüdeki "kusur" aramaktan daha güvenilir bir yöntem.
-- **İçerik kimlik bilgileri (C2PA) ve filigranlar:** Adobe, Microsoft, Google, OpenAI gibi şirketlerin desteklediği **C2PA** standardı, içeriğin nasıl üretildiğini kriptografik olarak kaydediyor. Google'ın **SynthID** filigranı da yapay zekâ ile üretilmiş içeriği işaretliyor. Doğrulama: <https://contentcredentials.org/verify>
-- **Düzenleme:** AB Yapay Zekâ Yasası'nın şeffaflık yükümlülükleri **2 Ağustos 2026**'dan itibaren uygulanıyor. Yapay zekâ ile üretilen içeriklerin (derin sahteler dahil) etiketlenmesi gerekiyor. Ayrıntı: [Yapay Zekâ Etiği ve AB YZ Yasası](../../hukuk-ve-etik/yapay-zeka-yasasi-ve-etik.md).
-- **Türkiye'de hukuki çerçeve:** 2022'de yürürlüğe giren 7418 sayılı Kanun ile Türk Ceza Kanunu'na "halkı yanıltıcı bilgiyi alenen yayma" suçu (TCK 217/A) eklendi. Bu düzenleme hakkında farklı görüşler bulunuyor. Analist olarak görev, paylaşmadan önce doğrulamak ve kaynağı açıkça belirtmektir.
-- **Yapay zekâ destekli doğrulama:** Doğrulama ekipleri iddia tespiti, çeviri ve görsel eşleştirmede yapay zekâ kullanıyor. Ancak dil modelleri de hatalı bilgi üretebildiği için insan denetimi gerekiyor.
+??? tip "Eğilimleri oku"
 
-## 6. Kariyer araçları
+    - **Üretken yapay zekâ ve derin sahteler:** Gerçekçi görsel, ses ve video üretmek herkes için kolaylaştı. Gözle tespit giderek zorlaşıyor. Bu yüzden kaynağı ve bağlamı doğrulamak, görüntüdeki "kusur" aramaktan daha güvenilir bir yöntem.
+    - **İçerik kimlik bilgileri (C2PA) ve filigranlar:** Adobe, Microsoft, Google, OpenAI gibi şirketlerin desteklediği **C2PA** standardı, içeriğin nasıl üretildiğini kriptografik olarak kaydediyor. Google'ın **SynthID** filigranı da yapay zekâ ile üretilmiş içeriği işaretliyor. Doğrulama: <https://contentcredentials.org/verify>
+    - **Düzenleme:** AB Yapay Zekâ Yasası'nın şeffaflık yükümlülükleri **2 Ağustos 2026**'dan itibaren uygulanıyor. Yapay zekâ ile üretilen içeriklerin (derin sahteler dahil) etiketlenmesi gerekiyor. Ayrıntı: [Yapay Zekâ Etiği ve AB YZ Yasası](../../hukuk-ve-etik/yapay-zeka-yasasi-ve-etik.md).
+    - **Türkiye'de hukuki çerçeve:** 2022'de yürürlüğe giren 7418 sayılı Kanun ile Türk Ceza Kanunu'na "halkı yanıltıcı bilgiyi alenen yayma" suçu (TCK 217/A) eklendi. Bu düzenleme hakkında farklı görüşler bulunuyor. Analist olarak görev, paylaşmadan önce doğrulamak ve kaynağı açıkça belirtmektir.
+    - **Yapay zekâ destekli doğrulama:** Doğrulama ekipleri iddia tespiti, çeviri ve görsel eşleştirmede yapay zekâ kullanıyor. Ancak dil modelleri de hatalı bilgi üretebildiği için insan denetimi gerekiyor.
+
+## Kariyer araçları
 
 ### Kopya kağıdı: 60 saniyelik doğrulama kontrol listesi
 
@@ -151,43 +158,45 @@ Tersine görsel arama ve görsel doğrulama, uluslararası doğrulama ağların�
 - [ ] İstatistik bir örneklemden mi geliyor? Örneklem büyüklüğü ve hata payı belirtilmiş mi?
 - [ ] Doğrulama platformları (teyit.org, Doğruluk Payı, Google Fact Check Explorer) bu iddiayı incelemiş mi?
 
-### Mülakat soruları
+??? question "Mülakat soruları"
 
-??? question "Bir raporda kullanacağınız istatistiğin güvenilir olduğunu nasıl anlarsınız?"
-    Birincil kaynağa (TÜİK, Eurostat, şirketin resmî raporu) kadar izini sürerim. Ölçüm yöntemini, tarihini, örneklem büyüklüğünü ve tanımları kontrol ederim. Mümkünse ikinci bir bağımsız kaynakla karşılaştırırım. Raporda kaynağı ve erişim tarihini açıkça yazarım.
+    ??? question "Bir raporda kullanacağınız istatistiğin güvenilir olduğunu nasıl anlarsınız?"
+        Birincil kaynağa (TÜİK, Eurostat, şirketin resmî raporu) kadar izini sürerim. Ölçüm yöntemini, tarihini, örneklem büyüklüğünü ve tanımları kontrol ederim. Mümkünse ikinci bir bağımsız kaynakla karşılaştırırım. Raporda kaynağı ve erişim tarihini açıkça yazarım.
 
-??? question "Hazırladığınız bir grafiğin yanıltıcı olmadığından nasıl emin olursunuz?"
-    Çubuk grafiklerde ekseni sıfırdan başlatırım. Belirsizliği (güven aralığı, hata payı) gösteririm. Ölçek, birim ve kaynağı yazarım. Başlıkta veriyle desteklenmeyen yorum yapmam. Grafiği konuyu bilmeyen birine gösterip ne anladığını sorarım.
+    ??? question "Hazırladığınız bir grafiğin yanıltıcı olmadığından nasıl emin olursunuz?"
+        Çubuk grafiklerde ekseni sıfırdan başlatırım. Belirsizliği (güven aralığı, hata payı) gösteririm. Ölçek, birim ve kaynağı yazarım. Başlıkta veriyle desteklenmeyen yorum yapmam. Grafiği konuyu bilmeyen birine gösterip ne anladığını sorarım.
 
-### Ücretsiz eğitimler
+??? note "Ücretsiz eğitimler"
 
-- **teyit.org** ve **Doğruluk Payı** eğitim içerikleri ve doğrulama yöntemleri yazıları.
-- **Google News Initiative — Doğrulama eğitimleri** (Türkçe içerikler mevcut).
-- **UNESCO — Medya ve Bilgi Okuryazarlığı** ücretsiz çevrim içi kursları.
+    - **teyit.org** ve **Doğruluk Payı** eğitim içerikleri ve doğrulama yöntemleri yazıları.
+    - **Google News Initiative — Doğrulama eğitimleri** (Türkçe içerikler mevcut).
+    - **UNESCO — Medya ve Bilgi Okuryazarlığı** ücretsiz çevrim içi kursları.
 
-### Portfolyo projesi önerisi
+??? note "Portfolyo projesi önerisi"
 
-> **"Haftanın Grafiği":** Haberlerde veya sosyal medyada karşılaştığınız yanıltıcı bir grafiği bulun. Sorunlarını listeleyin, mümkünse verisini kaynağından alın ve dürüst bir sürümünü yeniden çizin. Üç örnekten oluşan bir blog yazısı veya GitHub sayfası hazırlayın.
+    > **"Haftanın Grafiği":** Haberlerde veya sosyal medyada karşılaştığınız yanıltıcı bir grafiği bulun. Sorunlarını listeleyin, mümkünse verisini kaynağından alın ve dürüst bir sürümünü yeniden çizin. Üç örnekten oluşan bir blog yazısı veya GitHub sayfası hazırlayın.
 
-## 7. Kaynaklar (2016–2026)
+## Kaynaklar (2016–2026)
 
-**Akademik**
+??? quote "Kaynakları göster (12)"
 
-- UNESCO (2021). *Media and Information Literate Citizens: Think Critically, Click Wisely!* (Medya ve bilgi okuryazarlığı müfredatı). <https://unesdoc.unesco.org/ark:/48223/pf0000377068>
-- Ireton, C. ve Posetti, J. (Ed.) (2018). *Journalism, 'Fake News' & Disinformation: Handbook for Journalism Education and Training*. UNESCO. <https://unesdoc.unesco.org/ark:/48223/pf0000265552>
-- Wineburg, S., Breakstone, J., McGrew, S., Smith, M. D. ve Ortega, T. (2022). Lateral Reading on the Open Internet: A District-Wide Field Study in High School Government Classes. *Journal of Educational Psychology, 114*(5), 893–909. <https://doi.org/10.1037/edu0000740>
-- Vuorikari, R., Kluzer, S. ve Punie, Y. (2022). *DigComp 2.2: The Digital Competence Framework for Citizens*. Avrupa Komisyonu Ortak Araştırma Merkezi. <https://doi.org/10.2760/115376>
-- Cairo, A. (2019). *How Charts Lie: Getting Smarter about Visual Information*. W. W. Norton.
+    **Akademik**
 
-**Sektörel kaynaklar ve araç belgeleri**
+    - UNESCO (2021). *Media and Information Literate Citizens: Think Critically, Click Wisely!* (Medya ve bilgi okuryazarlığı müfredatı). <https://unesdoc.unesco.org/ark:/48223/pf0000377068>
+    - Ireton, C. ve Posetti, J. (Ed.) (2018). *Journalism, 'Fake News' & Disinformation: Handbook for Journalism Education and Training*. UNESCO. <https://unesdoc.unesco.org/ark:/48223/pf0000265552>
+    - Wineburg, S., Breakstone, J., McGrew, S., Smith, M. D. ve Ortega, T. (2022). Lateral Reading on the Open Internet: A District-Wide Field Study in High School Government Classes. *Journal of Educational Psychology, 114*(5), 893–909. <https://doi.org/10.1037/edu0000740>
+    - Vuorikari, R., Kluzer, S. ve Punie, Y. (2022). *DigComp 2.2: The Digital Competence Framework for Citizens*. Avrupa Komisyonu Ortak Araştırma Merkezi. <https://doi.org/10.2760/115376>
+    - Cairo, A. (2019). *How Charts Lie: Getting Smarter about Visual Information*. W. W. Norton.
 
-- InVID-WeVerify doğrulama eklentisi. <https://weverify.eu/verification-plugin/>
-- TinEye. *How to use TinEye*. <https://tineye.com/how>
-- Google. *Fact Check Explorer*. <https://toolbox.google.com/factcheck/explorer>
-- C2PA. *Content Credentials* doğrulama aracı. <https://contentcredentials.org/verify>
-- teyit.org. <https://teyit.org> · Doğruluk Payı. <https://www.dogrulukpayi.com>
+    **Sektörel kaynaklar ve araç belgeleri**
 
-**Uygulayıcı deneyimi**
+    - InVID-WeVerify doğrulama eklentisi. <https://weverify.eu/verification-plugin/>
+    - TinEye. *How to use TinEye*. <https://tineye.com/how>
+    - Google. *Fact Check Explorer*. <https://toolbox.google.com/factcheck/explorer>
+    - C2PA. *Content Credentials* doğrulama aracı. <https://contentcredentials.org/verify>
+    - teyit.org. <https://teyit.org> · Doğruluk Payı. <https://www.dogrulukpayi.com>
 
-- Caulfield, M. ve Wineburg, S. (2023). *Verified: How to Think Straight, Get Duped Less, and Make Better Decisions about What to Believe Online*. University of Chicago Press.
-- Silverman, C. (Ed.) (2020). *Verification Handbook for Disinformation and Media Manipulation*. European Journalism Centre. <https://datajournalism.com/read/handbook/verification-3>
+    **Uygulayıcı deneyimi**
+
+    - Caulfield, M. ve Wineburg, S. (2023). *Verified: How to Think Straight, Get Duped Less, and Make Better Decisions about What to Believe Online*. University of Chicago Press.
+    - Silverman, C. (Ed.) (2020). *Verification Handbook for Disinformation and Media Manipulation*. European Journalism Centre. <https://datajournalism.com/read/handbook/verification-3>

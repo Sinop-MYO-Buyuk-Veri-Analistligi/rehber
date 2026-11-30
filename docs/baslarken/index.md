@@ -5,11 +5,41 @@ description: Rehberi kimin için, nasıl kullanacağınız; hedef mesleğe göre
 
 # Başlarken
 
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">Buradan başla</span><span>Kurulumsuz: Colab</span><span>Mesleğe göre yollar</span></div>
+
+- Rehberi baştan sona okumak gerekmez: ders sırasıyla ya da hedef mesleğe göre ilerleyin.
+- Kurulum istemiyorsanız Colab defterleri veriyle birlikte açılır; kendi bilgisayarınızda komutları depo kök klasöründen çalıştırın.
+- Bir hata ya da eskimiş bilgi görürseniz **Issues**'tan bildirin, düzeltmenizi **Pull Request** ile önerin.
+</div>
+
+<div class="grid cards kartlar" markdown>
+
+-   :material-download-outline: **[Kurulum](kurulum.md)**
+
+    Python, R, Git ve diğer araçlar; sık hatalar
+
+-   :material-database-outline: **[Ortak veri seti](ortak-veri-seti.md)**
+
+    Karadeniz Ticaret: derslerin ortak verisi
+
+-   :material-lightning-bolt: **[Kısa yollar](../kisa-yollar.md)**
+
+    Sık yapılan 10 iş, dört araçta
+
+-   :material-book-open-variant: **[Ders listesi](../dersler/index.md)**
+
+    24 ders, yarıyıllara göre
+
+</div>
+
 ## Bu rehber kimin için?
 
-- **Büyük Veri Analistliği öğrencileri ve mezunları:** Derste öğrendiğinizi iş hayatındaki araçlara aktarmak, mülakata hazırlanmak ve portfolyo oluşturmak için.
-- **Öğretim elemanları:** Derslerde kullanılabilecek, test edilmiş ve açık lisanslı uygulama örnekleri için.
-- **Alana geçiş yapmak isteyenler:** Veri analistliğine sıfırdan, sıralı ve uygulamalı bir yol arıyorsanız.
+<div class="serit">
+<div><b>Büyük Veri Analistliği öğrencileri ve mezunları</b><span>Derste öğrendiğinizi iş hayatındaki araçlara aktarmak, mülakata hazırlanmak ve portfolyo oluşturmak için.</span></div>
+<div><b>Öğretim elemanları</b><span>Derslerde kullanılabilecek, test edilmiş ve açık lisanslı uygulama örnekleri için.</span></div>
+<div><b>Alana geçiş yapmak isteyenler</b><span>Veri analistliğine sıfırdan, sıralı ve uygulamalı bir yol arıyorsanız.</span></div>
+</div>
 
 ## Rehberi nasıl kullanmalı?
 
@@ -59,35 +89,39 @@ Program bilgi paketinde mezunlar için öngörülen meslekler: **veri analisti, 
 
 ## Depo yapısı
 
-```text
-rehber/
-├── docs/                  # Bu web sitesinin sayfaları (Markdown)
-│   ├── dersler/           # 24 ders sayfası (1-yariyil/, 2-yariyil/, 3-yariyil/)
-│   ├── kariyer/           # Meslekler, sertifikalar, mülakat, portfolyo, İME
-│   ├── hukuk-ve-etik/     # KVKK, AB Yapay Zekâ Yasası, etik
-│   └── kaynaklar/         # Açık veri, araç seçimi, kaynakça, sözlük
-├── ornekler/              # Test edilmiş kod örnekleri (ders koduna göre)
-│   ├── veri/              # Ortak veri seti ve üretici program
-│   ├── bva101/ … yd101/   # Her dersin üç araçla çözümü
-├── notebooks/             # Google Colab defterleri (Python örneklerinden üretilir)
-├── scripts/               # Test, doğrulama ve depo ayar programları
-├── mkdocs.yml             # Site ayarları
-└── requirements*.txt      # Gerekli Python paketleri
-```
+??? info "Klasör ağacını göster"
+
+    ```text
+    rehber/
+    ├── docs/                  # Bu web sitesinin sayfaları (Markdown)
+    │   ├── dersler/           # 24 ders sayfası (1-yariyil/, 2-yariyil/, 3-yariyil/)
+    │   ├── kariyer/           # Meslekler, sertifikalar, mülakat, portfolyo, İME
+    │   ├── hukuk-ve-etik/     # KVKK, AB Yapay Zekâ Yasası, etik
+    │   └── kaynaklar/         # Açık veri, araç seçimi, kaynakça, sözlük
+    ├── ornekler/              # Test edilmiş kod örnekleri (ders koduna göre)
+    │   ├── veri/              # Ortak veri seti ve üretici program
+    │   ├── bva101/ … yd101/   # Her dersin üç araçla çözümü
+    ├── notebooks/             # Google Colab defterleri (Python örneklerinden üretilir)
+    ├── scripts/               # Test, doğrulama ve depo ayar programları
+    ├── mkdocs.yml             # Site ayarları
+    └── requirements*.txt      # Gerekli Python paketleri
+    ```
 
 ## Sayfalardaki kutular
 
-!!! tip "İpucu"
-    İşinizi kolaylaştıracak pratik bilgi.
+??? info "Kutu türlerini göster"
 
-!!! warning "Dikkat"
-    Sık yapılan hata veya yanlış anlama.
+    !!! tip "İpucu"
+        İşinizi kolaylaştıracak pratik bilgi.
 
-!!! info "Bilgi"
-    Arka plan, tanım veya kaynak notu.
+    !!! warning "Dikkat"
+        Sık yapılan hata veya yanlış anlama.
 
-!!! question "Problem / Görev"
-    Uygulama bölümünde çözülecek iş problemi.
+    !!! info "Bilgi"
+        Arka plan, tanım veya kaynak notu.
+
+    !!! question "Problem / Görev"
+        Uygulama bölümünde çözülecek iş problemi.
 
 ## Hata bildirme ve katkı
 

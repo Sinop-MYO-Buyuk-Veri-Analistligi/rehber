@@ -5,17 +5,17 @@ description: İş sorusundan öneriye uçtan uca analiz süreci, varsayımların
 
 # BVA201 · Uygulamalı Veri Analizi
 
-<div class="ders-kunye" markdown>
-<span><b>Yarıyıl</b>3. yarıyıl · Zorunlu</span>
-<span><b>AKTS</b>4</span>
-<span><b>Üç araç</b>Excel · Python (pandas) · R (dplyr)</span>
-<span><b>En güçlü katkı (PÇ)</b>PÇ1, PÇ3, PÇ8, PÇ13, PÇ14, PÇ15, PÇ16 · ardından PÇ4, PÇ5</span>
+<div class="kisaca" markdown>
+<div class="etiketler"><span class="ana">3. yarıyıl · Zorunlu</span><span>4 AKTS</span><span>Excel · Python (pandas) · R (dplyr)</span></div>
+
+- İş sorusundan öneriye uçtan uca analiz: soru, varsayım, analiz, anlatım.
+- **Uygulama:** aynı kârlılık vakası Excel, Python ve R ile.
+- Bulguyu yöneticiye kısa bir özetle anlat.
+
+<p class="pc">Program çıktılarına katkı: PÇ1, PÇ3, PÇ8, PÇ13, PÇ14, PÇ15, PÇ16 · ardından PÇ4, PÇ5</p>
 </div>
 
-!!! abstract "Bu sayfada"
-    İlk iki yarıyılda öğrenilen becerilerin bir iş problemi üzerinde birleştirilmesi: soruyu netleştirmek, varsayımları yazmak, analiz etmek, bulguları "ne anlama geliyor?" sorusuyla anlatmak. **Aynı kârlılık vakasının Excel, Python ve R ile çözümü** ve bir yönetici özeti örneği.
-
-## 1. Ders neyi öğretir?
+## Ders neyi öğretir?
 
 Uygulamalı veri analizi, teknik becerilerin **karar üretmeye** dönüştüğü yerdir. İyi bir analiz şu altı adımı izler:
 
@@ -28,43 +28,47 @@ flowchart LR
     E --> F["6. Anlat ve öner<br/>Ne yapmalıyız?"]
 ```
 
-### Analistin üç alışkanlığı
+??? info "Analistin üç alışkanlığı"
 
-1. **"Ortalama müşteri" yoktur, ayrıştırın:** Toplam rakam sorunları gizler. Kategori, kanal, il, zaman gibi boyutlarda kırılım yapın.
-2. **Varsayımlarınızı yazın:** "Maliyeti nasıl hesapladım? İadeyi nasıl ele aldım?" Varsayımı değişen analizin sonucu da değişir. Okuyucunun bunu bilmesi gerekir.
-3. **"Ne olmuş yani?" sorusunu sorun:** Her bulgunun yanına bir **sonuç** ve bir **öneri** ekleyin. "Elektronik marjı %25" bir bulgudur; "Elektronik cironun %40'ını getiriyor ama kârın yalnızca %28'ini" bir içgörüdür.
+    1. **"Ortalama müşteri" yoktur, ayrıştırın:** Toplam rakam sorunları gizler. Kategori, kanal, il, zaman gibi boyutlarda kırılım yapın.
+    2. **Varsayımlarınızı yazın:** "Maliyeti nasıl hesapladım? İadeyi nasıl ele aldım?" Varsayımı değişen analizin sonucu da değişir. Okuyucunun bunu bilmesi gerekir.
+    3. **"Ne olmuş yani?" sorusunu sorun:** Her bulgunun yanına bir **sonuç** ve bir **öneri** ekleyin. "Elektronik marjı %25" bir bulgudur; "Elektronik cironun %40'ını getiriyor ama kârın yalnızca %28'ini" bir içgörüdür.
 
-### Bulgu anlatımında piramit ilkesi
+??? info "Bulgu anlatımında piramit ilkesi"
 
-Yöneticiler önce **sonucu** duymak ister. Rapor, önce ana mesajı vermeli, ardından destekleyici bulgulara ve en sonda ayrıntılara inmelidir. **SCQA** kalıbı (Durum, Sorun, Soru, Yanıt; *Situation, Complication, Question, Answer*) bu yapıyı kurmayı kolaylaştırır.
+    Yöneticiler önce **sonucu** duymak ister. Rapor, önce ana mesajı vermeli, ardından destekleyici bulgulara ve en sonda ayrıntılara inmelidir. **SCQA** kalıbı (Durum, Sorun, Soru, Yanıt; *Situation, Complication, Question, Answer*) bu yapıyı kurmayı kolaylaştırır.
 
-## 2. Sektörde nerede kullanılır?
+## Sektörde nerede kullanılır?
 
-| Sektör | Tipik vaka |
-|---|---|
-| Perakende / e-ticaret | Kategori kârlılığı, kampanya etkinliği, sepet analizi |
-| Bankacılık | Şube performansı, ürün kârlılığı, müşteri değeri |
-| Üretim | Fire ve kalite kaybı analizi, verimlilik |
-| Lojistik | Teslim süresi ve maliyet analizi, rota verimliliği |
-| Sağlık | Bölüm bazında maliyet ve hasta akışı |
-| Kamu | Bütçe gerçekleşme ve hizmet erişim analizi |
+??? example "Sektörlerden 6 örnek"
 
-## 3. Temel kavramlar sözlüğü
+    | Sektör | Tipik vaka |
+    |---|---|
+    | Perakende / e-ticaret | Kategori kârlılığı, kampanya etkinliği, sepet analizi |
+    | Bankacılık | Şube performansı, ürün kârlılığı, müşteri değeri |
+    | Üretim | Fire ve kalite kaybı analizi, verimlilik |
+    | Lojistik | Teslim süresi ve maliyet analizi, rota verimliliği |
+    | Sağlık | Bölüm bazında maliyet ve hasta akışı |
+    | Kamu | Bütçe gerçekleşme ve hizmet erişim analizi |
 
-| Türkçe | İngilizce | Kısa açıklama |
-|---|---|---|
-| Brüt / net ciro | Gross / net revenue | İndirim ve iade öncesi / sonrası satış |
-| Brüt kâr / kâr marjı | Gross profit / margin | Ciro − maliyet / kârın ciroya oranı |
-| Kırılım | Breakdown / segmentation | Bir göstergeyi alt gruplara ayırma |
-| Temel performans göstergesi | KPI | İşin başarısını ölçen sayı |
-| Varsayım | Assumption | Analizde kabul edilen ve sonucu etkileyen koşul |
-| Duyarlılık analizi | Sensitivity analysis | Varsayım değişince sonucun nasıl değiştiği |
-| Karışım etkisi | Mix effect | Toplam değişimin, grupların payındaki değişimden gelmesi |
-| İçgörü | Insight | Karar için anlam taşıyan bulgu |
-| Yönetici özeti | Executive summary | Ana mesaj + öneri, tek sayfa |
-| Paydaş | Stakeholder | Analizden etkilenen veya karar veren kişi |
+## Temel kavramlar sözlüğü
 
-## 4. Uygulama: aynı vaka, üç araç
+??? abstract "Sözlüğü aç (10 terim)"
+
+    | Türkçe | İngilizce | Kısa açıklama |
+    |---|---|---|
+    | Brüt / net ciro | Gross / net revenue | İndirim ve iade öncesi / sonrası satış |
+    | Brüt kâr / kâr marjı | Gross profit / margin | Ciro − maliyet / kârın ciroya oranı |
+    | Kırılım | Breakdown / segmentation | Bir göstergeyi alt gruplara ayırma |
+    | Temel performans göstergesi | KPI | İşin başarısını ölçen sayı |
+    | Varsayım | Assumption | Analizde kabul edilen ve sonucu etkileyen koşul |
+    | Duyarlılık analizi | Sensitivity analysis | Varsayım değişince sonucun nasıl değiştiği |
+    | Karışım etkisi | Mix effect | Toplam değişimin, grupların payındaki değişimden gelmesi |
+    | İçgörü | Insight | Karar için anlam taşıyan bulgu |
+    | Yönetici özeti | Executive summary | Ana mesaj + öneri, tek sayfa |
+    | Paydaş | Stakeholder | Analizden etkilenen veya karar veren kişi |
+
+## Uygulama: aynı vaka, üç araç
 
 [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva201_karlilik_analizi.ipynb) Python örneğini tarayıcıda çalıştırın: [`karlilik_analizi`](https://colab.research.google.com/github/Sinop-MYO-Buyuk-Veri-Analistligi/rehber/blob/main/notebooks/bva201_karlilik_analizi.ipynb)
 
@@ -144,22 +148,24 @@ Kategori bazında marj: Elektronik %25,4 · Gıda %40,0 · Spor & Outdoor %41,8 
     2. İade edilen ürünlerin %30'unun satılamaz hâle geldiğini (maliyetin kaybedildiğini) varsayın. Giyimin marjı ne olur?
     3. 2024 ile 2025'i karşılaştırın. Toplam marjdaki değişimin ne kadarı kategori karmasından, ne kadarı kategori içi marj değişiminden geliyor? (Karışım etkisi)
 
-### Neden bu üç araç?
+??? info "Neden bu üç araç?"
 
-Uygulamalı analiz çoğu zaman bir ekipte **farklı araçlarla** yürür. Finans ekibi Excel kullanır, veri ekibi Python veya R ile çalışır. Aynı sonucu üç araçta üretmek hem çapraz doğrulama sağlar hem de ekipler arası iletişimi kolaylaştırır.
+    Uygulamalı analiz çoğu zaman bir ekipte **farklı araçlarla** yürür. Finans ekibi Excel kullanır, veri ekibi Python veya R ile çalışır. Aynı sonucu üç araçta üretmek hem çapraz doğrulama sağlar hem de ekipler arası iletişimi kolaylaştırır.
 
-- **Excel:** Paydaşların doğrudan açıp inceleyebileceği, formülü görünen, şeffaf model.
-- **Python (pandas):** Tekrarlanan analizleri otomatikleştirmek ve büyük veriye ölçeklemek için.
-- **R (dplyr):** Okunaklı veri dönüştürme dili ve güçlü istatistik/görselleştirme ekosistemi.
+    - **Excel:** Paydaşların doğrudan açıp inceleyebileceği, formülü görünen, şeffaf model.
+    - **Python (pandas):** Tekrarlanan analizleri otomatikleştirmek ve büyük veriye ölçeklemek için.
+    - **R (dplyr):** Okunaklı veri dönüştürme dili ve güçlü istatistik/görselleştirme ekosistemi.
 
-## 5. Güncel eğilimler (2024–2026)
+## Güncel eğilimler (2024–2026)
 
-- **Analist + yapay zekâ ikilisi:** Dil modelleri kodu ve ilk taslağı hızla üretiyor. Analistin değeri, **doğru soruyu sormak, varsayımları sorgulamak ve sonucu doğrulamakta** yoğunlaşıyor.
-- **Not defterinden rapora:** Quarto ve Jupyter ile kod, tablo, grafik ve metin aynı belgede birleşiyor. Rapor her veri güncellemesinde yeniden üretilebiliyor.
-- **Anlamsal katman ve metrik tanımları:** "Net ciro" gibi metriklerin şirket genelinde tek tanımla hesaplanması için dbt, Power BI anlamsal modelleri ve metrik katmanları yaygınlaşıyor.
-- **Karar zekâsı:** Analizin yalnızca "ne oldu?" değil, "hangi kararın ne getireceği" sorusuna odaklanması (senaryo ve duyarlılık analizleri) öne çıkıyor.
+??? tip "Eğilimleri oku"
 
-## 6. Kariyer araçları
+    - **Analist + yapay zekâ ikilisi:** Dil modelleri kodu ve ilk taslağı hızla üretiyor. Analistin değeri, **doğru soruyu sormak, varsayımları sorgulamak ve sonucu doğrulamakta** yoğunlaşıyor.
+    - **Not defterinden rapora:** Quarto ve Jupyter ile kod, tablo, grafik ve metin aynı belgede birleşiyor. Rapor her veri güncellemesinde yeniden üretilebiliyor.
+    - **Anlamsal katman ve metrik tanımları:** "Net ciro" gibi metriklerin şirket genelinde tek tanımla hesaplanması için dbt, Power BI anlamsal modelleri ve metrik katmanları yaygınlaşıyor.
+    - **Karar zekâsı:** Analizin yalnızca "ne oldu?" değil, "hangi kararın ne getireceği" sorusuna odaklanması (senaryo ve duyarlılık analizleri) öne çıkıyor.
+
+## Kariyer araçları
 
 ### Kopya kağıdı: analiz raporu şablonu
 
@@ -174,36 +180,38 @@ Uygulamalı analiz çoğu zaman bir ekipte **farklı araçlarla** yürür. Finan
 8. Ek: Yöntem ve kod     (yeniden üretmek için)
 ```
 
-### Mülakat soruları
+??? question "Mülakat soruları"
 
-??? question "Bir yönetici 'satışlar düştü, neden?' diye sorarsa nasıl başlarsınız?"
-    Önce soruyu netleştiririm: Hangi dönem, hangi metrik (adet mi ciro mu), neye göre düşüş? Sonra veriyi kırılımlara ayırırım: kategori, kanal, il, müşteri tipi. Düşüşün tek bir yerden mi geldiğini, yoksa genel mi olduğunu bulurum. Dış etkenleri (mevsimsellik, kampanya, fiyat değişikliği) kontrol eder ve en olası açıklamayı verilerle destekleyerek sunarım.
+    ??? question "Bir yönetici 'satışlar düştü, neden?' diye sorarsa nasıl başlarsınız?"
+        Önce soruyu netleştiririm: Hangi dönem, hangi metrik (adet mi ciro mu), neye göre düşüş? Sonra veriyi kırılımlara ayırırım: kategori, kanal, il, müşteri tipi. Düşüşün tek bir yerden mi geldiğini, yoksa genel mi olduğunu bulurum. Dış etkenleri (mevsimsellik, kampanya, fiyat değişikliği) kontrol eder ve en olası açıklamayı verilerle destekleyerek sunarım.
 
-??? question "Simpson paradoksu nedir? Bir örnek verin."
-    Gruplar ayrı ayrı incelendiğinde görülen eğilimin, gruplar birleştirildiğinde tersine dönmesidir. Örneğin her kategoride marj artarken, düşük marjlı kategorinin payı büyüdüğü için toplam marj düşebilir. Bu yüzden toplam rakamlar her zaman kırılımlarla birlikte incelenmelidir.
+    ??? question "Simpson paradoksu nedir? Bir örnek verin."
+        Gruplar ayrı ayrı incelendiğinde görülen eğilimin, gruplar birleştirildiğinde tersine dönmesidir. Örneğin her kategoride marj artarken, düşük marjlı kategorinin payı büyüdüğü için toplam marj düşebilir. Bu yüzden toplam rakamlar her zaman kırılımlarla birlikte incelenmelidir.
 
-??? question "Analizinizin doğru olduğundan nasıl emin olursunuz?"
-    Toplamları bilinen bir kaynakla (muhasebe, ERP raporu) karşılaştırırım. Kritik hesapları ikinci bir yöntem veya araçla tekrar yaparım. Bu sayfada aynı sonucun üç araçta üretilmesi buna örnektir. Varsayımları açıkça yazar ve bir meslektaşımdan gözden geçirmesini isterim.
+    ??? question "Analizinizin doğru olduğundan nasıl emin olursunuz?"
+        Toplamları bilinen bir kaynakla (muhasebe, ERP raporu) karşılaştırırım. Kritik hesapları ikinci bir yöntem veya araçla tekrar yaparım. Bu sayfada aynı sonucun üç araçta üretilmesi buna örnektir. Varsayımları açıkça yazar ve bir meslektaşımdan gözden geçirmesini isterim.
 
-### Portfolyo projesi önerisi
+??? note "Portfolyo projesi önerisi"
 
-> **"Uçtan Uca Vaka Çalışması":** Açık bir veri seti seçin (ör. İBB Açık Veri, TÜİK). Bir iş sorusu tanımlayın, varsayımları yazın, analizi Python veya R ile yapıp Excel'de doğrulayın ve yukarıdaki şablonla 2 sayfalık bir rapor hazırlayın. GitHub reposunda raporu, kodu ve veriyi birlikte paylaşın. Bu tür çalışmalar işverenlerin en çok önemsediği portfolyo ögesidir.
+    > **"Uçtan Uca Vaka Çalışması":** Açık bir veri seti seçin (ör. İBB Açık Veri, TÜİK). Bir iş sorusu tanımlayın, varsayımları yazın, analizi Python veya R ile yapıp Excel'de doğrulayın ve yukarıdaki şablonla 2 sayfalık bir rapor hazırlayın. GitHub reposunda raporu, kodu ve veriyi birlikte paylaşın. Bu tür çalışmalar işverenlerin en çok önemsediği portfolyo ögesidir.
 
-## 7. Kaynaklar (2016–2026)
+## Kaynaklar (2016–2026)
 
-**Akademik ve ders kitapları**
+??? quote "Kaynakları göster (8)"
 
-- Wickham, H., Çetinkaya-Rundel, M. ve Grolemund, G. (2023). *R for Data Science* (2. baskı). O'Reilly. Ücretsiz: <https://r4ds.hadley.nz/>
-- McKinney, W. (2022). *Python for Data Analysis* (3. baskı). O'Reilly. Ücretsiz: <https://wesmckinney.com/book/>
-- Wickham, H. ve diğ. (2019). Welcome to the Tidyverse. *Journal of Open Source Software, 4*(43), 1686. <https://doi.org/10.21105/joss.01686>
+    **Akademik ve ders kitapları**
 
-**Sektörel kaynaklar ve resmi dokümantasyon**
+    - Wickham, H., Çetinkaya-Rundel, M. ve Grolemund, G. (2023). *R for Data Science* (2. baskı). O'Reilly. Ücretsiz: <https://r4ds.hadley.nz/>
+    - McKinney, W. (2022). *Python for Data Analysis* (3. baskı). O'Reilly. Ücretsiz: <https://wesmckinney.com/book/>
+    - Wickham, H. ve diğ. (2019). Welcome to the Tidyverse. *Journal of Open Source Software, 4*(43), 1686. <https://doi.org/10.21105/joss.01686>
 
-- Microsoft. *PivotTable'da hesaplanmış alan oluşturma*. <https://support.microsoft.com/en-us/office/calculate-values-in-a-pivottable-11f41417-da80-435c-a5c6-b0185e59da77>
-- Posit. *Quarto belgeleri*. <https://quarto.org/docs/guide/>
-- pandas. *Group by: split-apply-combine*. <https://pandas.pydata.org/docs/user_guide/groupby.html>
+    **Sektörel kaynaklar ve resmi dokümantasyon**
 
-**Uygulayıcı deneyimi**
+    - Microsoft. *PivotTable'da hesaplanmış alan oluşturma*. <https://support.microsoft.com/en-us/office/calculate-values-in-a-pivottable-11f41417-da80-435c-a5c6-b0185e59da77>
+    - Posit. *Quarto belgeleri*. <https://quarto.org/docs/guide/>
+    - pandas. *Group by: split-apply-combine*. <https://pandas.pydata.org/docs/user_guide/groupby.html>
 
-- Knaflic, C. N. (2019). *Storytelling with Data: Let's Practice!* Wiley.
-- Berinato, S. (2016). *Good Charts: The HBR Guide to Making Smarter, More Persuasive Data Visualizations*. Harvard Business Review Press.
+    **Uygulayıcı deneyimi**
+
+    - Knaflic, C. N. (2019). *Storytelling with Data: Let's Practice!* Wiley.
+    - Berinato, S. (2016). *Good Charts: The HBR Guide to Making Smarter, More Persuasive Data Visualizations*. Harvard Business Review Press.
